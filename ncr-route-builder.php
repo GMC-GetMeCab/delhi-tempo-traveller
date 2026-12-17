@@ -161,8 +161,10 @@ $has = function (array $words) use ($haystack) {
     return false;
 };
 if ($has(['national park', 'tiger', 'safari', 'wildlife sanctuary', 'corbett'])) $trip_type = 'wildlife';
-elseif ($has(['temple', 'mandir', 'gurdwara', 'dargah', 'shrine', 'jyotirlinga', 'dham', 'sahib', 'balaji', 'shakti', 'pilgrim', 'holy', 'sacred', 'krishna', 'ganga'])) $trip_type = 'pilgrimage';
+// A hill station with one temple on its list (e.g. Manali, Hadimba Temple) is still a hill trip; strong pilgrimage words win
+elseif (in_array($route_slug, $char_dham, true) || $has(['gurdwara', 'dargah', 'shrine', 'jyotirlinga', 'dham', 'sahib', 'balaji', 'shakti', 'pilgrim', 'holy', 'sacred', 'krishna', 'ganga'])) $trip_type = 'pilgrimage';
 elseif ($is_hill) $trip_type = 'hill';
+elseif ($has(['temple', 'mandir'])) $trip_type = 'pilgrimage';
 elseif ($has(['fort', 'palace', 'haveli', 'unesco', 'monument', 'heritage'])) $trip_type = 'heritage';
 else $trip_type = 'general';
 
