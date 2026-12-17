@@ -71,4 +71,9 @@ $trip = [
     ],
 ];
 
+// Outstation route pages from Gurgaon (built by ncr-route-builder.php)
+require_once 'ncr-origins.php';
+$trip['nearby'] = ncr_city_routes('gurgaon');
+$trip['text']['nearby_h3'] = 'Popular tempo traveller routes from Gurgaon';
+
 include 'trip-page.php';

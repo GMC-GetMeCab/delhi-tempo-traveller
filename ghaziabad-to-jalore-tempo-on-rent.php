@@ -1,0 +1,5 @@
+<?php
+// Ghaziabad to Jalore Tempo Traveller on Rent — built by ncr-route-builder.php
+$route_origin = 'ghaziabad';
+$route_slug = 'jalore';
+include 'ncr-route-builder.php';

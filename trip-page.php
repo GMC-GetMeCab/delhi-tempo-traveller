@@ -6,8 +6,10 @@ if (!isset($trip)) { header('Location: index.php', true, 301); exit; }
 require_once 'trips-index.php';
 $is_route = $trip['kind'] === 'route';
 $is_local = $trip['kind'] === 'local'; // city / vehicle landing pages (e.g. tempo traveller in Noida, 12 seater)
-// Every route page uses the owner's copy and meta tags, filled in for its destination
-if ($is_route) require 'route-content.php';
+// Starting city of a route page: Delhi, or Noida / Gurgaon / Ghaziabad / Faridabad for the NCR pages (ncr-route-builder.php)
+$route_from = isset($trip['from']) ? $trip['from'] : 'Delhi';
+// Every Delhi route page uses the owner's copy and meta tags, filled in for its destination (NCR pages bring their own)
+if ($is_route && empty($trip['own_content'])) require 'route-content.php';
 // Optional per-page wording overrides: $trip['text'][key]
 $txt = function ($key, $default) use ($trip) { return isset($trip['text'][$key]) ? $trip['text'][$key] : $default; };
 $whatsapp_number = '917290885949';
@@ -43,9 +45,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['quote_submit'])) {
         $quote_errors[] = 'The return date cannot be before the travel date.';
     }
     if (empty($quote_errors)) {
-        $message = 'New Enquiry: ' . ($is_route ? 'Delhi to ' . $trip['place'] : $trip['name'] . ($is_local ? '' : ' Package')) . "\n"
+        $message = 'New Enquiry: ' . ($is_route ? $route_from . ' to ' . $trip['place'] : $trip['name'] . ($is_local ? '' : ' Package')) . "\n"
             . "Name: {$quote['name']}\nMobile: {$quote['phone']}\n"
-            . 'Pickup Location: ' . ($quote['pickup'] !== '' ? $quote['pickup'] : 'Delhi NCR') . "\n"
+            . 'Pickup Location: ' . ($quote['pickup'] !== '' ? $quote['pickup'] : ($route_from === 'Delhi' ? 'Delhi NCR' : $route_from)) . "\n"
             . 'Destination: ' . ($quote['destination'] !== '' ? $quote['destination'] : ($default_destination !== '' ? $default_destination : 'Not decided')) . "\n"
             . 'Trip Type: ' . $quote['trip_type'] . "\n"
             . 'Travel Date: ' . ($quote['travel_date'] !== '' ? date('d M Y', strtotime($quote['travel_date'])) : 'Not decided') . "\n"
@@ -98,7 +100,7 @@ $service_schema = [
     'image' => 'https://www.delhitempotravelleronrent.com/' . $trip['hero_image'],
     'url' => $canonical_url,
     'provider' => ['@id' => 'https://www.delhitempotravelleronrent.com/#business'],
-    'areaServed' => [['@type' => 'City', 'name' => 'Delhi'], ['@type' => 'Place', 'name' => $trip['kind'] === 'route' ? $trip['place'] : $trip['name']]],
+    'areaServed' => [['@type' => 'City', 'name' => $route_from], ['@type' => 'Place', 'name' => $trip['kind'] === 'route' ? $trip['place'] : $trip['name']]],
 ];
 if ($service_offers) $service_schema['offers'] = $service_offers;
 $page_schema .= '    <script type="application/ld+json">' . json_encode($service_schema, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE) . "</script>\n";
@@ -110,7 +112,7 @@ include 'header.php';
 // View helpers
 // ---------------------------------------------------------------------------
 $e = function ($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); };
-$trip_label = $is_route ? 'Delhi to ' . $trip['place'] : $trip['name'];
+$trip_label = $is_route ? $route_from . ' to ' . $trip['place'] : $trip['name'];
 $wa = function ($text) use ($whatsapp_number) { return 'https://wa.me/' . $whatsapp_number . '?text=' . rawurlencode($text); };
 $vehicle_options = array_map(function ($r) { return trim($r['seats'] . ' ' . $r['vehicle']); }, $trip['price_rows']);
 $guide_icons = ['distance' => 'fa-road', 'route' => 'fa-route', 'stops' => 'fa-mug-hot', 'places' => 'fa-map-location-dot', 'time' => 'fa-calendar-days', 'tip' => 'fa-lightbulb'];
@@ -141,8 +143,8 @@ foreach ($trips_index as $file => $t) {
 }
 $related = array_slice($related, 0, 4, true);
 // Nearby destinations (same state first, closest distance) so every route page links to its neighbours
-$nearby = [];
-if ($is_route && preg_match('/^delhi-to-(.+)-tempo-on-rent\.php$/', $current_page, $slug_match)) {
+$nearby = isset($trip['nearby']) ? $trip['nearby'] : [];
+if ($is_route && !isset($trip['nearby']) && preg_match('/^delhi-to-(.+)-tempo-on-rent\.php$/', $current_page, $slug_match)) {
     require_once 'routes-data.php';
     $this_slug = $slug_match[1];
     if (isset($routes_data[$this_slug])) {
@@ -155,7 +157,7 @@ if ($is_route && preg_match('/^delhi-to-(.+)-tempo-on-rent\.php$/', $current_pag
         }
         asort($candidates);
         foreach (array_slice($candidates, 0, 12, true) as $slug => $unused) {
-            $nearby['delhi-to-' . $slug . '-tempo-on-rent.php'] = $routes_data[$slug][0];
+            $nearby['delhi-to-' . $slug . '-tempo-on-rent.php'] = 'Delhi to ' . $routes_data[$slug][0] . ' Tempo Traveller';
         }
     }
 }
@@ -291,7 +293,7 @@ if ($is_route && preg_match('/^delhi-to-(.+)-tempo-on-rent\.php$/', $current_pag
                         <div><dt><i class="<?php echo $e($f[2]); ?>"></i><?php echo $e($f[1]); ?></dt><dd><?php echo $e($f[0]); ?></dd></div>
                     <?php endforeach; ?>
                     <div><dt><i class="fas fa-tags"></i>Starting fare</dt><dd><?php echo $e($trip['price_from'] . $trip['price_unit']); ?></dd></div>
-                    <div><dt><i class="fas fa-location-dot"></i>Pickup</dt><dd>Anywhere in Delhi NCR</dd></div>
+                    <div><dt><i class="fas fa-location-dot"></i>Pickup</dt><dd><?php echo $e($txt('pickup_dd', 'Anywhere in Delhi NCR')); ?></dd></div>
                     <div><dt><i class="fas fa-receipt"></i>Extra charges</dt><dd>Everything except fuel: toll, state tax, parking, driver allowance, driver night charge &amp; GST</dd></div>
                 </dl>
                 <div class="glance-help">
@@ -418,7 +420,7 @@ if ($is_route && preg_match('/^delhi-to-(.+)-tempo-on-rent\.php$/', $current_pag
         <div class="container">
             <div class="sec-head-left">
                 <span class="eyebrow-tag">Route Guide</span>
-                <h2>Delhi to <?php echo $e($trip['place']); ?> Route Guide</h2>
+                <h2><?php echo $e($trip_label); ?> Route Guide</h2>
                 <p>Everything you need to plan the drive, from the best route and stops to the ideal time to travel.</p>
             </div>
             <div class="guide-grid">
@@ -527,10 +529,10 @@ if ($is_route && preg_match('/^delhi-to-(.+)-tempo-on-rent\.php$/', $current_pag
                     <?php endforeach; ?>
                 </div>
                 <?php if ($nearby): ?>
-                    <h3>More tempo traveller routes near <?php echo $e($trip['place']); ?></h3>
+                    <h3><?php echo $e($txt('nearby_h3', 'More tempo traveller routes near ' . $trip['place'])); ?></h3>
                     <div class="chip-cloud">
                         <?php foreach ($nearby as $file => $name): ?>
-                            <a href="<?php echo $e($file); ?>">Delhi to <?php echo $e($name); ?> Tempo Traveller</a>
+                            <a href="<?php echo $e($file); ?>"><?php echo $e($name); ?></a>
                         <?php endforeach; ?>
                     </div>
                 <?php endif; ?>
