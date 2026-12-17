@@ -70,4 +70,9 @@ $trip = [
     ],
 ];
 
+// Outstation route pages from Ghaziabad (built by ncr-route-builder.php)
+require_once 'ncr-origins.php';
+$trip['nearby'] = ncr_city_routes('ghaziabad');
+$trip['text']['nearby_h3'] = 'Popular tempo traveller routes from Ghaziabad';
+
 include 'trip-page.php';

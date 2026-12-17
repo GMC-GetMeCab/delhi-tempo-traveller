@@ -71,4 +71,9 @@ $trip = [
     ],
 ];
 
+// Outstation route pages from Noida (built by ncr-route-builder.php)
+require_once 'ncr-origins.php';
+$trip['nearby'] = ncr_city_routes('noida');
+$trip['text']['nearby_h3'] = 'Popular tempo traveller routes from Noida';
+
 include 'trip-page.php';

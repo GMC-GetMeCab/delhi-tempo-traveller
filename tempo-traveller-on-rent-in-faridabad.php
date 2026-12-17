@@ -70,4 +70,9 @@ $trip = [
     ],
 ];
 
+// Outstation route pages from Faridabad (built by ncr-route-builder.php)
+require_once 'ncr-origins.php';
+$trip['nearby'] = ncr_city_routes('faridabad');
+$trip['text']['nearby_h3'] = 'Popular tempo traveller routes from Faridabad';
+
 include 'trip-page.php';

@@ -10,6 +10,8 @@ if (!isset($routes_data[$route_slug])) { header('Location: destinations.php', tr
 list($place, $state, $km, $is_hill, $attractions, $canonical_slug) = $routes_data[$route_slug];
 $site_url = 'https://www.delhitempotravelleronrent.com';
 if ($canonical_slug !== '') $canonical_url = $site_url . '/delhi-to-' . $canonical_slug . '-tempo-on-rent.php';
+// Set it here too (not only in header.php) so the breadcrumb and Service schema built in trip-page.php get the page URL
+else $canonical_url = $site_url . '/' . basename($_SERVER['PHP_SELF']);
 
 // Rate card (same as fleet.php): [seats, vehicle, ₹/km]
 $route_rates = [
