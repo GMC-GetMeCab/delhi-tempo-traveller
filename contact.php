@@ -47,7 +47,7 @@ $contact_faqs = [
     ['How quickly will you reply?', 'We usually reply on WhatsApp within minutes, and our team is available 24/7 on call and WhatsApp.'],
     ['What details should I share for a quote?', 'Your travel date, pickup point, destination or route, number of passengers and number of days. With these we can suggest the right vehicle and send an itemised quote.'],
     ['Which areas do you pick up from?', 'Anywhere in Delhi NCR: Delhi, New Delhi, Noida, Greater Noida, Gurugram, Ghaziabad and Faridabad, plus IGI Airport and all major Delhi railway stations.'],
-    ['Are toll, tax and parking included in the fare?', 'Toll tax, state tax and driver allowance are included in the fare. Parking and GST are extra, and a driver night charge of ₹500 applies if the driver drives between 10 PM and 6 AM.'],
+    ['Are toll, tax and parking included in the fare?', 'Per km fares include only fuel: toll tax, state tax, parking, driver allowance, the ₹500 driver night charge (driving between 10 PM and 6 AM) and GST are extra. Some trips, such as airport transfers and tour packages, have a fixed fare instead; your quote always says exactly what is included.'],
 ];
 $faq_entities = [];
 foreach ($contact_faqs as $f) {
@@ -133,7 +133,7 @@ $vehicle_options = ['12 Seater Tempo Traveller', '16 Seater Tempo Traveller', '2
                     <label class="tf full"><span>Message</span><textarea name="message" placeholder="Tell us your requirements: number of days, places to visit, luggage…"><?php echo $h($form['message']); ?></textarea></label>
                     <div class="hp-field" aria-hidden="true"><input name="honeypot" type="text" tabindex="-1" autocomplete="off"></div>
                     <button class="btn btn-primary btn-block full" type="submit" name="contact_submit" value="1"><i class="fab fa-whatsapp"></i> Send Enquiry on WhatsApp</button>
-                    <p class="form-foot full"><i class="fas fa-lock"></i> We only use your details to send your quote. Toll, state tax &amp; driver allowance included. Parking, GST &amp; ₹500 driver night charge (10 PM – 6 AM) extra.</p>
+                    <p class="form-foot full"><i class="fas fa-lock"></i> We only use your details to send your quote. Per km fares include fuel only; toll, state tax, parking, driver allowance, ₹500 night charge (10 PM – 6 AM) &amp; GST extra. Fixed-fare trips are quoted with what is included.</p>
                 </form>
             </div>
         </div>

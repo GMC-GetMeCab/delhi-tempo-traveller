@@ -3,7 +3,7 @@ $post_slug = 'rajasthan-winter-family-tour-by-tempo-traveller-8-days';
 $post_faqs = [
     ["How many days are needed for a Rajasthan family tour?", "Eight days cover Jaipur, Jodhpur and Udaipur comfortably. Add two more for Jaisalmer."],
     ["Which is the best month for Rajasthan?", "November to February. December and early January are the busiest, so book hotels early."],
-    ["What is the tempo traveller fare for an 8 day Rajasthan tour?", "A 12 seater is estimated at ₹60,000, with toll, state tax and driver allowance included. Parking and GST are extra."],
+    ["What is the tempo traveller fare for an 8 day Rajasthan tour?", "A 12 seater is estimated at ₹60,000 on the per km fare, which includes fuel only; toll, state tax, parking, driver allowance and GST are extra. Ask us for a fixed package quote if you prefer one price."],
 ];
 include 'blog-post-start.php';
 ?>
@@ -52,7 +52,7 @@ include 'blog-post-start.php';
 </table>
 </div>
 
-<p>Based on a minimum of 250 km per day. Toll, state tax and driver allowance are included; parking, GST and night charges are extra. Split among 12, it is ₹5,000 each for the vehicle.</p>
+<p>Based on a minimum of 250 km per day. Per km fares include fuel only; toll, state tax, driver allowance, parking, GST and night charges are extra. Split among 12, it is ₹5,000 each for the vehicle.</p>
 
 <h2 id="keep-children-and-elders-happy">Keep children and elders happy</h2>
 

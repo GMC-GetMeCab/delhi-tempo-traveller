@@ -62,7 +62,7 @@ include 'blog-post-start.php';
 </table>
 </div>
 
-<p>The estimate uses the minimum of 250 km per day. Toll, state tax and driver allowance are included. Parking, GST and night charges are extra.</p>
+<p>The estimate uses the minimum of 250 km per day. Per km fares include fuel only; toll, state tax and driver allowance are extra. Parking, GST and night charges are also extra.</p>
 
 <h2 id="tips-for-mixed-age-groups">Tips for mixed age groups</h2>
 

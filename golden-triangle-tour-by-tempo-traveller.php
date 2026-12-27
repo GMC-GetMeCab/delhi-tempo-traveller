@@ -45,7 +45,7 @@ include 'blog-post-start.php';
     </tbody>
 </table>
 </div>
-<p>Toll, the Rajasthan state permit and driver allowance are included; parking, GST and a ₹500 driver night charge (10 PM – 6 AM) are extra. For 12 travellers, a standard 12 seater works out to around <strong>₹3,100 per person</strong> for five days of private, door-to-door travel. See full details on our <a href="golden-triangle-tempo-package.php">Golden Triangle tempo package page</a>.</p>
+<p>Per km fares include fuel only; toll, the Rajasthan state permit, driver allowance, parking, GST and a ₹500 driver night charge (10 PM – 6 AM) are extra. For 12 travellers, a standard 12 seater works out to around <strong>₹3,100 per person</strong> for five days of private, door-to-door travel. See full details on our <a href="golden-triangle-tempo-package.php">Golden Triangle tempo package page</a>.</p>
 
 <h2 id="best-time">Best time for a Golden Triangle tour</h2>
 <ul>

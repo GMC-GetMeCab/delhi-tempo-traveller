@@ -61,7 +61,7 @@ include 'blog-post-start.php';
 </table>
 </div>
 
-<p>At ₹30 per km, with a 250 km per day minimum. Toll, state tax and driver allowance are included; parking, GST and night charges are extra.</p>
+<p>At ₹30 per km, with a 250 km per day minimum. Per km fares include fuel only; toll, state tax, driver allowance, parking, GST and night charges are extra.</p>
 
 <h2 id="keep-your-group-safe">Keep your group safe</h2>
 

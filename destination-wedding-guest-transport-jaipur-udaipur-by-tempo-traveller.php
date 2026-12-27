@@ -34,7 +34,7 @@ include 'blog-post-start.php';
 </table>
 </div>
 
-<p>A 16 seater is ₹35/km and a 20 seater ₹40/km. Toll, state tax and driver allowance are included. Parking and GST are extra. For Udaipur, many families send elders by flight and use tempo travellers for the rest of the group.</p>
+<p>A 16 seater is ₹35/km and a 20 seater ₹40/km. Per km fares include fuel only; toll, state tax and driver allowance are extra. Parking and GST are also extra. For Udaipur, many families send elders by flight and use tempo travellers for the rest of the group.</p>
 
 <h2 id="planning-checklist">Planning checklist</h2>
 

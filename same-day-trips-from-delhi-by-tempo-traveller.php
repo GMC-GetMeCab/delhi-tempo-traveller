@@ -25,7 +25,7 @@ include 'blog-post-start.php';
 </table>
 </div>
 
-<p>At ₹30 per km with a 250 km daily minimum. Toll, state tax and driver allowance are included; parking, GST and the night charge are extra. Starting before 6 AM or returning after 10 PM adds ₹500.</p>
+<p>At ₹30 per km with a 250 km daily minimum. Per km fares include fuel only; toll, state tax, driver allowance, parking, GST and the night charge are extra. Starting before 6 AM or returning after 10 PM adds ₹500.</p>
 
 <h2 id="1-agra">1. Agra</h2>
 

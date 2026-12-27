@@ -3,7 +3,7 @@ $post_slug = 'shimla-manali-mountain-tour-by-tempo-traveller-7-days';
 $post_faqs = [
     ["Is 5 days enough for Shimla and Manali?", "It is possible, but two days become only driving. Seven days is far more comfortable for groups with children or elders."],
     ["Can a tempo traveller go to Solang Valley in snow?", "Often yes, but after heavy snowfall vehicles are stopped below and local 4x4 taxis are needed for the last stretch."],
-    ["What does a Shimla Manali tempo traveller cost?", "For 7 days, a 12 seater is estimated at ₹52,500 with toll, state tax and driver allowance included. Parking and GST are extra."],
+    ["What does a Shimla Manali tempo traveller cost?", "For 7 days, a 12 seater is estimated at ₹52,500 on the per km fare, which includes fuel only; toll, state tax, parking, driver allowance and GST are extra. Ask us for a fixed package quote if you prefer one price."],
 ];
 include 'blog-post-start.php';
 ?>
@@ -49,7 +49,7 @@ include 'blog-post-start.php';
 </table>
 </div>
 
-<p>The estimate uses our minimum of 250 km a day. Toll, state tax and driver allowance are included; parking, GST and night charges are extra. Shared by 12 people, it is about ₹4,375 each. Hotels and meals are separate.</p>
+<p>The estimate uses our minimum of 250 km a day. Per km fares include fuel only; toll, state tax, driver allowance, parking, GST and night charges are extra. Shared by 12 people, it is about ₹4,375 each. Hotels and meals are separate.</p>
 
 <h2 id="snow-rules-you-should-know">Snow rules you should know</h2>
 

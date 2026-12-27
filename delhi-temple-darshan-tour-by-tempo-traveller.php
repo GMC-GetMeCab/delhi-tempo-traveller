@@ -49,7 +49,7 @@ include 'blog-post-start.php';
 
 <h2 id="how-it-is-charged">How it is charged</h2>
 
-<p>A temple tour is a local hire, quoted as a package of hours and kilometres. Toll and state tax are included. Parking and GST are extra. Tell us your pick-up point and the temples you want, and we will plan the order and send a quote.</p>
+<p>A temple tour is a local hire, quoted as a package of hours and kilometres. Toll tax, state tax, parking and GST are extra. Tell us your pick-up point and the temples you want, and we will plan the order and send a quote.</p>
 
 <h2 id="add-a-second-day">Add a second day</h2>
 

@@ -35,7 +35,7 @@ include 'blog-post-start.php';
 </table>
 </div>
 
-<p>Toll, state tax and driver allowance are included. Parking and GST are extra.</p>
+<p>Per km fares include fuel only; toll, state tax and driver allowance are extra. Parking and GST are also extra.</p>
 
 <h2 id="best-time">Best time</h2>
 

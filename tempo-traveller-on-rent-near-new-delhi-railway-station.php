@@ -5,7 +5,7 @@ $post_faqs = [
     ['Which side of New Delhi Railway Station should we exit?', 'NDLS has two entrances: the <strong>Paharganj side</strong> (near Platform 1) and the <strong>Ajmeri Gate side</strong> (near Platform 16). Tell us which side is closer to your platform, and the driver will meet you at the pickup area on that side.'],
     ['What if our train is running late?', 'Share your train number and coach details when you book. We follow the running status and adjust the pickup to the actual arrival time.'],
     ['How far is New Delhi Railway Station from Delhi airport?', 'IGI Airport Terminal 3 is roughly 17 km from New Delhi Railway Station, usually 45–60 minutes by road depending on traffic.'],
-    ['What does a tempo traveller from New Delhi Railway Station cost?', 'Local transfers are quoted as a fixed fare based on your drop point and vehicle. Outstation trips start from ₹30/km for a 12 seater. <strong>Toll tax, state tax and driver allowance are included; parking, GST and a ₹500 driver night charge (10 PM – 6 AM) are extra.</strong>'],
+    ['What does a tempo traveller from New Delhi Railway Station cost?', 'Local transfers are quoted as a fixed fare based on your drop point and vehicle. Outstation trips start from ₹30/km for a 12 seater. <strong>Per km fares include fuel only; toll tax, state tax, driver allowance, parking, GST and a ₹500 driver night charge (10 PM – 6 AM) are extra.</strong>'],
 ];
 include 'blog-post-start.php';
 ?>
@@ -58,7 +58,7 @@ include 'blog-post-start.php';
 
 <h2 id="fares">Fares for a tempo traveller from New Delhi Railway Station</h2>
 <p>Station pickups and drops within Delhi NCR are quoted as a <strong>fixed transfer fare</strong> for your drop point and vehicle. Outstation trips use our standard rates: <strong>12 seater from ₹30/km, 16 seater from ₹35/km, 20 seater from ₹40/km, 25 seater from ₹43/km</strong>, and Maharaja tempos from ₹35–40/km.</p>
-<div class="callout warn"><i class="fas fa-exclamation-triangle"></i><p><strong>Toll tax, state tax and driver allowance are included.</strong> Parking (including station parking) and GST are extra, plus a driver night charge of ₹500 if the driver drives between 10 PM and 6 AM. Get a quick estimate with our <a href="index.php#instant-quote">fare calculator</a>.</p></div>
+<div class="callout warn"><i class="fas fa-exclamation-triangle"></i><p><strong>Per km fares include fuel only; toll tax, state tax and driver allowance are extra.</strong> Parking (including station parking) and GST are also extra, plus a driver night charge of ₹500 if the driver drives between 10 PM and 6 AM. Get a quick estimate with our <a href="index.php#instant-quote">fare calculator</a>.</p></div>
 
 <h2 id="tips">Tips for a smooth station pickup</h2>
 <ol>

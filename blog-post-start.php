@@ -98,7 +98,7 @@ include 'header.php';
                 <div class="ph-card-price"><span>Starting from</span><strong>₹30<em>/km</em></strong></div>
                 <a class="btn btn-primary btn-block" href="index.php#quote"><i class="fas fa-file-invoice"></i> Get Free Quote</a>
                 <a class="btn btn-wa btn-block" href="https://wa.me/917290885949?text=<?php echo rawurlencode('Hi, I read "' . $post['title'] . '" and need a tempo traveller quote'); ?>" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
-                <small><i class="fas fa-circle-info"></i> Toll, state tax &amp; driver allowance included. Parking, GST &amp; ₹500 driver night charge (10 PM – 6 AM) extra</small>
+                <small><i class="fas fa-circle-info"></i> Per km fares include fuel only. Toll, state tax, parking, driver allowance, GST &amp; ₹500 driver night charge (10 PM – 6 AM) extra</small>
             </aside>
         </div>
     </section>

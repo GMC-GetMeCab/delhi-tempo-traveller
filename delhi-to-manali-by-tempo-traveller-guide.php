@@ -35,7 +35,7 @@ include 'blog-post-start.php';
     </tbody>
 </table>
 </div>
-<p>Local sightseeing in and around Manali (Solang, Atal Tunnel, Kullu, Manikaran) adds kilometres, but the minimum billing of 250 km per day usually covers it. Toll, Himachal entry tax and driver allowance are included; parking, GST and a ₹500 driver night charge (10 PM – 6 AM) are extra. For a group of 12, the base fare works out to roughly <strong>₹3,750 per person</strong> for the whole trip. See live vehicle options on our <a href="delhi-to-manali-tempo-on-rent.php">Delhi to Manali tempo traveller page</a>.</p>
+<p>Local sightseeing in and around Manali (Solang, Atal Tunnel, Kullu, Manikaran) adds kilometres, but the minimum billing of 250 km per day usually covers it. Per km fares include fuel only; toll, Himachal entry tax, driver allowance, parking, GST and a ₹500 driver night charge (10 PM – 6 AM) are extra. For a group of 12, the base fare works out to roughly <strong>₹3,750 per person</strong> for the whole trip. See live vehicle options on our <a href="delhi-to-manali-tempo-on-rent.php">Delhi to Manali tempo traveller page</a>.</p>
 
 <h2 id="itinerary">6-day Delhi–Manali itinerary by tempo traveller</h2>
 <ul class="itinerary">

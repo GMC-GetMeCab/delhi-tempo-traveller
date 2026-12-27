@@ -40,7 +40,7 @@ include 'blog-post-start.php';
     </tbody>
 </table>
 </div>
-<p>Toll tax, state tax and driver allowance are included in the per km rate. Outstation trips are charged for a minimum of 250 km per day. See the full <a href="tempo-traveller-on-rent-in-delhi-price-guide.php">tempo traveller price guide</a>.</p>
+<p>Per km fares include fuel only; toll tax, state tax and driver allowance are extra. Outstation trips are charged for a minimum of 250 km per day. See the full <a href="tempo-traveller-on-rent-in-delhi-price-guide.php">tempo traveller price guide</a>.</p>
 <div class="callout note"><i class="fas fa-info-circle"></i><p>Book on the <a href="delhi-to-vrindavan-tempo-on-rent.php">Delhi to Vrindavan tempo traveller</a> page. <strong>Radhe Radhe!</strong></p></div>
 <p class="photo-credit"><small>Cover photo: Apurba Biswas, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Vrindavan_Prem_Mandir_4.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>
 <?php include 'blog-post-end.php'; ?>
