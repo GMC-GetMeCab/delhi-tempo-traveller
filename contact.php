@@ -40,7 +40,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['contact_submit'])) {
 
 // Page SEO variables
 $page_title = 'Contact Us – Book a Tempo Traveller in Delhi | +91 7290885949';
-$page_description = 'Contact Delhi Tempo Traveller on Rent to book a 9–20 seater tempo traveller in Delhi NCR. Call or WhatsApp +91 7290885949, 24/7 support, instant quotes.';
+$page_description = 'Contact Delhi Tempo Traveller on Rent to book a 9–25 seater tempo traveller in Delhi NCR. Call or WhatsApp +91 7290885949, 24/7 support, instant quotes.';
 $page_css = ['pages.css'];
 
 $contact_faqs = [
@@ -92,7 +92,8 @@ $vehicle_options = ['12 Seater Tempo Traveller', '16 Seater Tempo Traveller', '2
                 <h2>Get in Touch</h2>
                 <p>Reach out to us for any inquiries, bookings, or support.</p>
                 <ul class="info-list">
-                    <li><i class="fas fa-map-marker-alt"></i><div><small>Address</small><span>Delhi NCR, India</span></div></li>
+                    <li><i class="fas fa-map-marker-alt"></i><div><small>Address</small><a href="<?php echo htmlspecialchars($biz_map_link); ?>" target="_blank" rel="noopener"><?php echo htmlspecialchars($biz_address); ?></a></div></li>
+                    <li><i class="fas fa-building"></i><div><small>Booking office (GetMeYatra)</small><span><?php echo htmlspecialchars($office_address); ?></span></div></li>
                     <li><i class="fas fa-phone-alt"></i><div><small>Phone</small><a href="tel:+917290885949">+91 7290885949</a></div></li>
                     <li><i class="fab fa-whatsapp"></i><div><small>WhatsApp</small><a href="https://wa.me/917290885949" target="_blank" rel="noopener">+91 7290885949</a></div></li>
                     <li><i class="fas fa-envelope"></i><div><small>Email</small><a href="mailto:bookingsgetmecab@gmail.com">bookingsgetmecab@gmail.com</a></div></li>
@@ -142,8 +143,8 @@ $vehicle_options = ['12 Seater Tempo Traveller', '16 Seater Tempo Traveller', '2
     <section class="pg-sec">
         <div class="container">
             <div class="map-card">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224346.48134659047!2d77.068899!3d28.527554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x52c2b7494e204dce!2sNew%20Delhi%2C%20Delhi%2C%20India!5e0!3m2!1sen!2sus!4v1700000000000" title="Delhi NCR service area map" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                <div class="map-label"><i class="fas fa-location-dot"></i><div><strong>Serving all of Delhi NCR</strong><span>Doorstep pickup · Airport · Railway stations · Hotels</span></div></div>
+                <iframe src="https://www.google.com/maps?q=<?php echo rawurlencode('Delhi Tempo Traveller on Rent, ' . $biz_address); ?>&amp;z=15&amp;output=embed" title="Map: Delhi Tempo Traveller on Rent, Begumpur, Delhi" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <div class="map-label"><i class="fas fa-location-dot"></i><div><strong>Begumpur, opposite Rohini Sector-22</strong><span>Serving all of Delhi NCR · Doorstep pickup · Airport · Railway stations</span></div></div>
             </div>
         </div>
     </section>

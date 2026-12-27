@@ -91,7 +91,7 @@ include 'header.php';
                 <span class="ph-card-eyebrow"><i class="fas fa-van-shuttle"></i> Planning this trip?</span>
                 <h2>Book a tempo traveller from Delhi</h2>
                 <ul>
-                    <li><i class="fas fa-check"></i>12, 16 &amp; 20 seater AC and Maharaja tempos</li>
+                    <li><i class="fas fa-check"></i>12, 16, 20 &amp; 25 seater AC and Maharaja tempos</li>
                     <li><i class="fas fa-check"></i>Experienced drivers, doorstep pickup in Delhi NCR</li>
                     <li><i class="fas fa-check"></i>Free, itemised quote on WhatsApp</li>
                 </ul>

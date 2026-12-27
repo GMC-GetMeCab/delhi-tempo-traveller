@@ -22,7 +22,7 @@
                     <img src="images/logo-icon.svg" alt="tempo traveller on rent in Delhi" width="44" height="44" loading="lazy">
                     <span class="logo-text"><strong>Delhi <span style="color:var(--brand)">Tempo</span></strong><small>Traveller on Rent</small></span>
                 </a>
-                <p>Delhi NCR’s trusted tempo traveller rental service. 12, 16 &amp; 20 seater AC tempo travellers and luxury Maharaja tempos with experienced drivers, for local trips, outstation tours, weddings and corporate travel.</p>
+                <p>Delhi NCR’s trusted tempo traveller rental service. 12, 16, 20 &amp; 25 seater AC tempo travellers and luxury Maharaja tempos with experienced drivers, for local trips, outstation tours, weddings and corporate travel.</p>
                 <div class="footer-social">
                     <a href="https://www.facebook.com/GetMeCabFB" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
                     <a href="https://www.instagram.com/delhitempotravelleronrent?stkn=bGZwN2JrMmcwMWVx" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
@@ -69,7 +69,8 @@
             <div class="footer-contact-col">
                 <h3>Contact Us</h3>
                 <ul class="footer-contact">
-                    <li><i class="fas fa-map-marker-alt"></i><div><small>Address</small><span>Delhi NCR, India</span></div></li>
+                    <li><i class="fas fa-map-marker-alt"></i><div><small>Address</small><a href="<?php echo htmlspecialchars($biz_map_link); ?>" target="_blank" rel="noopener"><?php echo htmlspecialchars($biz_address); ?></a></div></li>
+                    <li><i class="fas fa-building"></i><div><small>Booking office (GetMeYatra)</small><span><?php echo htmlspecialchars($office_address); ?></span></div></li>
                     <li><i class="fas fa-phone-alt"></i><div><small>Phone</small><a href="tel:+917290885949">+91 7290885949</a></div></li>
                     <li><i class="fab fa-whatsapp"></i><div><small>WhatsApp</small><a href="https://wa.me/917290885949" target="_blank" rel="noopener">+91 7290885949</a></div></li>
                     <li><i class="fas fa-envelope"></i><div><small>Email</small><a href="mailto:bookingsgetmecab@gmail.com">bookingsgetmecab@gmail.com</a></div></li>

@@ -36,23 +36,23 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['quote_submit'])) {
 }
 
 // Home page SEO variables
-$page_title = 'Tempo Traveller on Rent from Delhi | Luxury Hire Services @ Lowest Price';
+$page_title = 'Tempo Traveller on Rent in Delhi | 12, 16, 20 & 25 Seater with Driver';
 $meta_title = $page_title;
-$page_description = 'Book tempo traveller on rent from Delhi for outstation tours and local sightseeing. 9, 12, 16, 20, 26 seater & Force Urbania with driver at best per km rates.';
-$meta_keywords = 'tempo traveller on rent from delhi, tempo traveller hire in delhi, tempo traveller booking delhi, outstation tempo traveller from delhi, luxury tempo traveller hire delhi, force urbania on rent in delhi, tempo traveller rent per km in delhi';
-$og_title = 'Tempo Traveller on Rent from Delhi | Luxury Hire Services';
-$og_description = 'Book 9 to 26 seater luxury tempo travellers & Force Urbania on rent from Delhi for outstation and local trips at lowest per km rates. Verified drivers.';
-$twitter_title = 'Tempo Traveller on Rent from Delhi | Luxury Hire Services';
+$page_description = 'Tempo traveller on rent in Delhi with driver: 12, 16, 20 and 25 seater AC tempo travellers and Maharaja tempos from ₹30/km. Begumpur, opp. Rohini Sector-22. Call 24/7: +91 7290885949.';
+$meta_keywords = 'tempo traveller on rent in delhi, tempo traveller hire in delhi, 12 seater tempo traveller delhi, 16 seater tempo traveller delhi, 20 seater tempo traveller delhi, maharaja tempo traveller delhi, tempo traveller rohini';
+$og_title = 'Tempo Traveller on Rent in Delhi | 12, 16, 20 & 25 Seater';
+$og_description = '12, 16, 20 and 25 seater AC tempo travellers and 9 to 16 seater Maharaja tempos with driver, from ₹30/km. Pickup anywhere in Delhi NCR.';
+$twitter_title = 'Tempo Traveller on Rent in Delhi | 12, 16, 20 & 25 Seater';
 $twitter_description = 'Affordable & luxury tempo traveller hire in Delhi NCR for outstation tours, family trips, and corporate events with experienced drivers.';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/';
 $page_css = ['blog.css', 'home.css'];
 
 $home_faqs = [
-    ['What seating configurations are available in your fleet?', 'We maintain a wide range of operational fleet models, including 9 seater, 12 seater, 16 seater, 20 seater, and 26 seater tempo travellers, alongside custom Force Urbania and luxury Maharaja recliners.'],
-    ['Are your drivers experienced with difficult mountain terrains?', 'Every driver assigned to outstation routes holds a valid commercial driving license, undergoes verified background checks, and possesses extensive experience driving hilly roads across Himachal Pradesh, Uttarakhand, and Jammu & Kashmir.'],
-    ['How are interstate taxes, tolls, and parking handled during outstation trips?', 'Interstate passenger permits, highway toll charges, state entry taxes, and local parking fees are billed strictly as per actual government receipts or can be integrated upfront into a customized, all-inclusive package based on your preference.'],
-    ['Can we inspect the vehicle in person before confirming our reservation?', 'We welcome client visits to our operational yards across Delhi NCR to inspect vehicle cleanliness, check seating comfort, and test cabin amenities prior to completing your booking deposit.'],
-    ['What amenities are included inside your luxury tempo travellers?', 'Our luxury and executive models feature individual pushback recliners, individual mobile charging points, dual-zone air conditioning, LED televisions with multimedia audio, ambient roof lighting, and dedicated rear luggage trunks.'],
+    ['Which tempo travellers can I book?', '12, 16, 20 and 25 seater AC tempo travellers, and 9/12 and 16 seater Maharaja tempos with recliner seats. Outstation rates start at ₹30/km for the 12 seater, ₹35/km for the 16 seater, ₹40/km for the 20 seater and ₹43/km for the 25 seater; Maharaja tempos are ₹35/km (9/12 seater) and ₹40/km (16 seater).'],
+    ['What is included in the per km rate?', 'Only fuel. Toll tax, state tax, parking, driver allowance, driver night charge and GST are extra and are told to you before you book. Outstation trips are billed for at least 250 km a day, and the AC is switched off in hilly areas.'],
+    ['Where do you pick up from?', 'From anywhere in Delhi NCR: your home, hotel, office, IGI Airport or a railway station, and from Noida, Gurugram, Ghaziabad and Faridabad. Our office is in Begumpur, opposite Rohini Sector-22, so pickups in Rohini, Pitampura and North Delhi are the quickest.'],
+    ['Can I hire a tempo traveller for local use in Delhi?', 'Yes. Besides outstation trips we do local hire in Delhi NCR for weddings, airport and station transfers, office outings and city sightseeing. Call or WhatsApp us with the date, hours and places for a quote.'],
+    ['How do I book?', 'Call or WhatsApp +91 7290885949 (24/7) or fill in the quote form on this page with your date, pickup, destination and group size. We send a clear quote with the extras listed, and the booking is confirmed once you agree.'],
 ];
 // Home page structured data, printed in <head> by header.php instead of the shared site schema
 $skip_site_schema = true;
@@ -73,8 +73,10 @@ $page_schema = <<<'SCHEMA'
       "priceRange": "₹₹",
       "address": {
         "@type": "PostalAddress",
+        "streetAddress": "B/2A, Khasra No-16/5, Near Jai Mata Bakery, Opposite Rohini Sector-22, Begumpur",
         "addressLocality": "Delhi",
         "addressRegion": "Delhi",
+        "postalCode": "110086",
         "addressCountry": "IN"
       },
       "openingHoursSpecification": {
@@ -121,40 +123,48 @@ $page_schema = <<<'SCHEMA'
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "9 Seater Luxury Tempo Traveller Hire",
-              "description": "Premium 1x1 Maharaja seating tempo traveller for small family trips and outstation travel from Delhi."
-            }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
               "name": "12 Seater Tempo Traveller on Rent",
-              "description": "Comfortable 2x1 seating tempo traveller for family vacations and outstation group tours."
+              "description": "2x1 pushback seats, AC, from ₹30/km."
             }
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "16 Seater Luxury Tempo Traveller Delhi",
-              "description": "Executive modified pushback seat tempo traveller for weddings, corporate tours, and holiday travel."
+              "name": "16 Seater Tempo Traveller on Rent",
+              "description": "Pushback seats, AC, large windows, from ₹35/km."
             }
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "20 to 26 Seater Tempo Traveller Hire",
-              "description": "Large passenger tempo traveller coaches for wedding groups, institutional groups, and events."
+              "name": "20 Seater Tempo Traveller on Rent",
+              "description": "For weddings and large groups, AC, from ₹40/km."
             }
           },
           {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Force Urbania on Rent in Delhi",
-              "description": "Modern monocoque luxury passenger van rental with advanced European ride safety and individual AC vents."
+              "name": "25 Seater Tempo Traveller on Rent",
+              "description": "For school trips and big groups, AC, from ₹43/km."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "9/12 Seater Maharaja Tempo Traveller",
+              "description": "Recliner seats and luxury interiors, from ₹35/km."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "16 Seater Maharaja Tempo Traveller",
+              "description": "Recliner seats for VIP and corporate groups, from ₹40/km."
             }
           }
         ]
@@ -164,7 +174,7 @@ $page_schema = <<<'SCHEMA'
       "@type": "WebPage",
       "@id": "https://www.delhitempotravelleronrent.com/#webpage",
       "url": "https://www.delhitempotravelleronrent.com/",
-      "name": "Tempo Traveller on Rent in Delhi | Luxury Fleet Services",
+      "name": "Tempo Traveller on Rent in Delhi | 12, 16, 20 & 25 Seater with Driver",
       "description": "Book luxury tempo travellers on rent from Delhi for local sightseeing and outstation trips with experienced drivers at honest rates.",
       "inLanguage": "en",
       "isPartOf": {
@@ -177,53 +187,15 @@ $page_schema = <<<'SCHEMA'
     {
       "@type": "FAQPage",
       "@id": "https://www.delhitempotravelleronrent.com/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What seating configurations are available in your fleet?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We maintain a wide range of operational fleet models, including 9 seater, 12 seater, 16 seater, 20 seater, and 26 seater tempo travellers, alongside custom Force Urbania and luxury Maharaja recliners."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are your drivers experienced with difficult mountain terrains?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Every driver assigned to outstation routes holds a valid commercial driving license, undergoes verified background checks, and possesses extensive experience driving hilly roads across Himachal Pradesh, Uttarakhand, and Jammu & Kashmir."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How are interstate taxes, tolls, and parking handled during outstation trips?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Interstate passenger permits, highway toll charges, state entry taxes, and local parking fees are billed strictly as per actual government receipts or can be integrated upfront into a customized, all-inclusive package based on your preference."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can we inspect the vehicle in person before confirming our reservation?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We welcome client visits to our operational yards across Delhi NCR to inspect vehicle cleanliness, check seating comfort, and test cabin amenities prior to completing your booking deposit."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What amenities are included inside your luxury tempo travellers?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Our luxury and executive models feature individual pushback recliners, individual mobile charging points, dual-zone air conditioning, LED televisions with multimedia audio, ambient roof lighting, and dedicated rear luggage trunks."
-          }
-        }
-      ]
+      "mainEntity": %FAQ%
     }
   ]
 }
 </script>
 SCHEMA;
+$page_schema = str_replace('%FAQ%', json_encode(array_map(function ($f) {
+    return ['@type' => 'Question', 'name' => $f[0], 'acceptedAnswer' => ['@type' => 'Answer', 'text' => $f[1]]];
+}, $home_faqs), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), $page_schema);
 $page_schema .= "\n";
 
 include 'header.php';
@@ -257,39 +229,42 @@ $packages = [
     ['pilgrimage-tempo-package.php', 'Pilgrimage Tours', 'pilgrimage', '10-15 Days', '₹30/km'],
     ['wildlife-tempo-package.php', 'Wildlife Safari Tour', 'wildlife', '5-7 Days', '₹30/km'],
 ];
-$reviews = [
-    ['Excellent service! The tempo traveller was spotless and the driver was very professional. Made our family trip to Agra so comfortable.', 'Rahul Sharma', 'Delhi', 'Family trip to Agra'],
-    ['Best rates in Delhi and the booking process was smooth. The 16-seater was perfect for our office outing. Highly recommended!', 'Priya Kapoor', 'Gurgaon', 'Office outing'],
-    ['On time, clean vehicle, polite driver. Everything was perfect. Will definitely book again for our next trip.', 'Amit Verma', 'Noida', 'Weekend getaway'],
-];
-$guide_intro = 'Finding comfortable, safe, and dependable group transport in the national capital begins with choosing a proven fleet operator. When planning family vacations, corporate retreats, pilgrimage circuits, or destination weddings, booking individual cabs fragments the journey and creates unnecessary logistical headaches. Choosing a tempo traveller on rent from delhi allows your entire group to travel together seamlessly in pushback comfort, backed by deep luggage space, dedicated charging points, and experienced chauffeurs who know northern Indian highways thoroughly. Our fleet is maintained to rigorous safety benchmarks, providing an effortless door-to-door transit experience from anywhere across Delhi NCR.';
-$guide_groups = [
-    ['Hire &amp; Booking', [
-        ['fa-van-shuttle', 'Tempo Traveller Hire in Delhi', 'Navigating urban traffic or setting off on long highway stretches demands vehicles configured specifically for group comfort. Opting for tempo traveller hire in delhi guarantees vehicles equipped with dual-zone air conditioning, individual AC vents, wide panoramic windows, and ergonomic seating arrangements. Whether your pickup is scheduled at Indira Gandhi International Airport (IGI T3/T1), New Delhi Railway Station, or your doorstep in South, West, North, or East Delhi, our drivers arrive promptly to ensure your trip starts on schedule.'],
-        ['fa-file-signature', 'Tempo Traveller Booking Delhi', 'Securing reliable group transportation should never involve complex back-and-forth negotiations or hidden fees. We simplify tempo traveller booking delhi through a verified direct-booking workflow where you receive clear billing breakdowns, transparent per-kilometer rates, driver allowances, and state toll details upfront. Booking in advance guarantees vehicle availability during peak wedding seasons, holiday weekends, and major festival dates.'],
-        ['fa-mountain-sun', 'Outstation Tempo Traveller from Delhi', 'Delhi serves as the primary gateway to northern India\'s most sought-after holiday destinations, pilgrim hubs, and business zones. Booking an outstation tempo traveller from delhi gives your travel group the freedom to explore scenic mountain routes like Manali, Shimla, Dharamshala, and Mussoorie, cultural circuits like Jaipur, Agra, and Udaipur, or sacred corridors including Haridwar, Rishikesh, Char Dham, and Mathura-Vrindavan. Every vehicle assigned for outstation journeys undergoes rigorous multi-point mechanical inspections prior to departure, ensuring peak engine performance, crisp braking systems, and dependable hill-climb capabilities.'],
-        ['fa-award', 'Best Tempo Traveller Service in Delhi', 'Quality fleet management and genuine customer care define the best tempo traveller service in delhi. We maintain strict hygiene protocols, ensuring every cabin is thoroughly sanitized, deep-cleaned, vacuumed, and scented before every single trip. Combined with punctual pickups, courteous chauffeurs, GPS-monitored vehicles, and 24/7 dedicated fleet support throughout your route, your group enjoys complete peace of mind from pickup until final drop-off.'],
-        ['fa-user-tie', 'Tempo Traveller Rental in Delhi with Driver', 'Driving through congested city corridors or navigating steep, hairpin mountain bends requires seasoned highway expertise. Our tempo traveller rental in delhi with driver pairs your chosen vehicle with verified commercial drivers who bring extensive experience navigating hill routes across Himachal Pradesh, Uttarakhand, and Jammu &amp; Kashmir, as well as high-speed expressways like the Yamuna Expressway, Western Peripheral Expressway, and Delhi-Mumbai Expressway. Our chauffeurs prioritize passenger safety, follow lane discipline, and assist with luggage loading and unloading at every stop.'],
-        ['fa-crown', 'Luxury Tempo Traveller Hire Delhi', 'Elevate your travel experience with premium executive modifications designed for VIP corporate delegations, royal wedding parties, and luxury family holidays. Choosing luxury tempo traveller hire delhi provides plush leatherette recliner seats, Maharaja captain chairs, personalized LED reading lamps, ambient cabin mood lighting, smart LED television screens with onboard entertainment systems, high-fidelity sound, and motorized footrests. It combines the comfort of private business-class aviation with highway transit.'],
-        ['fa-map-location-dot', 'Tempo Traveller on Rent in Delhi NCR', 'Our active operations span the entire National Capital Region, offering timely dispatch across Noida, Greater Noida, Gurgaon (Gurugram), Ghaziabad, and Faridabad. Reserving a tempo traveller on rent in delhi ncr ensures you never have to pay dead-mileage costs or deal with multiple regional transfer vendors. Whether organizing corporate employee transit across Cyber City and Noida Sector 62 or coordinating family pickups across Indirapuram and DLF Phase 5, our widespread network covers your route seamlessly.'],
+// Home page guide: one plain guide about hiring a tempo traveller in Delhi (the seater pages have the details)
+$guide_intro = 'A tempo traveller keeps your whole group in one vehicle, with one driver, one bill and room for everyone\'s luggage. Here is what to know before you hire one in Delhi: which size to pick, what it costs, what is included and how booking works.';
+$guide_sections = [
+    ['fa-people-group', 'Which size do you need?', [
+        'Count everyone who is travelling, including children, and leave a little room for luggage. A <a href="12-seater-tempo-traveller-on-rent-in-delhi.php">12 seater tempo traveller</a> suits a family or a group of friends of 8 to 11 people. The <a href="16-seater-tempo-traveller-on-rent-in-delhi.php">16 seater</a> is the usual choice for office teams and two families travelling together, and the <a href="20-seater-tempo-traveller-on-rent-in-delhi.php">20 seater</a> and 25 seater are for weddings, school trips and large groups.',
+        'If comfort matters more than seats, the <a href="maharaja-tempo-traveller-on-rent-in-delhi.php">Maharaja tempo traveller</a> (9/12 or 16 seats) has recliner seats and a more spacious cabin. Not sure? Tell us the group size and the route and we will suggest the right vehicle.',
     ]],
-    ['Choose by Seating', [
-        ['fa-couch', '9 Seater Tempo Traveller on Rent in Delhi', 'For nuclear families, executive project groups, or close-knit friends traveling together, our 9 seater tempo traveller on rent in delhi is an ideal, compact solution. Configured in an ultra-luxurious 1x1 seating layout, this variant offers expansive legroom, wide armrests, individual recliners, and generous rear trunk space without the bulky footprint of larger commercial coaches. It navigates narrower city streets and hill roads with remarkable agility.'],
-        ['fa-people-roof', '12 Seater Tempo Traveller Hire in Delhi', 'The classic favorite for medium-sized family holidays and weekend getaways, our 12 seater tempo traveller hire in delhi features a comfortable 2x1 seating plan. This layout delivers optimal weight balance, comfortable middle aisle clearance, individual bottle holders, and generous overhead parcel racks. It effortlessly accommodates twelve passengers alongside their travel bags for trips to Agra, Jaipur, or Rishikesh.'],
-        ['fa-people-group', '16 Seater Luxury Tempo Traveller Delhi', 'Accommodating extended families, wedding entourages, and office departments requires substantial space and superior suspension. Our 16 seater luxury tempo traveller delhi balances generous seating volume with custom executive features, including individual charging points at each row, upgraded air suspension to smooth out rough road stretches, large luggage boots, and surround-sound audio systems that keep long journeys lively and comfortable.'],
-        ['fa-van-shuttle', '20 Seater Tempo Traveller on Rent Delhi', 'Eliminating the need to coordinate multiple smaller cabs, our 20 seater tempo traveller on rent delhi delivers significant cost savings and keeps large tour groups together. Perfectly aligned for academic field trips, corporate offsites, and destination wedding transport, this spacious coach variant offers ample headroom, wide gangways, and powerful dual air conditioning blowers that maintain a consistent, cool cabin climate across hot summer drives.'],
-        ['fa-bus', '26 Seater Tempo Traveller Hire Delhi', 'The largest configuration available in the light commercial passenger vehicle segment, the 26 seater tempo traveller hire delhi serves as an agile alternative to full-sized buses. It provides generous 2x2 seating, commercial-grade luggage storage compartments, wide viewing windows, and reinforced chassis construction. It comfortably handles large wedding parties and large institutional delegations while retaining permission to traverse mountain highways where heavy 40-seater buses face movement restrictions.'],
-        ['fa-shuttle-van', 'Force Urbania on Rent in Delhi', 'Experience next-generation van architecture by booking the cutting-edge force urbania on rent in delhi. Engineered with European-standard safety frameworks, monocoque structural bodies, independent front suspensions, dual front airbags, all-wheel disc brakes with ABS and EBD, and whisper-quiet cabin acoustics, the Force Urbania redefines highway transit. Available in short, medium, and long wheelbase setups, it provides an exceptionally smooth, car-like ride quality for discerning travelers.'],
+    ['fa-indian-rupee-sign', 'What does it cost?', [
+        'Outstation trips are charged per kilometre: ₹30/km for the 12 seater, ₹35/km for the 16 seater, ₹40/km for the 20 seater and ₹43/km for the 25 seater. Maharaja tempos are ₹35/km (9/12 seater) and ₹40/km (16 seater). A day is billed for at least 250 km.',
+        'For example, a same-day Delhi – Agra – Delhi trip is about 460 km, so a 12 seater comes to about ₹13,800 plus the extras below. The <a href="#instant-quote">fare calculator</a> above gives you an estimate for any route in a few seconds.',
     ]],
-    ['Rates &amp; Pricing', [
-        ['fa-road', 'Tempo Traveller Rent Per Km in Delhi', 'Transparency forms the foundation of our billing framework. When calculating your total trip budget, our tempo traveller rent per km in delhi starts with clearly defined baseline rates based on the chosen seating configuration, whether standard, executive, or luxury Maharaja. Outstation charges are computed based on standard daily minimum running distances, allowing you to estimate travel costs accurately without facing surprise bills or hidden add-ons at the end of your tour.'],
-        ['fa-calendar-day', 'Tempo Traveller Rate Per Day Delhi', 'For local Delhi sightseeing, multi-day wedding duties, business conferences, or event transit within city boundaries, hiring via fixed daily packages delivers convenience and value. Our tempo traveller rate per day delhi includes pre-packaged 8-Hour / 80-Kilometer and 12-Hour / 120-Kilometer slabs. This structure lets you visit landmarks like Red Fort, Qutub Minar, India Gate, and Akshardham Temple at your own pace without keeping a running meter running in your head.'],
-        ['fa-piggy-bank', 'Cheap Tempo Traveller Hire in Delhi', 'Cost-effective group travel does not require sacrificing clean upholstery, working air conditioners, or courteous drivers. Our cheap tempo traveller hire in delhi focuses on practical value, maintaining pristine, mechanically dependable standard-trim vehicles that offer reliable transportation for budget-conscious schools, sports teams, and volunteer organizations seeking the best return on their transportation spend.'],
-        ['fa-tags', 'Lowest Price Tempo Traveller Delhi', 'Through direct fleet ownership and proactive internal mechanical maintenance, we eliminate third-party commission middle layers to offer the lowest price tempo traveller delhi. You deal directly with the genuine fleet owner and service provider, ensuring verified vehicle conditions, exact model allocations, and market-competitive pricing for your group itinerary.'],
+    ['fa-receipt', 'What is included and what is extra', [
+        'The per km rate includes fuel. Toll tax, state tax, parking, driver allowance, driver night charge and GST are extra, and we list them in your quote before you book, so the final bill has no surprises. On hill routes the AC is switched off, as the climb needs the engine\'s full power.',
     ]],
-    ['Contact &amp; Booking', [
-        ['fa-phone-alt', 'Tempo Traveller Contact Number Delhi', 'Immediate trip consultations, route planning assistance, fleet selection advice, and instant quotations are readily available. Connect directly with our dispatch desk through our official tempo traveller contact number delhi at <a href="tel:+917290885949">+91-7290885949</a> or via instant messaging. Our fleet managers remain available around the clock to assist you with vehicle selection, custom itinerary pricing, and last-minute emergency bookings.'],
-        ['fa-laptop', 'Online Tempo Traveller Booking Delhi', 'Complete your transport arrangements anytime from your smartphone or desktop computer. Our portal for online tempo traveller booking delhi enables you to compare vehicle seating configurations, review interior layouts, specify custom pickup and drop points, and receive formal digital booking confirmations with minimal effort. Secure your vehicle today and travel across India with unmatched dependability and comfort.'],
+    ['fa-location-dot', 'Pickup from anywhere in Delhi NCR', [
+        'We are based in Begumpur, opposite Rohini Sector-22, so pickups in Rohini, Pitampura, Shalimar Bagh, Prashant Vihar, Bawana, Narela and the rest of North Delhi are quick. We pick up across Delhi as well, from homes, hotels and offices, from IGI Airport and from the New Delhi, Old Delhi and Hazrat Nizamuddin railway stations.',
+        'Groups starting outside Delhi can book from <a href="tempo-traveller-on-rent-in-noida.php">Noida</a>, <a href="tempo-traveller-on-rent-in-gurgaon.php">Gurugram</a>, <a href="tempo-traveller-on-rent-in-ghaziabad.php">Ghaziabad</a> and <a href="tempo-traveller-on-rent-in-faridabad.php">Faridabad</a>.',
+    ]],
+    ['fa-scale-balanced', 'One tempo traveller or several cars?', [
+        'For a group of 10 or more, one tempo traveller is usually cheaper than three or four cabs: you pay one driver, one set of tolls and one parking fee, and nobody gets left behind at a dhaba or a wrong turn. The group stays together, plans change in one phone call and there is space for everyone\'s bags in one place.',
+        'Cars still make sense for a small family of four, or when people start from very different places. For groups of 30 and more, a bus may suit better. Our guides on <a href="12-16-20-seater-tempo-traveller-which-to-choose.php">choosing between a 12, 16 and 20 seater</a> and <a href="tempo-traveller-vs-force-urbania-vs-mini-bus.php">tempo traveller vs Force Urbania vs mini bus</a> explain the choice in more detail.',
+    ]],
+    ['fa-mountain', 'Planning a hill trip from Delhi', [
+        'For Manali, Shimla, Nainital, Mussoorie or the Char Dham, start early in the morning so the mountain part of the drive happens in daylight, and plan a night halt on longer routes instead of driving straight through. Keep a day spare in winter and in the monsoon, when roads can close for a few hours.',
+        'Our drivers do these routes regularly and know the safe halts and food stops on the way. Remember that the AC is switched off on hill climbs, so carry a light jacket even in summer, and keep medicines for travel sickness handy for children and elders.',
+    ]],
+    ['fa-champagne-glasses', 'Weddings, events and local hire', [
+        'For weddings in Delhi NCR, tempo travellers move guests between the hotel, the venue and the station without a fleet of cars to manage. Tell us the number of guests, the timings and the places, and we will suggest how many vehicles you need and plan the rounds.',
+        'We also do local hire for office outings, airport and station transfers, school and college trips and city sightseeing in Delhi. Share the date, the hours you need and the places to visit, and we will send a quote for the day.',
+    ]],
+    ['fa-route', 'Popular trips from Delhi', [
+        'The most booked trips are weekend runs to <a href="delhi-to-agra-tempo-on-rent.php">Agra</a> (about 230 km), <a href="delhi-to-jaipur-tempo-on-rent.php">Jaipur</a> (280 km), <a href="delhi-to-haridwar-tempo-on-rent.php">Haridwar</a> and <a href="delhi-to-rishikesh-tempo-on-rent.php">Rishikesh</a> (220 to 240 km), and longer hill trips to <a href="delhi-to-manali-tempo-on-rent.php">Manali</a>, <a href="delhi-to-nainital-tempo-on-rent.php">Nainital</a> and <a href="delhi-to-mussoorie-tempo-on-rent.php">Mussoorie</a>. Pilgrim groups book the <a href="chardham-tempo-package.php">Char Dham Yatra</a> and Mathura – Vrindavan.',
+        'For weddings and events in Delhi, one or two tempo travellers often work out cheaper and simpler than a fleet of cars, and everyone arrives together.',
+    ]],
+    ['fa-circle-check', 'How booking works', [
+        'Call or WhatsApp <a href="tel:+917290885949">+91 7290885949</a> (we answer 24/7) or fill in the quote form at the top of this page. Share your travel date, pickup point, destination and number of people. We send you a clear quote with the vehicle, the rate and the extras, and your booking is confirmed once you agree. Book early for wedding dates, long weekends and the summer holidays, when vehicles get booked fast.',
     ]],
 ];
 function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlencode($text); }
@@ -306,7 +281,7 @@ function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlenco
                 <p class="hero-lead">Comfortable, safe and affordable group travel across Delhi NCR and North India. Hire a 12, 16, 20 or 25 seater AC tempo traveller or a luxury Maharaja tempo with an experienced driver, starting at just ₹30/km.</p>
                 <ul class="hero-points">
                     <li><i class="fas fa-check"></i>Experienced drivers who know every North India route</li>
-                    <li><i class="fas fa-check"></i>Clean, well-maintained AC vehicles from 9 to 20 seats</li>
+                    <li><i class="fas fa-check"></i>Clean, well-maintained AC vehicles from 9 to 25 seats</li>
                     <li><i class="fas fa-check"></i>Transparent pricing: only fuel included, all extras shared upfront</li>
                 </ul>
                 <div class="hero-actions">
@@ -533,7 +508,7 @@ function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlenco
                 <span class="eyebrow-tag">Why Choose Us</span>
                 <h2>About Our Tempo Traveller Rental Service in Delhi</h2>
                 <p>With over 10 years of experience, we are one of Delhi’s most trusted tempo traveller rental services. We specialise in group travel: family holidays, pilgrimages, corporate outings, weddings and airport transfers across Delhi NCR and North India.</p>
-                <p>Our fleet of well-maintained tempo travellers ranges from 9 to 20 seats, with pushback or recliner seats, powerful AC and charging points. Every vehicle is driven by a professional, courteous driver who knows Delhi NCR and the hills like the back of their hand.</p>
+                <p>Our fleet of well-maintained tempo travellers ranges from 9 to 25 seats, with pushback or recliner seats, powerful AC and charging points. Every vehicle is driven by a professional, courteous driver who knows Delhi NCR and the hills like the back of their hand.</p>
                 <div class="why-list">
                     <div class="why-item"><i class="fas fa-user-tie"></i><div><h3>Professional drivers</h3><p>Experienced, polite and route-trained.</p></div></div>
                     <div class="why-item"><i class="fas fa-shield-alt"></i><div><h3>Safe &amp; insured</h3><p>Fully insured fleet with valid permits.</p></div></div>
@@ -608,23 +583,10 @@ function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlenco
     <section class="sec sec-soft" id="reviews">
         <div class="container">
             <div class="sec-head">
-                <span class="eyebrow-tag">Customer Reviews</span>
-                <h2 class="section-title">What Our Clients Say</h2>
+                <span class="eyebrow-tag">Reviews on Google</span>
+                <h2 class="section-title">Customer Reviews</h2>
             </div>
-            <div class="reviews-grid">
-                <?php foreach ($reviews as $rv):
-                    $initials = implode('', array_map(function ($w) { return $w[0]; }, explode(' ', $rv[1]))); ?>
-                    <figure class="review reveal">
-                        <div class="stars" aria-label="5 out of 5 stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                        <blockquote>“<?php echo $rv[0]; ?>”</blockquote>
-                        <figcaption class="review-author">
-                            <span class="avatar"><?php echo $initials; ?></span>
-                            <div><strong><?php echo $rv[1]; ?></strong><span><?php echo $rv[2]; ?> · <?php echo $rv[3]; ?></span></div>
-                        </figcaption>
-                    </figure>
-                <?php endforeach; ?>
-            </div>
-            <div class="center-cta"><a class="btn btn-outline" href="testimonials.php">Read more reviews <i class="fas fa-arrow-right"></i></a></div>
+            <?php include 'google-reviews.php'; ?>
         </div>
     </section>
 
@@ -632,21 +594,18 @@ function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlenco
     <section class="sec" id="guide">
         <div class="container">
             <div class="sec-head">
-                <span class="eyebrow-tag">Complete Guide</span>
-                <h2 class="section-title">Tempo Traveller on Rent from Delhi</h2>
+                <span class="eyebrow-tag">Guide</span>
+                <h2 class="section-title">Tempo Traveller on Rent in Delhi: What to Know</h2>
                 <p class="section-sub guide-intro"><?php echo $guide_intro; ?></p>
             </div>
-            <?php foreach ($guide_groups as $group): ?>
-                <p class="guide-label"><?php echo $group[0]; ?></p>
-                <div class="guide-grid">
-                    <?php foreach ($group[1] as $item): ?>
-                        <article class="guide-card">
-                            <h2><i class="fas <?php echo $item[0]; ?>"></i><?php echo $item[1]; ?></h2>
-                            <p><?php echo $item[2]; ?></p>
-                        </article>
-                    <?php endforeach; ?>
-                </div>
-            <?php endforeach; ?>
+            <div class="guide-grid">
+                <?php foreach ($guide_sections as $g): ?>
+                    <article class="guide-card">
+                        <h3><i class="fas <?php echo $g[0]; ?>"></i><?php echo $g[1]; ?></h3>
+                        <?php foreach ($g[2] as $para): ?><p><?php echo $para; ?></p><?php endforeach; ?>
+                    </article>
+                <?php endforeach; ?>
+            </div>
             <div class="center-cta guide-cta">
                 <a class="btn btn-primary" href="#quote"><i class="fas fa-file-invoice"></i> Book Online</a>
                 <a class="btn btn-outline" href="tel:+917290885949"><i class="fas fa-phone-alt"></i> Call +91 7290885949</a>

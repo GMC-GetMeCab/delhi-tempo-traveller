@@ -5,12 +5,6 @@ $page_description = 'Learn about Delhi Tempo Traveller on Rent – a trusted Del
 $page_css = ['pages.css'];
 
 include 'header.php';
-
-$about_reviews = [
-    ['Excellent service! The tempo traveller was spotless and the driver was very professional. Made our family trip to Agra so comfortable.', 'Rahul Sharma', 'Delhi'],
-    ['Best rates in Delhi and the booking process was smooth. The 16-seater was perfect for our office outing. Highly recommended!', 'Priya Kapoor', 'Gurgaon'],
-    ['On time, clean vehicle, polite driver. Everything was perfect. Will definitely book again for our next trip.', 'Amit Verma', 'Noida'],
-];
 ?>
 
 <main class="pg">
@@ -144,19 +138,10 @@ $about_reviews = [
     <section class="pg-sec pg-soft">
         <div class="container">
             <div class="pg-head">
-                <span class="eyebrow-tag">Customer Reviews</span>
-                <h2 class="section-title">What Our Clients Say</h2>
+                <span class="eyebrow-tag">Reviews on Google</span>
+                <h2 class="section-title">Customer Reviews</h2>
             </div>
-            <div class="pg-reviews">
-                <?php foreach ($about_reviews as $rv): $ini = implode('', array_map(function ($w) { return strtoupper(substr($w, 0, 1)); }, explode(' ', $rv[1]))); ?>
-                    <figure class="pg-review">
-                        <div class="stars" aria-label="5 out of 5 stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                        <blockquote>“<?php echo $rv[0]; ?>”</blockquote>
-                        <figcaption><span class="avatar"><?php echo $ini; ?></span><span><strong><?php echo $rv[1]; ?></strong><small><?php echo $rv[2]; ?></small></span></figcaption>
-                    </figure>
-                <?php endforeach; ?>
-            </div>
-            <div class="center"><a class="btn btn-outline" href="testimonials.php">Read more reviews <i class="fas fa-arrow-right"></i></a></div>
+            <?php include 'google-reviews.php'; ?>
         </div>
     </section>
 </main>

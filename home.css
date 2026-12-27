@@ -414,9 +414,12 @@
 .guide-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .guide-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 26px; }
 .guide-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
-.guide-card h2 { display: flex; align-items: center; gap: 12px; font-size: 1.12rem; line-height: 1.35; margin-bottom: 12px; }
-.guide-card h2 i { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; background: var(--brand-50); color: var(--brand-600); font-size: 0.95rem; flex-shrink: 0; }
+.guide-card h2, .guide-card h3 { display: flex; align-items: center; gap: 12px; font-size: 1.12rem; line-height: 1.35; margin-bottom: 12px; }
+.guide-card h2 i, .guide-card h3 i { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; background: var(--brand-50); color: var(--brand-600); font-size: 0.95rem; flex-shrink: 0; }
 .guide-card p { font-size: 0.94rem; color: var(--text); }
+.guide-card p + p { margin-top: 10px; }
+.guide-card a { color: var(--brand-600); font-weight: 600; }
+.guide-grid { margin-top: 32px; }
 .guide-cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
 /* Justified body text */
@@ -449,3 +452,4 @@
     .promo-card::before { background: linear-gradient(180deg, rgba(11, 18, 32, 0.55) 0%, rgba(11, 18, 32, 0.92) 100%); }
 }
 .stat strong span[data-count] { font-size: inherit; color: inherit; font-weight: inherit; }
+

@@ -142,7 +142,7 @@
 /* Map */
 .map-card { border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); background: #e5e7eb; position: relative; }
 .map-card iframe { display: block; width: 100%; height: 420px; border: 0; }
-.map-label { position: absolute; left: 20px; top: 20px; display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-radius: 14px; background: #fff; box-shadow: var(--shadow-lg); }
+.map-label { position: absolute; left: 20px; bottom: 34px; display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-radius: 14px; background: #fff; box-shadow: var(--shadow-lg); }
 .map-label i { color: var(--brand); font-size: 1.2rem; }
 .map-label strong { display: block; color: var(--ink); }
 .map-label span { font-size: 0.85rem; color: var(--muted); }
@@ -175,5 +175,5 @@
     .form-card-head { padding: 22px 20px 16px; }
     .info-card { padding: 26px 22px; }
     .map-card iframe { height: 340px; }
-    .map-label { left: 12px; right: 12px; top: 12px; }
+    .map-label { left: 12px; right: 12px; bottom: 30px; }
 }
