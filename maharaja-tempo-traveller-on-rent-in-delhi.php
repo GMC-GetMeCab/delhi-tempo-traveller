@@ -2,7 +2,7 @@
 $post_slug = 'maharaja-tempo-traveller-on-rent-in-delhi';
 $post_faqs = [
     ['What is a Maharaja tempo traveller?', 'A Maharaja tempo traveller is a luxury version of the standard tempo traveller. It has premium recliner seats, upgraded interiors and lighting, and extras such as a refrigerator and WiFi, for a far more relaxed long-distance ride.'],
-    ['What is the price of a Maharaja tempo traveller on rent in Delhi?', 'Our luxury Maharaja tempo travellers start from <strong>₹35/km for a 9 or 12 seater</strong> and ₹40/km for a 16 seater. Toll, state permits and driver allowance are included; parking, GST and a ₹500 driver night charge (10 PM – 6 AM) are extra.'],
+    ['What is the price of a Maharaja tempo traveller on rent in Delhi?', 'Our luxury Maharaja tempo travellers start from <strong>₹35/km for a 9 or 12 seater</strong> and ₹40/km for a 16 seater. Per km fares include fuel only; toll, state permits, driver allowance, parking, GST and a ₹500 driver night charge (10 PM – 6 AM) are extra.'],
     ['Is a Maharaja tempo traveller good for elderly passengers?', 'Yes. Its recliner seats, extra legroom and smoother cabin make it one of the best choices for senior citizens on long trips such as the Char Dham Yatra or a Manali holiday.'],
     ['Can I book a Maharaja tempo traveller for a wedding in Delhi?', 'Absolutely. Maharaja tempos are popular for moving the bride’s or groom’s family, VIP guests and the baraat in style. Book early during the wedding season (October–February).'],
 ];

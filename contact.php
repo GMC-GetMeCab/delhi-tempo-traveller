@@ -40,14 +40,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['contact_submit'])) {
 
 // Page SEO variables
 $page_title = 'Contact Us – Book a Tempo Traveller in Delhi | +91 7290885949';
-$page_description = 'Contact Delhi Tempo Traveller on Rent to book a 9–20 seater tempo traveller in Delhi NCR. Call or WhatsApp +91 7290885949, 24/7 support, instant quotes.';
+$page_description = 'Contact Delhi Tempo Traveller on Rent to book a 9–25 seater tempo traveller in Delhi NCR. Call or WhatsApp +91 7290885949, 24/7 support, instant quotes.';
 $page_css = ['pages.css'];
 
 $contact_faqs = [
     ['How quickly will you reply?', 'We usually reply on WhatsApp within minutes, and our team is available 24/7 on call and WhatsApp.'],
     ['What details should I share for a quote?', 'Your travel date, pickup point, destination or route, number of passengers and number of days. With these we can suggest the right vehicle and send an itemised quote.'],
     ['Which areas do you pick up from?', 'Anywhere in Delhi NCR: Delhi, New Delhi, Noida, Greater Noida, Gurugram, Ghaziabad and Faridabad, plus IGI Airport and all major Delhi railway stations.'],
-    ['Are toll, tax and parking included in the fare?', 'Toll tax, state tax and driver allowance are included in the fare. Parking and GST are extra, and a driver night charge of ₹500 applies if the driver drives between 10 PM and 6 AM.'],
+    ['Are toll, tax and parking included in the fare?', 'Per km fares include only fuel: toll tax, state tax, parking, driver allowance, the ₹500 driver night charge (driving between 10 PM and 6 AM) and GST are extra. Some trips, such as airport transfers and tour packages, have a fixed fare instead; your quote always says exactly what is included.'],
 ];
 $faq_entities = [];
 foreach ($contact_faqs as $f) {
@@ -92,7 +92,8 @@ $vehicle_options = ['12 Seater Tempo Traveller', '16 Seater Tempo Traveller', '2
                 <h2>Get in Touch</h2>
                 <p>Reach out to us for any inquiries, bookings, or support.</p>
                 <ul class="info-list">
-                    <li><i class="fas fa-map-marker-alt"></i><div><small>Address</small><span>Delhi NCR, India</span></div></li>
+                    <li><i class="fas fa-map-marker-alt"></i><div><small>Address</small><a href="<?php echo htmlspecialchars($biz_map_link); ?>" target="_blank" rel="noopener"><?php echo htmlspecialchars($biz_address); ?></a></div></li>
+                    <li><i class="fas fa-building"></i><div><small>Booking office (GetMeYatra)</small><span><?php echo htmlspecialchars($office_address); ?></span></div></li>
                     <li><i class="fas fa-phone-alt"></i><div><small>Phone</small><a href="tel:+917290885949">+91 7290885949</a></div></li>
                     <li><i class="fab fa-whatsapp"></i><div><small>WhatsApp</small><a href="https://wa.me/917290885949" target="_blank" rel="noopener">+91 7290885949</a></div></li>
                     <li><i class="fas fa-envelope"></i><div><small>Email</small><a href="mailto:bookingsgetmecab@gmail.com">bookingsgetmecab@gmail.com</a></div></li>
@@ -132,7 +133,7 @@ $vehicle_options = ['12 Seater Tempo Traveller', '16 Seater Tempo Traveller', '2
                     <label class="tf full"><span>Message</span><textarea name="message" placeholder="Tell us your requirements: number of days, places to visit, luggage…"><?php echo $h($form['message']); ?></textarea></label>
                     <div class="hp-field" aria-hidden="true"><input name="honeypot" type="text" tabindex="-1" autocomplete="off"></div>
                     <button class="btn btn-primary btn-block full" type="submit" name="contact_submit" value="1"><i class="fab fa-whatsapp"></i> Send Enquiry on WhatsApp</button>
-                    <p class="form-foot full"><i class="fas fa-lock"></i> We only use your details to send your quote. Toll, state tax &amp; driver allowance included. Parking, GST &amp; ₹500 driver night charge (10 PM – 6 AM) extra.</p>
+                    <p class="form-foot full"><i class="fas fa-lock"></i> We only use your details to send your quote. Per km fares include fuel only; toll, state tax, parking, driver allowance, ₹500 night charge (10 PM – 6 AM) &amp; GST extra. Fixed-fare trips are quoted with what is included.</p>
                 </form>
             </div>
         </div>
@@ -142,8 +143,8 @@ $vehicle_options = ['12 Seater Tempo Traveller', '16 Seater Tempo Traveller', '2
     <section class="pg-sec">
         <div class="container">
             <div class="map-card">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224346.48134659047!2d77.068899!3d28.527554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x52c2b7494e204dce!2sNew%20Delhi%2C%20Delhi%2C%20India!5e0!3m2!1sen!2sus!4v1700000000000" title="Delhi NCR service area map" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                <div class="map-label"><i class="fas fa-location-dot"></i><div><strong>Serving all of Delhi NCR</strong><span>Doorstep pickup · Airport · Railway stations · Hotels</span></div></div>
+                <iframe src="https://www.google.com/maps?q=<?php echo rawurlencode('Delhi Tempo Traveller on Rent, ' . $biz_address); ?>&amp;z=15&amp;output=embed" title="Map: Delhi Tempo Traveller on Rent, Begumpur, Delhi" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <div class="map-label"><i class="fas fa-location-dot"></i><div><strong>Begumpur, opposite Rohini Sector-22</strong><span>Serving all of Delhi NCR · Doorstep pickup · Airport · Railway stations</span></div></div>
             </div>
         </div>
     </section>

@@ -5,7 +5,7 @@ $post_faqs = [
     ['Do you provide a tempo traveller near Radisson hotels in Delhi?', 'Yes. We pick up from the Radisson Blu Plaza near the airport in Mahipalpur, Radisson Blu Marina in Connaught Place, Radisson Blu Dwarka, Radisson Blu Paschim Vihar and Radisson Blu Kaushambi. Hotel names are used for location reference only; we are an independent tempo traveller operator.'],
     ['Is a Maharaja tempo traveller available for hotel guests?', 'Yes. For VIP guests, wedding families and corporate delegations staying at luxury hotels, our 9, 12 and 16 seater Maharaja tempos offer recliner seats, premium interiors, a refrigerator and WiFi.'],
     ['Can the tempo traveller wait while we are at an event or sightseeing?', 'Yes. For local use, book the tempo traveller on a full-day or half-day package, and it stays with your group through sightseeing, events and the return to your hotel.'],
-    ['Are hotel parking charges included?', 'No. <strong>Parking (including hotel parking) is extra on actual basis</strong>, as are GST and a driver night charge of ₹500 if the driver drives between 10 PM and 6 AM. Toll tax, state tax and driver allowance are included.'],
+    ['Are hotel parking charges included?', 'No. <strong>Parking (including hotel parking) is extra on actual basis</strong>, as are GST and a driver night charge of ₹500 if the driver drives between 10 PM and 6 AM. Per km fares include fuel only; toll tax, state tax and driver allowance are extra.'],
 ];
 include 'blog-post-start.php';
 ?>
@@ -65,7 +65,7 @@ include 'blog-post-start.php';
 
 <h2 id="fares">Fares for hotel pickups</h2>
 <p>Local hotel transfers and sightseeing are quoted as a fixed transfer fare or a full-day/half-day package. Outstation trips start from <strong>₹30/km (12 seater), ₹35/km (16 seater), ₹40/km (20 seater) and ₹43/km (25 seater)</strong>, with Maharaja tempos from ₹35–40/km.</p>
-<div class="callout warn"><i class="fas fa-exclamation-triangle"></i><p><strong>Toll tax, state tax and driver allowance are included.</strong> Parking (including hotel parking) and GST are extra, plus a driver night charge of ₹500 if the driver drives between 10 PM and 6 AM. Try the <a href="index.php#instant-quote">fare calculator</a> for a quick estimate.</p></div>
+<div class="callout warn"><i class="fas fa-exclamation-triangle"></i><p><strong>Per km fares include fuel only; toll tax, state tax and driver allowance are extra.</strong> Parking (including hotel parking) and GST are also extra, plus a driver night charge of ₹500 if the driver drives between 10 PM and 6 AM. Try the <a href="index.php#instant-quote">fare calculator</a> for a quick estimate.</p></div>
 
 <h2 id="tips">Tips for hotel pickups</h2>
 <ol>

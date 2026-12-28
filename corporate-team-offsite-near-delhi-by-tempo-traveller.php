@@ -48,7 +48,7 @@ include 'blog-post-start.php';
   <li>Lansdowne, 2 days: about 560 km, from ₹16,800</li>
 </ul>
 
-<p>16 seaters are ₹35/km and 20 seaters ₹40/km. Toll, state tax and driver allowance are included. Parking and GST are extra.</p>
+<p>16 seaters are ₹35/km and 20 seaters ₹40/km. Per km fares include fuel only; toll, state tax and driver allowance are extra. Parking and GST are also extra.</p>
 
 <h2 id="tips-for-the-travel-desk">Tips for the travel desk</h2>
 

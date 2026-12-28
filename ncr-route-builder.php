@@ -218,7 +218,7 @@ foreach ($o['pickups'] as $group => $g) $localities[$group] = ['icon' => $g[0], 
 // ---------------------------------------------------------------------------
 $page_title = $from . ' to ' . $place . ' Tempo Traveller – ' . $km . ' km, from ₹30/km';
 if (strlen($page_title) > 70) $page_title = $from . ' to ' . $short_place . ' Tempo Traveller on Rent';
-$page_description = 'Hire a tempo traveller from ' . $from . ' to ' . $place . ' (about ' . $km . ' km, ' . $travel_time . '). Pickup from ' . implode(', ', $o['hubs']) . ' or anywhere in ' . $from . '. 9 to 26 seater, from ₹30/km.';
+$page_description = 'Hire a tempo traveller from ' . $from . ' to ' . $place . ' (about ' . $km . ' km, ' . $travel_time . '). Pickup from ' . implode(', ', $o['hubs']) . ' or anywhere in ' . $from . '. 9 to 25 seater, from ₹30/km.';
 $og_title = $from . ' to ' . $place . ' Tempo Traveller on Rent';
 $og_description = $page_description;
 $twitter_title = $og_title;
@@ -238,11 +238,11 @@ $trip = [
     'price_from' => '₹30',
     'price_unit' => '/km',
     'distance_km' => $km,
-    'lead' => 'Book a 9 to 26 seater tempo traveller from ' . $from . ' to ' . $place . ' with pickup from ' . implode(', ', $o['hubs']) . ' or anywhere in ' . $o['long_name'] . '. About ' . $km . ' km, ' . $travel_time . ', from ₹30/km.',
+    'lead' => 'Book a 9 to 25 seater tempo traveller from ' . $from . ' to ' . $place . ' with pickup from ' . implode(', ', $o['hubs']) . ' or anywhere in ' . $o['long_name'] . '. About ' . $km . ' km, ' . $travel_time . ', from ₹30/km.',
     'facts' => [
         [$km . ' km', 'Distance', 'fas fa-road'],
         [$travel_time, 'Travel Time', 'fas fa-clock'],
-        ['9-26 Seats', 'Vehicle Options', 'fas fa-users'],
+        ['9-25 Seats', 'Vehicle Options', 'fas fa-users'],
         [$best_short, 'Best Time', 'fas fa-calendar-check'],
     ],
     'intro' => [
@@ -250,7 +250,7 @@ $trip = [
         'For ' . $place . ', the drive from ' . $from . ' is about <strong>' . $km . ' km</strong> (' . $travel_time . '). ' . $vs_delhi . ' Pick a 12, 16 or 20 seater, a bigger tempo for large groups, or a Maharaja tempo for extra comfort – the fare is per km with no hidden charges.',
     ],
     'features' => [
-        '9/12/16/20/26 Seater Tempo',
+        '9/12/16/20/25 Seater Tempo',
         'Pickup Anywhere in ' . $from,
         'Experienced Outstation Drivers',
         'Same Per-km Rates as Delhi',

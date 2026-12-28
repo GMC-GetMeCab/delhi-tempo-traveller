@@ -69,7 +69,7 @@ include 'blog-post-start.php';
 </table>
 </div>
 
-<p>The estimate uses our 250 km per day minimum. Toll, state tax and driver allowance are included. Parking, GST and a ₹500 night charge (10 PM to 6 AM) are extra, so a start before 6 AM adds the night charge. Rates can rise on peak snan dates.</p>
+<p>The estimate uses our 250 km per day minimum. Per km fares include fuel only; toll, state tax and driver allowance are extra. Parking, GST and a ₹500 night charge (10 PM to 6 AM) are also extra, so a start before 6 AM adds the night charge. Rates can rise on peak snan dates.</p>
 
 <h2 id="what-to-carry">What to carry</h2>
 

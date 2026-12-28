@@ -5,12 +5,6 @@ $page_description = 'Learn about Delhi Tempo Traveller on Rent – a trusted Del
 $page_css = ['pages.css'];
 
 include 'header.php';
-
-$about_reviews = [
-    ['Excellent service! The tempo traveller was spotless and the driver was very professional. Made our family trip to Agra so comfortable.', 'Rahul Sharma', 'Delhi'],
-    ['Best rates in Delhi and the booking process was smooth. The 16-seater was perfect for our office outing. Highly recommended!', 'Priya Kapoor', 'Gurgaon'],
-    ['On time, clean vehicle, polite driver. Everything was perfect. Will definitely book again for our next trip.', 'Amit Verma', 'Noida'],
-];
 ?>
 
 <main class="pg">
@@ -87,7 +81,7 @@ $about_reviews = [
             <div class="values">
                 <div class="value"><i class="fas fa-shield-halved"></i><h3>Safety First</h3><p>All vehicles are insured and regularly serviced, and driven by experienced professionals.</p></div>
                 <div class="value"><i class="fas fa-heart"></i><h3>Customer Focus</h3><p>We tailor every trip to your group, your route and your schedule.</p></div>
-                <div class="value"><i class="fas fa-receipt"></i><h3>Transparency</h3><p>No hidden costs, clear pricing from the start. Toll, state tax and driver allowance are included; only parking, GST and a ₹500 driver night charge (10 PM – 6 AM) are extra.</p></div>
+                <div class="value"><i class="fas fa-receipt"></i><h3>Transparency</h3><p>No hidden costs, clear pricing from the start. Per km fares include fuel only; toll, state tax, driver allowance, parking, GST and a ₹500 driver night charge (10 PM – 6 AM) are extra.</p></div>
                 <div class="value"><i class="fas fa-clock"></i><h3>Punctuality</h3><p>We value your time and always aim to arrive on schedule.</p></div>
             </div>
         </div>
@@ -106,7 +100,7 @@ $about_reviews = [
                 <a href="fleet.php"><small>Large groups</small><strong>20 Seater Tempo</strong><span>From ₹40/km</span></a>
                 <a href="maharaja-tempo-traveller-on-rent-in-delhi.php"><small>Luxury</small><strong>Maharaja Tempo</strong><span>9–16 seats · from ₹35/km</span></a>
             </div>
-            <p class="offer-note"><i class="fas fa-circle-info"></i> Toll tax, state tax and driver allowance are included. Parking and GST are extra, plus a driver night charge of ₹500 if the driver drives between 10 PM and 6 AM.</p>
+            <p class="offer-note"><i class="fas fa-circle-info"></i> Per km fares include fuel only; toll tax, state tax and driver allowance are extra. Parking and GST are also extra, plus a driver night charge of ₹500 if the driver drives between 10 PM and 6 AM.</p>
         </div>
     </section>
 
@@ -144,19 +138,10 @@ $about_reviews = [
     <section class="pg-sec pg-soft">
         <div class="container">
             <div class="pg-head">
-                <span class="eyebrow-tag">Customer Reviews</span>
-                <h2 class="section-title">What Our Clients Say</h2>
+                <span class="eyebrow-tag">Reviews on Google</span>
+                <h2 class="section-title">Customer Reviews</h2>
             </div>
-            <div class="pg-reviews">
-                <?php foreach ($about_reviews as $rv): $ini = implode('', array_map(function ($w) { return strtoupper(substr($w, 0, 1)); }, explode(' ', $rv[1]))); ?>
-                    <figure class="pg-review">
-                        <div class="stars" aria-label="5 out of 5 stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                        <blockquote>“<?php echo $rv[0]; ?>”</blockquote>
-                        <figcaption><span class="avatar"><?php echo $ini; ?></span><span><strong><?php echo $rv[1]; ?></strong><small><?php echo $rv[2]; ?></small></span></figcaption>
-                    </figure>
-                <?php endforeach; ?>
-            </div>
-            <div class="center"><a class="btn btn-outline" href="testimonials.php">Read more reviews <i class="fas fa-arrow-right"></i></a></div>
+            <?php include 'google-reviews.php'; ?>
         </div>
     </section>
 </main>

@@ -91,14 +91,14 @@ include 'header.php';
                 <span class="ph-card-eyebrow"><i class="fas fa-van-shuttle"></i> Planning this trip?</span>
                 <h2>Book a tempo traveller from Delhi</h2>
                 <ul>
-                    <li><i class="fas fa-check"></i>12, 16 &amp; 20 seater AC and Maharaja tempos</li>
+                    <li><i class="fas fa-check"></i>12, 16, 20 &amp; 25 seater AC and Maharaja tempos</li>
                     <li><i class="fas fa-check"></i>Experienced drivers, doorstep pickup in Delhi NCR</li>
                     <li><i class="fas fa-check"></i>Free, itemised quote on WhatsApp</li>
                 </ul>
                 <div class="ph-card-price"><span>Starting from</span><strong>₹30<em>/km</em></strong></div>
                 <a class="btn btn-primary btn-block" href="index.php#quote"><i class="fas fa-file-invoice"></i> Get Free Quote</a>
                 <a class="btn btn-wa btn-block" href="https://wa.me/917290885949?text=<?php echo rawurlencode('Hi, I read "' . $post['title'] . '" and need a tempo traveller quote'); ?>" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
-                <small><i class="fas fa-circle-info"></i> Toll, state tax &amp; driver allowance included. Parking, GST &amp; ₹500 driver night charge (10 PM – 6 AM) extra</small>
+                <small><i class="fas fa-circle-info"></i> Per km fares include fuel only. Toll, state tax, parking, driver allowance, GST &amp; ₹500 driver night charge (10 PM – 6 AM) extra</small>
             </aside>
         </div>
     </section>

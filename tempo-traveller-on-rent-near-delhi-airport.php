@@ -4,7 +4,7 @@ $post_faqs = [
     ['Can I book a tempo traveller for pickup from Delhi airport?', 'Yes. We provide 12, 16 and 20 seater AC tempo travellers and luxury Maharaja tempos for pickups and drops at <strong>IGI Airport Terminal 1, Terminal 2 and Terminal 3</strong>, day or night. Share your flight number and arrival time when you book.'],
     ['Where will the driver meet us at the airport?', 'The driver meets your group at the arrival exit of your terminal with a name board, helps with luggage and walks you to the tempo traveller waiting in the airport parking area.'],
     ['What if our flight is delayed?', 'Share your flight number while booking. We keep track of the arrival time, so the driver adjusts to the actual landing time of your flight.'],
-    ['What is the fare for a tempo traveller from Delhi airport?', 'Airport transfers are quoted as a fixed fare based on your drop location and vehicle size. For outstation trips, a 12 seater starts from ₹30/km, a 16 seater from ₹35/km, a 20 seater from ₹40/km and a 25 seater from ₹43/km. <strong>Toll tax, state tax and driver allowance are included; parking, GST and a ₹500 driver night charge (10 PM – 6 AM) are extra.</strong>'],
+    ['What is the fare for a tempo traveller from Delhi airport?', 'Airport transfers are quoted as a fixed fare based on your drop location and vehicle size. For outstation trips, a 12 seater starts from ₹30/km, a 16 seater from ₹35/km, a 20 seater from ₹40/km and a 25 seater from ₹43/km. <strong>Per km fares include fuel only; toll tax, state tax, driver allowance, parking, GST and a ₹500 driver night charge (10 PM – 6 AM) are extra.</strong>'],
     ['Can we go directly from Delhi airport to Agra, Jaipur or Haridwar?', 'Yes. Many groups land in Delhi and drive straight to Agra, Jaipur, Haridwar, Rishikesh or the hills. The airport is on the south-west side of Delhi, which makes the Jaipur and Gurugram side especially quick to reach.'],
 ];
 include 'blog-post-start.php';
@@ -83,7 +83,7 @@ include 'blog-post-start.php';
     </tbody>
 </table>
 </div>
-<div class="callout warn"><i class="fas fa-exclamation-triangle"></i><p><strong>Toll tax, state tax and driver allowance are included.</strong> Parking (including airport parking) and GST are extra, plus a driver night charge of ₹500 if the driver drives between 10 PM and 6 AM. Use the <a href="index.php#instant-quote">fare calculator</a> for a quick estimate.</p></div>
+<div class="callout warn"><i class="fas fa-exclamation-triangle"></i><p><strong>Per km fares include fuel only; toll tax, state tax and driver allowance are extra.</strong> Parking (including airport parking) and GST are also extra, plus a driver night charge of ₹500 if the driver drives between 10 PM and 6 AM. Use the <a href="index.php#instant-quote">fare calculator</a> for a quick estimate.</p></div>
 
 <h2 id="tips">Tips for a smooth airport pickup</h2>
 <ol>

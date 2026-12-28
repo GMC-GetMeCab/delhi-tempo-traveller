@@ -54,6 +54,6 @@ include 'blog-post-start.php';
     </tbody>
 </table>
 </div>
-<p>Toll tax, state tax and driver allowance are included in the per km rate. Outstation trips are charged for a minimum of 250 km per day. See the full <a href="tempo-traveller-on-rent-in-delhi-price-guide.php">tempo traveller price guide</a>.</p>
+<p>Per km fares include fuel only; toll tax, state tax and driver allowance are extra. Outstation trips are charged for a minimum of 250 km per day. See the full <a href="tempo-traveller-on-rent-in-delhi-price-guide.php">tempo traveller price guide</a>.</p>
 <div class="callout note"><i class="fas fa-info-circle"></i><p>Still unsure? Read <a href="12-16-20-seater-tempo-traveller-which-to-choose.php">12, 16 or 20 seater: which to choose</a>, or call <a href="tel:+917290885949">+91 7290885949</a> and we will suggest the right vehicle.</p></div>
 <?php include 'blog-post-end.php'; ?>

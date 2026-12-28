@@ -53,7 +53,7 @@ include 'blog-post-start.php';
 
 <h2 id="how-is-the-fare-worked-out">How is the fare worked out?</h2>
 
-<p>Per km rates start at ₹30 for a 12 seater, ₹35 for a 16 seater and ₹40 for a 20 seater. Toll, state tax and driver allowance are included, while parking, GST and a ₹500 night charge are extra. For a <strong>one way drop,</strong> the vehicle has to come back to Delhi, so ask for a one way quote to your exact town or village.</p>
+<p>Per km rates start at ₹30 for a 12 seater, ₹35 for a 16 seater and ₹40 for a 20 seater. Per km fares include fuel only; toll, state tax, driver allowance, parking, GST and a ₹500 night charge are extra. For a <strong>one way drop,</strong> the vehicle has to come back to Delhi, so ask for a one way quote to your exact town or village.</p>
 
 <p>Staying three or four weeks? Book two drops, one for arrival and one for the return flight, instead of keeping the vehicle.</p>
 

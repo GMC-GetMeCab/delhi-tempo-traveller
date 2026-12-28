@@ -38,7 +38,7 @@ include 'blog-post-start.php';
 
 <h2 id="how-local-hire-is-charged">How local hire is charged</h2>
 
-<p>Local Delhi trips are quoted as a package of hours and kilometres, for example 8 hours and 80 km, with extra hours and kilometres charged separately. Toll and state tax are included. Parking and GST are extra. Share your list of stops and we will send a clear quote.</p>
+<p>Local Delhi trips are quoted as a package of hours and kilometres, for example 8 hours and 80 km, with extra hours and kilometres charged separately. Toll tax, state tax, parking and GST are extra. Share your list of stops and we will send a clear quote.</p>
 
 <h2 id="tips-for-groups">Tips for groups</h2>
 

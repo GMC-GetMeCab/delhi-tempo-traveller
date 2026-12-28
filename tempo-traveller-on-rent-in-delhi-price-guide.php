@@ -3,7 +3,7 @@ $post_slug = 'tempo-traveller-on-rent-in-delhi-price-guide';
 $post_faqs = [
     ['What is the price of a tempo traveller on rent in Delhi per km?', 'A 12 seater tempo traveller on rent in Delhi starts from <strong>₹30/km</strong>, a 16 seater from ₹35/km, a 20 seater from ₹40/km and a 25 seater from ₹43/km. Luxury Maharaja tempo travellers start from ₹35/km (9/12 seater) and ₹40/km (16 seater).'],
     ['What is the cost of a tempo traveller for one day in Delhi?', 'For a same-day outstation trip such as Delhi to Agra and back, a 12 seater tempo traveller costs around <strong>₹13,800</strong>. Local Delhi NCR usage is usually quoted as a package of fixed hours and kilometres. Share your plan with us for an exact figure.'],
-    ['Are toll, parking and state tax included in the tempo traveller fare?', 'Toll and state tax are included, parking is not. With us, <strong>toll tax, state tax and driver allowance are included in the per km rate</strong>. Only parking and GST are extra, plus a driver night charge of ₹500 if the driver drives between 10 PM and 6 AM. Your written quote lists every charge so there are no surprises.'],
+    ['Are toll, parking and state tax included in the tempo traveller fare?', 'No. With us, <strong>the per km rate includes fuel only</strong>. Toll tax, state tax, parking, driver allowance and GST are extra, plus a driver night charge of ₹500 if the driver drives between 10 PM and 6 AM. Some trips, such as airport transfers and tour packages, have a fixed fare instead. Your written quote lists every charge so there are no surprises.'],
     ['Is it cheaper to book a tempo traveller than multiple cabs?', 'Yes, usually. For groups of 9 or more, one tempo traveller normally costs less than two or three sedans or SUVs. You pay one driver and one set of tolls, and the whole group travels together.'],
     ['How far in advance should I book a tempo traveller in Delhi?', 'Book 1–2 weeks ahead for normal dates and 3–4 weeks ahead for long weekends, Diwali, Christmas–New Year, summer holidays and the Char Dham season, when demand is highest.'],
 ];
@@ -54,7 +54,7 @@ include 'blog-post-start.php';
     </tbody>
 </table>
 </div>
-<p>Toll, state permits and driver allowance are included; parking and GST are extra. For a large group, splitting the fare shows why a tempo is so popular: a ₹16,800 Jaipur trip shared by 12 people works out to about <strong>₹1,400 per person</strong> for two days of door-to-door travel.</p>
+<p>Per km fares include fuel only; toll, state permits, driver allowance, parking and GST are extra. For a large group, splitting the fare shows why a tempo is so popular: a ₹16,800 Jaipur trip shared by 12 people works out to about <strong>₹1,400 per person</strong> for two days of door-to-door travel.</p>
 
 <h2 id="local-vs-outstation">Local Delhi NCR hire vs outstation hire</h2>
 <p>For <strong>local use within Delhi NCR</strong> (a wedding, an airport transfer, a city tour or an office event), a tempo traveller is normally quoted as a package, for example a set number of hours and kilometres with extra hours and kilometres charged separately. For <strong>outstation trips</strong>, per km pricing with a daily minimum is the norm.</p>

@@ -1,7 +1,7 @@
 <?php
 // Testimonials page SEO variables
-$page_title = 'Customer Testimonials - Real Reviews for Delhi Tempo Traveller';
-$page_description = 'Read real customer reviews and testimonials for Delhi Tempo Traveller. See what our happy customers say about our tempo traveller rental service.';
+$page_title = 'Customer Reviews | Delhi Tempo Traveller on Rent';
+$page_description = 'Customer reviews of Delhi Tempo Traveller on Rent, Begumpur, Delhi: read them on our Google Business Profile or share your own feedback on WhatsApp.';
 $page_keywords = 'customer testimonials, tempo traveller reviews, Delhi tempo traveller feedback, customer satisfaction, group travel reviews';
 
 include 'header.php';
@@ -655,6 +655,7 @@ include 'header.php';
                 transform: none;
             }
         }
+        .tm-note { max-width: 760px; margin: 0 auto 24px; text-align: center; color: #555; }
     </style>
 
     <!-- ============================================
@@ -662,197 +663,16 @@ include 'header.php';
     ============================================ -->
     <section class="testimonials-page">
         <div class="container">
-            <h1 class="section-title">⭐ What Our Customers Say</h1>
-            <p class="section-subtitle">Real reviews from our happy customers who traveled with us</p>
+            <h1 class="section-title">Customer Reviews</h1>
+            <p class="section-subtitle">Read what our customers say about us on Google</p>
 
-            <!-- Rating Summary -->
-            <div class="rating-summary">
-                <div class="rating-grid">
-                    <div class="rating-item">
-                        <div class="number">4.8</div>
-                        <div class="stars">★★★★★</div>
-                        <div class="label">Average Rating</div>
-                    </div>
-                    <div class="rating-item">
-                        <div class="number">500+</div>
-                        <div class="stars">★★★★★</div>
-                        <div class="label">Total Reviews</div>
-                    </div>
-                    <div class="rating-item">
-                        <div class="number">98%</div>
-                        <div class="stars">★★★★★</div>
-                        <div class="label">Happy Customers</div>
-                    </div>
-                    <div class="rating-item">
-                        <div class="number">10+</div>
-                        <div class="stars">★★★★★</div>
-                        <div class="label">Years of Service</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Testimonials Grid - 9 Testimonials -->
-            <div class="testimonials-grid">
-
-                <!-- Testimonial 1 - Indian Customer (Delhi) -->
-                <div class="testimonial-card">
-                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
-                    <div class="stars">★★★★★</div>
-                    <p class="testimonial-text">
-                        "Excellent <span class="kw">Delhi to Agra tempo traveller service</span>! The vehicle was spotless and the driver was very professional. Made our Taj Mahal trip comfortable."
-                    </p>
-                    <div class="author">
-                        <span class="author-avatar" aria-hidden="true">RS</span>
-                        <div class="author-info">
-                            <h5>Rahul Sharma</h5>
-                            <span>Delhi</span>
-                            <span class="location-badge"><i class="fas fa-map-marker-alt"></i> India</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial 2 - Indian Customer (Gurgaon) -->
-                <div class="testimonial-card">
-                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
-                    <div class="stars">★★★★★</div>
-                    <p class="testimonial-text">
-                        "Best rates for <span class="kw">tempo on rent from Delhi to Agra</span>. The 16-seater was perfect for our office outing. Highly recommended!"
-                    </p>
-                    <div class="author">
-                        <span class="author-avatar" aria-hidden="true">PK</span>
-                        <div class="author-info">
-                            <h5>Priya Kapoor</h5>
-                            <span>Gurgaon</span>
-                            <span class="location-badge"><i class="fas fa-map-marker-alt"></i> India</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial 3 - Indian Customer (Noida) -->
-                <div class="testimonial-card">
-                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
-                    <div class="stars">★★★★★</div>
-                    <p class="testimonial-text">
-                        "Booked a <span class="kw">Maharaja tempo for Agra trip</span>. Luxury experience at affordable price. On-time pickup and smooth drive. Will book again!"
-                    </p>
-                    <div class="author">
-                        <span class="author-avatar" aria-hidden="true">AV</span>
-                        <div class="author-info">
-                            <h5>Amit Verma</h5>
-                            <span>Noida</span>
-                            <span class="location-badge"><i class="fas fa-map-marker-alt"></i> India</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial 4 - Indian Customer (Hyderabad) -->
-                <div class="testimonial-card">
-                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
-                    <div class="stars">★★★★★</div>
-                    <p class="testimonial-text">
-                        "Great experience with <span class="kw">Delhi to Agra tempo on rent</span>. Professional driver, clean vehicle, and transparent pricing. 5-star service!"
-                    </p>
-                    <div class="author">
-                        <span class="author-avatar" aria-hidden="true">SR</span>
-                        <div class="author-info">
-                            <h5>Sneha Reddy</h5>
-                            <span>Hyderabad</span>
-                            <span class="location-badge"><i class="fas fa-map-marker-alt"></i> India</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial 5 - Indian Customer (Jaipur) -->
-                <div class="testimonial-card">
-                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
-                    <div class="stars">★★★★★</div>
-                    <p class="testimonial-text">
-                        "The <span class="kw">tempo traveller service from Delhi to Agra</span> was exceptional. Very comfortable journey with family. Driver was knowledgeable and friendly."
-                    </p>
-                    <div class="author">
-                        <span class="author-avatar" aria-hidden="true">VS</span>
-                        <div class="author-info">
-                            <h5>Vikram Singh</h5>
-                            <span>Jaipur</span>
-                            <span class="location-badge"><i class="fas fa-map-marker-alt"></i> India</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial 6 - Indian Customer (Mumbai) -->
-                <div class="testimonial-card">
-                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
-                    <div class="stars">★★★★★</div>
-                    <p class="testimonial-text">
-                        "Reliable <span class="kw">Delhi to Agra cab service</span>. The vehicle was clean, AC was working perfectly, and the driver was on time. Highly recommend!"
-                    </p>
-                    <div class="author">
-                        <span class="author-avatar" aria-hidden="true">RK</span>
-                        <div class="author-info">
-                            <h5>Raj Kumar</h5>
-                            <span>Mumbai</span>
-                            <span class="location-badge"><i class="fas fa-map-marker-alt"></i> India</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial 7 - Foreign Customer (USA) -->
-                <div class="testimonial-card">
-                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
-                    <div class="stars">★★★★★</div>
-                    <p class="testimonial-text">
-                        "Amazing <span class="kw">Delhi to Agra tempo on rent</span>! The driver was very professional and the vehicle was immaculate. A truly memorable experience in India."
-                    </p>
-                    <div class="author">
-                        <span class="author-avatar" aria-hidden="true">SJ</span>
-                        <div class="author-info">
-                            <h5>Sarah Johnson</h5>
-                            <span>New York, USA</span>
-                            <span class="location-badge"><i class="fas fa-globe"></i> USA</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial 8 - Foreign Customer (UK) -->
-                <div class="testimonial-card">
-                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
-                    <div class="stars">★★★★★</div>
-                    <p class="testimonial-text">
-                        "Excellent <span class="kw">tempo traveller service from Delhi to Agra</span>. The driver was punctual and friendly. Highly recommend for hassle-free group travel."
-                    </p>
-                    <div class="author">
-                        <span class="author-avatar" aria-hidden="true">DW</span>
-                        <div class="author-info">
-                            <h5>David Williams</h5>
-                            <span>London, UK</span>
-                            <span class="location-badge"><i class="fas fa-globe"></i> UK</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial 9 - Foreign Customer (Australia) -->
-                <div class="testimonial-card">
-                    <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
-                    <div class="stars">★★★★★</div>
-                    <p class="testimonial-text">
-                        "Fantastic <span class="kw">Delhi to Agra tempo on rent</span> service! The vehicle was comfortable and the driver was very professional. A smooth ride to the Taj Mahal."
-                    </p>
-                    <div class="author">
-                        <span class="author-avatar" aria-hidden="true">EW</span>
-                        <div class="author-info">
-                            <h5>Emma Wilson</h5>
-                            <span>Sydney, Australia</span>
-                            <span class="location-badge"><i class="fas fa-globe"></i> Australia</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
+            <p class="tm-note">We do not post reviews on this website. All our customer reviews are on our Google Business Profile, written by the customers themselves, so you can read them there and see the latest ones.</p>
+            <?php include 'google-reviews.php'; ?>
 
             <!-- CTA Section -->
             <div class="cta-section">
-                <h3>Ready to Experience Our Service?</h3>
-                <p>Join our happy customers and book your comfortable ride today</p>
+                <h3>Planning a group trip?</h3>
+                <p>Call or WhatsApp us for a clear quote</p>
                 <div class="cta-buttons">
                     <a href="contact.php" class="btn-book">
                         <i class="fas fa-calendar-check"></i> Book Now

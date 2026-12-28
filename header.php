@@ -25,7 +25,7 @@ if (in_array($_SERVER['REQUEST_METHOD'] ?? 'GET', ['GET', 'HEAD'], true) && ($re
     $site_url = 'https://www.delhitempotravelleronrent.com';
     $current_page = basename($_SERVER['PHP_SELF']);
     $seo_title = isset($page_title) ? $page_title : 'Tempo Traveller on Rent in Delhi | 9–25 Seater from ₹30/km';
-    $seo_description = isset($page_description) ? $page_description : 'Hire a tempo traveller on rent in Delhi NCR – 9, 12, 16 & 20 seater AC and luxury Maharaja vehicles with experienced drivers for local and outstation trips. Call +91 7290885949.';
+    $seo_description = isset($page_description) ? $page_description : 'Hire a tempo traveller on rent in Delhi NCR – 9, 12, 16, 20 & 25 seater AC and luxury Maharaja vehicles with experienced drivers for local and outstation trips. Call +91 7290885949.';
     if (empty($canonical_url)) {
         $canonical_url = $site_url . '/' . ($current_page === 'index.php' ? '' : $current_page);
     }
@@ -124,6 +124,12 @@ if (in_array($_SERVER['REQUEST_METHOD'] ?? 'GET', ['GET', 'HEAD'], true) && ($re
 
     <!-- Structured data: business, website and rate card (shared by every page) -->
 <?php
+    // Business address: exactly as on Google Business Profile (name, address and phone must match)
+    $biz_street = 'B/2A, Khasra No-16/5, Near Jai Mata Bakery, Opposite Rohini Sector-22, Begumpur';
+    $biz_address = $biz_street . ', Delhi-110086';
+    // Booking office (GetMeYatra, same group)
+    $office_address = 'B-26, Rajeev Nagar, Opp. Rohini Sector-22, Near Radhey Krishna Mandir, New Delhi-110086';
+    $biz_map_link = 'https://www.google.com/maps/search/?api=1&query=' . rawurlencode('Delhi Tempo Traveller on Rent, ' . $biz_address);
     $business_schema = [
         '@context' => 'https://schema.org',
         '@graph' => [
@@ -142,7 +148,8 @@ if (in_array($_SERVER['REQUEST_METHOD'] ?? 'GET', ['GET', 'HEAD'], true) && ($re
                 'priceRange' => '₹30–₹43 per km',
                 'currenciesAccepted' => 'INR',
                 'paymentAccepted' => 'Cash, UPI, Bank Transfer',
-                'address' => ['@type' => 'PostalAddress', 'addressLocality' => 'Delhi', 'addressRegion' => 'Delhi', 'addressCountry' => 'IN'],
+                'address' => ['@type' => 'PostalAddress', 'streetAddress' => $biz_street, 'addressLocality' => 'Delhi', 'addressRegion' => 'Delhi', 'postalCode' => '110086', 'addressCountry' => 'IN'],
+                'hasMap' => $biz_map_link,
                 'areaServed' => array_map(function ($c) { return ['@type' => 'City', 'name' => $c]; }, ['Delhi', 'New Delhi', 'Noida', 'Greater Noida', 'Gurugram', 'Ghaziabad', 'Faridabad']),
                 'openingHoursSpecification' => [
                     '@type' => 'OpeningHoursSpecification',
@@ -228,8 +235,8 @@ if (in_array($_SERVER['REQUEST_METHOD'] ?? 'GET', ['GET', 'HEAD'], true) && ($re
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap">
     </noscript>
     <!-- Global design system, then page-specific stylesheets -->
-    <link rel="stylesheet" href="site.css?v=4">
-<?php if (!empty($page_css)) foreach ($page_css as $css_file) echo '    <link rel="stylesheet" href="' . htmlspecialchars($css_file) . "?v=9\">\n"; ?>
+    <link rel="stylesheet" href="site.css?v=5">
+<?php if (!empty($page_css)) foreach ($page_css as $css_file) echo '    <link rel="stylesheet" href="' . htmlspecialchars($css_file) . "?v=10\">\n"; ?>
 <?php if ($ga4_id !== ''): ?>
     <!-- Google Analytics 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=<?php echo htmlspecialchars($ga4_id); ?>"></script>

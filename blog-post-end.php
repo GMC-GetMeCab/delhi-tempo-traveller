@@ -33,7 +33,7 @@ echo $post_content;
 
                     <div class="post-inline-cta">
                         <h3>Book your tempo traveller in Delhi today</h3>
-                        <p>12, 16 &amp; 20 seater AC tempo travellers and luxury Maharaja tempos with experienced drivers. Tell us your dates and route and get a free quote in minutes.</p>
+                        <p>12, 16, 20 &amp; 25 seater AC tempo travellers and luxury Maharaja tempos with experienced drivers. Tell us your dates and route and get a free quote in minutes.</p>
                         <div class="cta-buttons">
                             <a class="cta-btn light" href="tel:+917290885949"><i class="fas fa-phone-alt"></i> Call +91 7290885949</a>
                             <a class="cta-btn wa" href="https://wa.me/917290885949?text=<?php echo rawurlencode('Hi, I read "' . $post['title'] . '" and need a tempo traveller quote'); ?>" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
@@ -59,7 +59,7 @@ echo $post_content;
             <aside class="post-sidebar">
                 <div class="side-card quote">
                     <h3><i class="fas fa-bolt"></i> Get an Instant Quote</h3>
-                    <p>Fares from ₹30/km for a 12 seater. Toll, state tax &amp; driver allowance included. Parking, GST &amp; ₹500 driver night charge (10 PM – 6 AM) extra. 24/7 support on call and WhatsApp.</p>
+                    <p>Fares from ₹30/km for a 12 seater. Per km fares include fuel only. Toll, state tax, parking, driver allowance, GST &amp; ₹500 driver night charge (10 PM – 6 AM) extra. 24/7 support on call and WhatsApp.</p>
                     <a class="cta-btn light" href="tel:+917290885949"><i class="fas fa-phone-alt"></i> Call Now</a>
                     <a class="cta-btn wa" href="https://wa.me/917290885949?text=Hi%2C%20I%20need%20a%20tempo%20traveller%20quote" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
                 </div>
