@@ -40,11 +40,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['contact_submit'])) {
 
 // Page SEO variables
 $page_title = 'Contact Us – Book a Tempo Traveller in Delhi | +91 7290885949';
-$page_description = 'Contact Delhi Tempo Traveller on Rent to book a 9–25 seater tempo traveller in Delhi NCR. Call or WhatsApp +91 7290885949, 24/7 support, instant quotes.';
+$page_description = 'Contact Delhi Tempo Traveller on Rent to book a 9–25 seater tempo traveller in Delhi NCR. Call or WhatsApp +91 7290885949, open 24 hours for booking and support, instant quotes.';
 $page_css = ['pages.css'];
 
 $contact_faqs = [
-    ['How quickly will you reply?', 'We usually reply on WhatsApp within minutes, and our team is available 24/7 on call and WhatsApp.'],
+    ['How quickly will you reply?', 'We usually reply on WhatsApp within minutes, and our team is open 24 hours for booking and support on call and WhatsApp.'],
     ['What details should I share for a quote?', 'Your travel date, pickup point, destination or route, number of passengers and number of days. With these we can suggest the right vehicle and send an itemised quote.'],
     ['Which areas do you pick up from?', 'Anywhere in Delhi NCR: Delhi, New Delhi, Noida, Greater Noida, Gurugram, Ghaziabad and Faridabad, plus IGI Airport and all major Delhi railway stations.'],
     ['Are toll, tax and parking included in the fare?', 'Per km fares include only fuel: toll tax, state tax, parking, driver allowance, the ₹500 driver night charge (driving between 10 PM and 6 AM) and GST are extra. Some trips, such as airport transfers and tour packages, have a fixed fare instead; your quote always says exactly what is included.'],
@@ -68,7 +68,7 @@ $vehicle_options = ['12 Seater Tempo Traveller', '16 Seater Tempo Traveller', '2
         <div class="container pg-hero-grid">
             <div>
                 <nav class="pg-crumbs" aria-label="Breadcrumb"><a href="index.php">Home</a><i class="fas fa-chevron-right"></i><span>Contact Us</span></nav>
-                <span class="pg-tag"><i class="fas fa-headset"></i> 24/7 Support</span>
+                <span class="pg-tag"><i class="fas fa-headset"></i> Open 24 Hours for Booking & Support</span>
                 <h1>Contact Us to Book a <span>Tempo Traveller</span></h1>
                 <p class="pg-lead">We’re here to help! Get a free quote or book your ride. Call, WhatsApp or send an enquiry, and we’ll suggest the right vehicle for your group with a clear, itemised price.</p>
                 <div class="pg-actions">
@@ -77,10 +77,10 @@ $vehicle_options = ['12 Seater Tempo Traveller', '16 Seater Tempo Traveller', '2
                 </div>
             </div>
             <div class="pg-quick">
-                <a href="tel:+917290885949"><i class="ico fas fa-phone-alt"></i><span><small>Call us 24/7</small><strong>+91 7290885949</strong></span><i class="go fas fa-arrow-right"></i></a>
+                <a href="tel:+917290885949"><i class="ico fas fa-phone-alt"></i><span><small>Call us, open 24 hours</small><strong>+91 7290885949</strong></span><i class="go fas fa-arrow-right"></i></a>
                 <a class="wa" href="https://wa.me/917290885949" target="_blank" rel="noopener"><i class="ico fab fa-whatsapp"></i><span><small>WhatsApp</small><strong>+91 7290885949</strong></span><i class="go fas fa-arrow-right"></i></a>
                 <a class="mail" href="mailto:bookingsgetmecab@gmail.com"><i class="ico fas fa-envelope"></i><span><small>Email</small><strong>bookingsgetmecab@gmail.com</strong></span><i class="go fas fa-arrow-right"></i></a>
-                <div class="hours"><i class="ico fas fa-clock"></i><span><small>Working hours</small><strong>24/7 Support Available</strong></span></div>
+                <div class="hours"><i class="ico fas fa-clock"></i><span><small>Working hours</small><strong>Open 24 Hours for Booking & Support</strong></span></div>
             </div>
         </div>
     </section>
@@ -97,7 +97,7 @@ $vehicle_options = ['12 Seater Tempo Traveller', '16 Seater Tempo Traveller', '2
                     <li><i class="fas fa-phone-alt"></i><div><small>Phone</small><a href="tel:+917290885949">+91 7290885949</a></div></li>
                     <li><i class="fab fa-whatsapp"></i><div><small>WhatsApp</small><a href="https://wa.me/917290885949" target="_blank" rel="noopener">+91 7290885949</a></div></li>
                     <li><i class="fas fa-envelope"></i><div><small>Email</small><a href="mailto:bookingsgetmecab@gmail.com">bookingsgetmecab@gmail.com</a></div></li>
-                    <li><i class="fas fa-clock"></i><div><small>Working Hours</small><span>24/7 Support Available</span></div></li>
+                    <li><i class="fas fa-clock"></i><div><small>Working Hours</small><span>Open 24 Hours for Booking & Support</span></div></li>
                     <li><i class="fas fa-route"></i><div><small>Service Area</small><span>Delhi, Noida, Gurugram, Ghaziabad, Faridabad &amp; IGI Airport</span></div></li>
                 </ul>
                 <div class="info-social">

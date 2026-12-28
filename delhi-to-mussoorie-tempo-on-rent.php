@@ -1,7 +1,7 @@
 <?php
 // Delhi to Mussoorie Tempo Traveller on Rent — content for the shared trip page template (trip-page.php).
 $page_title = 'Delhi to Mussoorie Tempo Traveller on Rent – ₹30/km | 12–20 Seater';
-$page_description = 'Book Delhi to Mussoorie tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Mussoorie. Professional drivers, 24/7 support, and best price guarantee. Call +91 7290885949.';
+$page_description = 'Book Delhi to Mussoorie tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Mussoorie. Professional drivers, booking and support open 24 hours, and best price guarantee. Call +91 7290885949.';
 $page_keywords = 'Delhi to Mussoorie tempo on rent, tempo traveller on rent Delhi to Mussoorie, Mussoorie tempo traveller service, Delhi Mussoorie taxi service, tempo traveller rental Delhi, group travel to Mussoorie, Mussoorie tour package, Mussoorie sightseeing tempo, 12 seater tempo on rent, 16 seater tempo on rent, Maharaja tempo on rent, Delhi to Mussoorie cab service, best tempo traveller in Delhi, affordable tempo traveller rental, Mussoorie trip tempo on rent, Mussoorie hill station, Gun Hill Mussoorie, Kempty Falls Mussoorie, Mussoorie Mall Road, Lal Tibba Mussoorie, Mussoorie honeymoon package, Queen of Hills Mussoorie';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/delhi-to-mussoorie-tempo-on-rent.php';
 
@@ -24,13 +24,13 @@ $trip = [
     ],
     'intro' => [
 'Are you planning a <strong>scenic trip to Mussoorie</strong>, the beautiful Queen of Hills in Uttarakhand? Look no further! <strong>Delhi to Mussoorie tempo on rent</strong> is the perfect solution for <strong>comfortable, safe, and affordable group travel</strong>. Whether you\'re visiting for <strong>family vacation, honeymoon, or a relaxing getaway</strong>, our <strong>well-maintained tempo travellers</strong> ensure a smooth and memorable journey to this charming hill station.',
-'We offer the <strong>best tempo traveller on rent from Delhi to Mussoorie</strong> with <strong>professional drivers, 24/7 support, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Mussoorie tempo traveller service</strong> is designed for <strong>maximum comfort and hill exploration</strong> during your visit to the Queen of Hills.',
+'We offer the <strong>best tempo traveller on rent from Delhi to Mussoorie</strong> with <strong>professional drivers, booking and support open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Mussoorie tempo traveller service</strong> is designed for <strong>maximum comfort and hill exploration</strong> during your visit to the Queen of Hills.',
     ],
     'features' => [
 '12/16/20 Seater Tempo',
 'Professional Hill Drivers',
 'Best Price Guarantee',
-'24/7 Customer Support',
+'Open 24 Hours for Booking & Support',
 'Fully Insured Vehicles',
 'Clean & Sanitized',
 'Flexible Booking',
@@ -153,7 +153,7 @@ $trip = [
         ],
         [
 'How to book a tempo traveller from Delhi to Mussoorie?',
-'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We offer <strong>24/7 booking support</strong> and instant confirmation.',
+'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours for booking and support</strong> and instant confirmation.',
         ],
         [
 'What are the must-visit places in Mussoorie?',

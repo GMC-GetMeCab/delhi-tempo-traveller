@@ -1,7 +1,7 @@
 <?php
 // Delhi to Manali Tempo Traveller on Rent — content for the shared trip page template (trip-page.php).
 $page_title = 'Delhi to Manali Tempo Traveller on Rent – ₹30/km | 12–20 Seater';
-$page_description = 'Book Delhi to Manali tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Manali. Professional drivers, 24/7 support, and best price guarantee. Call +91 7290885949.';
+$page_description = 'Book Delhi to Manali tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Manali. Professional drivers, booking and support open 24 hours, and best price guarantee. Call +91 7290885949.';
 $page_keywords = 'Delhi to Manali tempo on rent, tempo traveller on rent Delhi to Manali, Manali tempo traveller service, Delhi Manali taxi service, tempo traveller rental Delhi, group travel to Manali, Manali tour package, Manali sightseeing tempo, 12 seater tempo on rent, 16 seater tempo on rent, Maharaja tempo on rent, Delhi to Manali cab service, best tempo traveller in Delhi, affordable tempo traveller rental, Manali trip tempo on rent, Manali honeymoon package, Manali adventure tour, Rohtang Pass tour, Solang Valley tour, Manali hill station';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/delhi-to-manali-tempo-on-rent.php';
 
@@ -24,13 +24,13 @@ $trip = [
     ],
     'intro' => [
 'Are you planning a <strong>memorable trip to Manali</strong>, the stunning hill station in Himachal Pradesh? Look no further! <strong>Delhi to Manali tempo on rent</strong> is the perfect solution for <strong>comfortable, safe, and affordable group travel</strong>. Whether you\'re visiting for <strong>honeymoon, family vacation, or adventure activities</strong>, our <strong>well-maintained tempo travellers</strong> ensure a smooth and enjoyable journey through the scenic mountains.',
-'We offer the <strong>best tempo traveller on rent from Delhi to Manali</strong> with <strong>professional drivers, 24/7 support, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Manali tempo traveller service</strong> is designed for <strong>maximum comfort and safety</strong> during the long journey.',
+'We offer the <strong>best tempo traveller on rent from Delhi to Manali</strong> with <strong>professional drivers, booking and support open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Manali tempo traveller service</strong> is designed for <strong>maximum comfort and safety</strong> during the long journey.',
     ],
     'features' => [
 '12/16/20 Seater Tempo',
 'Professional Hill Drivers',
 'Best Price Guarantee',
-'24/7 Customer Support',
+'Open 24 Hours for Booking & Support',
 'Fully Insured Vehicles',
 'Clean & Sanitized',
 'Flexible Booking',
@@ -156,7 +156,7 @@ $trip = [
         ],
         [
 'How to book a tempo traveller from Delhi to Manali?',
-'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We offer <strong>24/7 booking support</strong> and instant confirmation.',
+'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours for booking and support</strong> and instant confirmation.',
         ],
         [
 'What are the must-visit places in Manali?',

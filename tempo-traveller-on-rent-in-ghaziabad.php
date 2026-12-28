@@ -19,7 +19,7 @@ $trip = [
         ['From ₹30/km', 'Starting Fare', 'fas fa-tags'],
         ['12–25 Seats', 'Vehicle Options', 'fas fa-users'],
         ['All Ghaziabad', 'Pickup Area', 'fas fa-location-dot'],
-        ['24/7', 'Booking Support', 'fas fa-headset'],
+        ['24 Hours', 'Open for Booking & Support', 'fas fa-headset'],
     ],
     'intro' => [
         'Booking a <strong>tempo traveller on rent in Ghaziabad</strong> is the easiest way for families, wedding parties and pilgrim groups to travel together. We pick you up from home in any part of Ghaziabad, so nobody has to cross into Delhi first.',

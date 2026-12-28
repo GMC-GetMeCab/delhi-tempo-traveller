@@ -38,7 +38,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['quote_submit'])) {
 // Home page SEO variables
 $page_title = 'Tempo Traveller on Rent in Delhi | 12, 16, 20 & 25 Seater with Driver';
 $meta_title = $page_title;
-$page_description = 'Tempo traveller on rent in Delhi with driver: 12, 16, 20 and 25 seater AC tempo travellers and 9, 12 and 16 seater Maharaja tempos from ₹30/km. Begumpur, opp. Rohini Sector-22. Call 24/7: +91 7290885949.';
+$page_description = 'Tempo traveller on rent in Delhi with driver: 12, 16, 20 and 25 seater AC tempo travellers and 9, 12 and 16 seater Maharaja tempos from ₹30/km. Begumpur, opp. Rohini Sector-22. Open 24 hours, call +91 7290885949.';
 $meta_keywords = 'tempo traveller on rent in delhi, tempo traveller hire in delhi, 12 seater tempo traveller delhi, 16 seater tempo traveller delhi, 20 seater tempo traveller delhi, maharaja tempo traveller delhi, tempo traveller rohini';
 $og_title = 'Tempo Traveller on Rent in Delhi | 12, 16, 20 & 25 Seater';
 $og_description = '12, 16, 20 and 25 seater AC tempo travellers and 9, 12 and 16 seater Maharaja tempos with driver, from ₹30/km. Pickup anywhere in Delhi NCR.';
@@ -280,7 +280,7 @@ $guide_sections = [
         'For weddings and events in Delhi, one or two tempo travellers often work out cheaper and simpler than a fleet of cars, and everyone arrives together.',
     ]],
     ['fa-circle-check', 'How booking works', [
-        'Call or WhatsApp <a href="tel:+917290885949">+91 7290885949</a> (we answer 24/7) or fill in the quote form at the top of this page. Share your travel date, pickup point, destination and number of people. We send you a clear quote with the vehicle, the rate and the extras, and your booking is confirmed once you agree. Book early for wedding dates, long weekends and the summer holidays, when vehicles get booked fast.',
+        'Call or WhatsApp <a href="tel:+917290885949">+91 7290885949</a> (open 24 hours for booking and support) or fill in the quote form at the top of this page. Share your travel date, pickup point, destination and number of people. We send you a clear quote with the vehicle, the rate and the extras, and your booking is confirmed once you agree. Book early for wedding dates, long weekends and the summer holidays, when vehicles get booked fast.',
     ]],
 ];
 function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlencode($text); }
@@ -292,7 +292,7 @@ function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlenco
     <section class="hero-home" id="home">
         <div class="container hero-grid">
             <div class="hero-copy">
-                <span class="hero-badge"><b>24/7</b> Delhi NCR’s group travel specialists</span>
+                <span class="hero-badge"><b>Open 24 hours</b> for booking &amp; support</span>
                 <h1>Tempo Traveller on Rent from <span>Delhi</span></h1>
                 <p class="hero-lead">Comfortable, safe and affordable group travel across Delhi NCR and North India. Hire a 12, 16, 20 or 25 seater AC tempo traveller or a luxury 9, 12 or 16 seater Maharaja tempo with an experienced driver, starting at just ₹30/km.</p>
                 <ul class="hero-points">
@@ -531,7 +531,7 @@ function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlenco
                     <div class="why-item"><i class="fas fa-receipt"></i><div><h3>Transparent pricing</h3><p>Itemised quotes, no hidden charges.</p></div></div>
                     <div class="why-item"><i class="fas fa-spray-can-sparkles"></i><div><h3>Clean vehicles</h3><p>Sanitised and checked before every trip.</p></div></div>
                     <div class="why-item"><i class="fas fa-clock"></i><div><h3>On-time pickups</h3><p>Punctual, because your time matters.</p></div></div>
-                    <div class="why-item"><i class="fas fa-headset"></i><div><h3>24/7 support</h3><p>Call or WhatsApp us any time.</p></div></div>
+                    <div class="why-item"><i class="fas fa-headset"></i><div><h3>Open 24 Hours for Booking &amp; Support</h3><p>Call or WhatsApp us any time.</p></div></div>
                 </div>
                 <a class="btn btn-primary" href="about.php">More About Us <i class="fas fa-arrow-right"></i></a>
             </div>

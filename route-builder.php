@@ -258,7 +258,7 @@ $trip = [
         '12/16/20/25 Seater Tempo',
         'Experienced Outstation Drivers',
         'Transparent Per-km Pricing',
-        '24/7 Customer Support',
+        'Open 24 Hours for Booking & Support',
         'Fully Insured Vehicles',
         'Clean & Sanitized',
         'Pickup Anywhere in Delhi NCR',

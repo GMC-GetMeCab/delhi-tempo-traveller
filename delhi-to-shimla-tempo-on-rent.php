@@ -1,7 +1,7 @@
 <?php
 // Delhi to Shimla Tempo Traveller on Rent — content for the shared trip page template (trip-page.php).
 $page_title = 'Delhi to Shimla Tempo Traveller on Rent – ₹30/km | 12–20 Seater';
-$page_description = 'Book Delhi to Shimla tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Shimla. Professional drivers, 24/7 support, and best price guarantee. Call +91 7290885949.';
+$page_description = 'Book Delhi to Shimla tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Shimla. Professional drivers, booking and support open 24 hours, and best price guarantee. Call +91 7290885949.';
 $page_keywords = 'Delhi to Shimla tempo on rent, tempo traveller on rent Delhi to Shimla, Shimla tempo traveller service, Delhi Shimla taxi service, tempo traveller rental Delhi, group travel to Shimla, Shimla tour package, Shimla sightseeing tempo, 12 seater tempo on rent, 16 seater tempo on rent, Maharaja tempo on rent, Delhi to Shimla cab service, best tempo traveller in Delhi, affordable tempo traveller rental, Shimla trip tempo on rent, Shimla hill station, Mall Road Shimla, The Ridge Shimla, Jakhoo Temple tour, Shimla toy train, Kufri tour, Chail tour, Shimla winter tour';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/delhi-to-shimla-tempo-on-rent.php';
 
@@ -24,13 +24,13 @@ $trip = [
     ],
     'intro' => [
 'Are you planning a <strong>scenic trip to Shimla</strong>, the beautiful Queen of Hills in Himachal Pradesh? Look no further! <strong>Delhi to Shimla tempo on rent</strong> is the perfect solution for <strong>comfortable, safe, and affordable group travel</strong>. Whether you\'re visiting for <strong>family vacation, honeymoon, or a relaxing getaway</strong>, our <strong>well-maintained tempo travellers</strong> ensure a smooth and memorable journey to this charming hill station.',
-'We offer the <strong>best tempo traveller on rent from Delhi to Shimla</strong> with <strong>professional drivers, 24/7 support, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Shimla tempo traveller service</strong> is designed for <strong>maximum comfort and hill exploration</strong> during your visit to the Queen of Hills.',
+'We offer the <strong>best tempo traveller on rent from Delhi to Shimla</strong> with <strong>professional drivers, booking and support open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Shimla tempo traveller service</strong> is designed for <strong>maximum comfort and hill exploration</strong> during your visit to the Queen of Hills.',
     ],
     'features' => [
 '12/16/20 Seater Tempo',
 'Professional Hill Drivers',
 'Best Price Guarantee',
-'24/7 Customer Support',
+'Open 24 Hours for Booking & Support',
 'Fully Insured Vehicles',
 'Clean & Sanitized',
 'Flexible Booking',
@@ -150,7 +150,7 @@ $trip = [
         ],
         [
 'How to book a tempo traveller from Delhi to Shimla?',
-'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We offer <strong>24/7 booking support</strong> and instant confirmation.',
+'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours for booking and support</strong> and instant confirmation.',
         ],
         [
 'What are the must-visit places in Shimla?',

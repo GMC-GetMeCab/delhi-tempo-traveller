@@ -1,7 +1,7 @@
 <?php
 // Rajasthan Tour Package by Tempo Traveller — content for the shared trip page template (trip-page.php).
 $page_title = 'Rajasthan Tour Package by Tempo Traveller from Delhi – ₹30/km';
-$page_description = 'Book Delhi to Rajasthan tempo traveller package at just ₹30/km. Luxury tempo travellers for Rajasthan tour. Professional drivers, 24/7 support, and best price guarantee. Call +91 7290885949.';
+$page_description = 'Book Delhi to Rajasthan tempo traveller package at just ₹30/km. Luxury tempo travellers for Rajasthan tour. Professional drivers, booking and support open 24 hours, and best price guarantee. Call +91 7290885949.';
 $page_keywords = 'Delhi to Rajasthan tempo package, Rajasthan tempo traveller package, Delhi to Rajasthan tour package, tempo traveller on rent Delhi to Rajasthan, Rajasthan tour package, Jaipur tour package, Jodhpur tour package, Udaipur tour package, Jaisalmer tour package, Pushkar tour package, Ajmer tour package, Bikaner tour package, Rajasthan heritage tour, Royal Rajasthan tour, 12 seater tempo on rent, 16 seater tempo on rent, Maharaja tempo on rent, Delhi to Rajasthan cab service, best tempo traveller in Delhi, affordable tempo traveller rental, Rajasthan family tour package, Rajasthan honeymoon package, Rajasthan cultural tour, Rajasthan fort tour, Rajasthan desert tour';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/rajasthan-tempo-package.php';
 
@@ -24,13 +24,13 @@ $trip = [
     ],
     'intro' => [
 'Are you planning a <strong>royal trip to the magnificent state of Rajasthan</strong>? Look no further! <strong>Delhi to Rajasthan tempo package</strong> is the perfect solution for <strong>comfortable, safe, and affordable group travel</strong>. Our <strong>Rajasthan tempo traveller package</strong> covers all the popular destinations - <strong>Jaipur, Jodhpur, Udaipur, Jaisalmer, Pushkar, Ajmer, Bikaner, and more</strong> - ensuring a <strong>smooth and unforgettable royal experience</strong> for you and your family.',
-'We offer the <strong>best Rajasthan tour package by tempo traveller</strong> with <strong>professional drivers, 24/7 support, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Royal Rajasthan tour package</strong> is designed for <strong>maximum comfort and heritage exploration</strong> during your visit to the land of kings.',
+'We offer the <strong>best Rajasthan tour package by tempo traveller</strong> with <strong>professional drivers, booking and support open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Royal Rajasthan tour package</strong> is designed for <strong>maximum comfort and heritage exploration</strong> during your visit to the land of kings.',
     ],
     'features' => [
 '12/16/20 Seater Tempo',
 'Professional Drivers',
 'Best Price Guarantee',
-'24/7 Customer Support',
+'Open 24 Hours for Booking & Support',
 'Fully Insured Vehicles',
 'Clean & Sanitized',
 'Flexible Booking',
@@ -118,7 +118,7 @@ $trip = [
     'faqs' => [
         [
 'What is included in the Delhi to Rajasthan tempo package?',
-'Our <strong>Rajasthan tempo package</strong> includes <strong>vehicle rental, professional driver, fuel and 24/7 support</strong>. <strong>Apart from fuel, no other charges are included</strong>: toll tax, state tax, parking, driver allowance, driver night charge and GST are extra. Please note that AC is switched off in hilly areas. We can also arrange <strong>accommodation and meals</strong> on request.',
+'Our <strong>Rajasthan tempo package</strong> includes <strong>vehicle rental, professional driver, fuel, and booking and support open 24 hours</strong>. <strong>Apart from fuel, no other charges are included</strong>: toll tax, state tax, parking, driver allowance, driver night charge and GST are extra. Please note that AC is switched off in hilly areas. We can also arrange <strong>accommodation and meals</strong> on request.',
         ],
         [
 'How much does the Rajasthan tempo package cost?',
@@ -146,7 +146,7 @@ $trip = [
         ],
         [
 'How to book a Rajasthan tempo package from Delhi?',
-'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We offer <strong>24/7 booking support</strong> and instant confirmation.',
+'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours for booking and support</strong> and instant confirmation.',
         ],
     ],
     'searches' => [

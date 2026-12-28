@@ -187,7 +187,7 @@ $e = function ($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); };
             <div class="dest-cta">
                 <img src="images/maintempotraveller.jpg" alt="tempo traveller on rent in Delhi for outstation trips" loading="lazy">
                 <div class="dest-cta-copy">
-                    <span class="pg-tag"><i class="fas fa-headset"></i> 24/7 Booking</span>
+                    <span class="pg-tag"><i class="fas fa-headset"></i> Open 24 Hours for Booking</span>
                     <h2>Planning a group trip from Delhi?</h2>
                     <p>Tell us your destination, dates and group size, and we’ll send the best tempo traveller option and fare on WhatsApp. Only fuel is included; toll, state tax, parking, driver allowance, night charge and GST are extra. AC is switched off in hilly areas.</p>
                     <div class="pg-actions">

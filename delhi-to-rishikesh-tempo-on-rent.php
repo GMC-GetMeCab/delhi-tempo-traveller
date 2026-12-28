@@ -1,7 +1,7 @@
 <?php
 // Delhi to Rishikesh Tempo Traveller on Rent — content for the shared trip page template (trip-page.php).
 $page_title = 'Delhi to Rishikesh Tempo Traveller on Rent – ₹30/km | 12–20 Seater';
-$page_description = 'Book Delhi to Rishikesh tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Rishikesh. Professional drivers, 24/7 support, and best price guarantee. Call +91 7290885949.';
+$page_description = 'Book Delhi to Rishikesh tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Rishikesh. Professional drivers, booking and support open 24 hours, and best price guarantee. Call +91 7290885949.';
 $page_keywords = 'Delhi to Rishikesh tempo on rent, tempo traveller on rent Delhi to Rishikesh, Rishikesh tempo traveller service, Delhi Rishikesh taxi service, tempo traveller rental Delhi, group travel to Rishikesh, Rishikesh tour package, Rishikesh sightseeing tempo, 12 seater tempo on rent, 16 seater tempo on rent, Maharaja tempo on rent, Delhi to Rishikesh cab service, best tempo traveller in Delhi, affordable tempo traveller rental, Rishikesh trip tempo on rent, Rishikesh rafting tour, Rishikesh yoga tour, Laxman Jhula tour, Ram Jhula tour, Rishikesh adventure tour, Rishikesh Ganga Aarti tour, Rishikesh ashram tour';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/delhi-to-rishikesh-tempo-on-rent.php';
 
@@ -24,13 +24,13 @@ $trip = [
     ],
     'intro' => [
 'Are you planning a <strong>spiritual and adventure trip to Rishikesh</strong>, the Yoga Capital of the World? Look no further! <strong>Delhi to Rishikesh tempo on rent</strong> is the perfect solution for <strong>comfortable, safe, and affordable group travel</strong>. Whether you\'re visiting for <strong>yoga retreat, river rafting, or spiritual exploration</strong>, our <strong>well-maintained tempo travellers</strong> ensure a smooth and memorable journey to this sacred city.',
-'We offer the <strong>best tempo traveller on rent from Delhi to Rishikesh</strong> with <strong>professional drivers, 24/7 support, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Rishikesh tempo traveller service</strong> is designed for <strong>maximum comfort, spiritual exploration, and adventure activities</strong> during your visit.',
+'We offer the <strong>best tempo traveller on rent from Delhi to Rishikesh</strong> with <strong>professional drivers, booking and support open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Rishikesh tempo traveller service</strong> is designed for <strong>maximum comfort, spiritual exploration, and adventure activities</strong> during your visit.',
     ],
     'features' => [
 '12/16/20 Seater Tempo',
 'Professional Drivers',
 'Best Price Guarantee',
-'24/7 Customer Support',
+'Open 24 Hours for Booking & Support',
 'Fully Insured Vehicles',
 'Clean & Sanitized',
 'Flexible Booking',
@@ -153,7 +153,7 @@ $trip = [
         ],
         [
 'How to book a tempo traveller from Delhi to Rishikesh?',
-'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We offer <strong>24/7 booking support</strong> and instant confirmation.',
+'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours for booking and support</strong> and instant confirmation.',
         ],
         [
 'What are the must-visit places in Rishikesh?',

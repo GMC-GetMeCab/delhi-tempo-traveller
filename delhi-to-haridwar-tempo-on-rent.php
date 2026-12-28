@@ -1,7 +1,7 @@
 <?php
 // Delhi to Haridwar Tempo Traveller on Rent — content for the shared trip page template (trip-page.php).
 $page_title = 'Delhi to Haridwar Tempo Traveller on Rent – ₹30/km | 12–20 Seater';
-$page_description = 'Book Delhi to Haridwar tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Haridwar. Professional drivers, 24/7 support, and best price guarantee. Call +91 7290885949.';
+$page_description = 'Book Delhi to Haridwar tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Haridwar. Professional drivers, booking and support open 24 hours, and best price guarantee. Call +91 7290885949.';
 $page_keywords = 'Delhi to Haridwar tempo on rent, tempo traveller on rent Delhi to Haridwar, Haridwar tempo traveller service, Delhi Haridwar taxi service, tempo traveller rental Delhi, group travel to Haridwar, Haridwar tour package, Haridwar sightseeing tempo, 12 seater tempo on rent, 16 seater tempo on rent, Maharaja tempo on rent, Delhi to Haridwar cab service, best tempo traveller in Delhi, affordable tempo traveller rental, Haridwar trip tempo on rent, Haridwar Ganga Aarti tour, Haridwar pilgrimage tour';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/delhi-to-haridwar-tempo-on-rent.php';
 
@@ -24,13 +24,13 @@ $trip = [
     ],
     'intro' => [
 'Are you planning a <strong>spiritual journey to Haridwar</strong>? Look no further! <strong>Delhi to Haridwar tempo on rent</strong> is the perfect solution for <strong>comfortable, safe, and affordable group travel</strong>. Whether you\'re visiting for <strong>Ganga Aarti, temple visits, or a family pilgrimage</strong>, our <strong>well-maintained tempo travellers</strong> ensure a smooth and memorable journey.',
-'We offer the <strong>best tempo traveller on rent from Delhi to Haridwar</strong> with <strong>professional drivers, 24/7 support, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. <strong>Haridwar tempo traveller service</strong> has never been more affordable and comfortable.',
+'We offer the <strong>best tempo traveller on rent from Delhi to Haridwar</strong> with <strong>professional drivers, booking and support open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. <strong>Haridwar tempo traveller service</strong> has never been more affordable and comfortable.',
     ],
     'features' => [
 '12/16/20 Seater Tempo',
 'Professional Drivers',
 'Best Price Guarantee',
-'24/7 Customer Support',
+'Open 24 Hours for Booking & Support',
 'Fully Insured Vehicles',
 'Clean & Sanitized',
 'Flexible Booking',
@@ -156,7 +156,7 @@ $trip = [
         ],
         [
 'How to book a tempo traveller from Delhi to Haridwar?',
-'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We offer <strong>24/7 booking support</strong> and instant confirmation.',
+'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours for booking and support</strong> and instant confirmation.',
         ],
         [
 'What are the must-visit places in Haridwar?',
