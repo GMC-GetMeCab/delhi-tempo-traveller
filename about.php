@@ -98,7 +98,8 @@ include 'header.php';
                 <a href="fleet.php"><small>Families</small><strong>12 Seater Tempo</strong><span>From ₹30/km</span></a>
                 <a href="fleet.php"><small>Office teams</small><strong>16 Seater Tempo</strong><span>From ₹35/km</span></a>
                 <a href="fleet.php"><small>Large groups</small><strong>20 Seater Tempo</strong><span>From ₹40/km</span></a>
-                <a href="maharaja-tempo-traveller-on-rent-in-delhi.php"><small>Luxury</small><strong>Maharaja Tempo</strong><span>9–16 seats · from ₹35/km</span></a>
+                <a href="fleet.php"><small>Weddings &amp; big groups</small><strong>25 Seater Tempo</strong><span>From ₹43/km</span></a>
+                <a href="maharaja-tempo-traveller-on-rent-in-delhi.php"><small>Luxury</small><strong>Maharaja Tempo</strong><span>9, 12 &amp; 16 seats · from ₹35/km</span></a>
             </div>
             <p class="offer-note"><i class="fas fa-circle-info"></i> Per km fares include fuel only; toll tax, state tax and driver allowance are extra. Parking and GST are also extra, plus a driver night charge of ₹500 if the driver drives between 10 PM and 6 AM.</p>
         </div>
@@ -147,7 +148,7 @@ include 'header.php';
 <?php
 $page_faq_title = 'Questions about us';
 $page_faqs = [
-    ['Where is your office in Delhi?', 'Our vehicles are at B/2A, Khasra No-16/5, near Jai Mata Bakery, opposite Rohini Sector-22, Begumpur, Delhi-110086. Bookings are also handled at the GetMeYatra office, B-26 Rajeev Nagar, opposite Rohini Sector-22. Please call before you visit so the right person and vehicle are there.'],
+    ['Where is your office in Delhi?', 'Our registered office is at B/2A, Khasra No-16/5, near Jai Mata Bakery, opposite Rohini Sector-22, Begumpur, Delhi-110086. Our office address and directions are on the Contact page. Please call before you visit so the right person and vehicle are there.'],
     ['Are you open 24 hours?', 'Yes. You can call or WhatsApp +91 7290885949 at any hour of the day or night to book a tempo traveller, ask for a quote or get help during a trip. Early morning pickups and overnight journeys are planned the same way as daytime trips.'],
     ['Which areas do you serve?', 'We pick up from anywhere in Delhi NCR, including Noida, Gurgaon, Ghaziabad and Faridabad, and drive to destinations across North India such as Rajasthan, Uttarakhand, Himachal Pradesh, Punjab, Uttar Pradesh and Jammu and Kashmir.'],
     ['Can we book a tempo traveller for our own family or friends group?', 'Yes. Every booking is a private hire: the whole vehicle and driver are only for your group, and no other passengers are added. Families, friends, wedding parties, office teams and religious groups book with us for local and outstation trips.'],

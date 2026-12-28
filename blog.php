@@ -47,7 +47,7 @@ include 'header.php';
             </div>
             <aside class="bh-picks">
                 <h2><i class="fas fa-star"></i> Editor’s picks</h2>
-                <?php $picks = ['tempo-traveller-on-rent-in-delhi-price-guide', 'char-dham-yatra-by-tempo-traveller-from-delhi', 'delhi-to-manali-by-tempo-traveller-guide'];
+                <?php $picks = ['tempo-traveller-on-rent-in-delhi-price-guide', 'char-dham-yatra-by-tempo-traveller-from-delhi', 'delhi-to-shimla-by-tempo-traveller'];
                 foreach ($picks as $slug): $p = $blog_posts[$slug]; ?>
                     <a class="bh-pick" href="<?php echo $slug; ?>.php">
                         <img src="<?php echo $p['image']; ?>" alt="<?php echo htmlspecialchars($p['image_alt']); ?>" loading="lazy">

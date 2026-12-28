@@ -41,5 +41,5 @@ include 'blog-post-start.php';
     <li>Carry heavy woollens, gloves and waterproof shoes.</li>
     <li>Ask for a tempo with a working heater in winter.</li>
 </ul>
-<div class="callout note"><i class="fas fa-info-circle"></i><p>Book on the <a href="delhi-to-shimla-tempo-on-rent.php">Delhi to Shimla tempo traveller</a> page. Going further? Read our <a href="delhi-to-manali-by-tempo-traveller-guide.php">Delhi to Manali by tempo traveller</a> guide.</p></div>
+<div class="callout note"><i class="fas fa-info-circle"></i><p>Book on the <a href="delhi-to-shimla-tempo-on-rent.php">Delhi to Shimla tempo traveller</a> page. Going further? Read our <a href="delhi-to-manali-tempo-on-rent.php">Delhi to Manali by tempo traveller</a> guide.</p></div>
 <?php include 'blog-post-end.php'; ?>

@@ -1,40 +1,52 @@
 <?php
-// Delhi to Manali Tempo Traveller on Rent — content for the shared trip page template (trip-page.php).
-$page_title = 'Delhi to Manali Tempo Traveller on Rent – ₹30/km | 12–20 Seater';
-$page_description = 'Book Delhi to Manali tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Manali. Professional drivers, open 24 hours, and best price guarantee. Call +91 7290885949.';
-$page_keywords = 'Delhi to Manali tempo on rent, tempo traveller on rent Delhi to Manali, Manali tempo traveller service, Delhi Manali taxi service, tempo traveller rental Delhi, group travel to Manali, Manali tour package, Manali sightseeing tempo, 12 seater tempo on rent, 16 seater tempo on rent, Maharaja tempo on rent, Delhi to Manali cab service, best tempo traveller in Delhi, affordable tempo traveller rental, Manali trip tempo on rent, Manali honeymoon package, Manali adventure tour, Rohtang Pass tour, Solang Valley tour, Manali hill station';
+// Delhi to Manali Tempo Traveller on Rent: the page's own content (28 Dec 2026, manager's SEO plan):
+// direct answer at the top, fare table by number of days (4 / 5 / 6), which plan to choose, a day-wise 5 day
+// itinerary, Manali facts (Rohtang, Atal Tunnel, snow, AC), a short vehicle note and Manali-only FAQs.
+// The old guide post delhi-to-manali-by-tempo-traveller-guide.php redirects here.
+$page_title = 'Delhi to Manali Tempo Traveller on Rent | 5 Day Fare from ₹37,500';
+$page_description = 'Delhi to Manali 540 km, 12–14 hours. 12, 16, 20 & 25 seater tempo traveller for 5 days from ₹37,500, with Solang Valley and Atal Tunnel in the plan. Call +91 7290885949.';
+$page_keywords = 'delhi to manali tempo traveller, tempo traveller on rent from delhi to manali, delhi to manali tempo traveller fare, manali trip by tempo traveller, manali 5 day tempo traveller package';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/delhi-to-manali-tempo-on-rent.php';
+$og_title = 'Delhi to Manali Tempo Traveller on Rent | 5 Days from ₹37,500';
+$og_description = $page_description;
+$twitter_title = $og_title;
+$twitter_description = $page_description;
+$page_image_alt = 'Tempo traveller on rent from Delhi to Manali';
 
 $trip = [
     'kind' => 'route',
+    'own_content' => true,
+    'show_maharaja_price' => true,
     'place' => 'Manali',
     'name' => 'Manali',
-    'h1' => 'Delhi to Manali Tempo Traveller on Rent',
+    'h1' => 'Tempo Traveller on Rent from Delhi to Manali',
     'hero_image' => 'images/manali-hero-bg.webp',
     'hero_alt' => 'Delhi to Manali tempo traveller on rent',
     'price_from' => '₹30',
     'price_unit' => '/km',
     'distance_km' => 540,
-    'lead' => 'Book a <strong>comfortable tempo traveller from Delhi to Manali</strong> at the <strong>best rates starting from ₹30/km</strong>. Perfect for <strong>family trips, honeymoon packages, and adventure tours</strong> to the beautiful hill station of Manali.',
+    'lead' => 'A Delhi to Manali tempo traveller for 5 days starts from ₹37,500 in a 12 seater. Manali is about 540 km one way, 12–14 hours by road. Plan at least 4 days; 5 days is the best fit.',
     'facts' => [
         ['540 km', 'Distance', 'fas fa-road'],
         ['12-14 hrs', 'Travel Time', 'fas fa-clock'],
-        ['12-20 Seats', 'Vehicle Options', 'fas fa-users'],
+        ['4-6 Days', 'Trip Length', 'fas fa-calendar-days'],
         ['Oct-Jun', 'Best Time', 'fas fa-calendar-check'],
     ],
+    'text' => [
+        'overview_h2' => 'Delhi to Manali by Tempo Traveller',
+        'fares_h2' => 'Delhi to Manali Tempo Traveller Fare (4, 5 and 6 Days)',
+        'plans_h2' => 'Delhi to Manali Trip Plan',
+        'vehicles_h2' => 'Which Tempo Traveller for Manali?',
+        'links_h2' => 'Plan more hill trips from Delhi',
+    ],
     'intro' => [
-'Are you planning a <strong>memorable trip to Manali</strong>, the stunning hill station in Himachal Pradesh? Look no further! <strong>Delhi to Manali tempo on rent</strong> is the perfect solution for <strong>comfortable, safe, and affordable group travel</strong>. Whether you\'re visiting for <strong>honeymoon, family vacation, or adventure activities</strong>, our <strong>well-maintained tempo travellers</strong> ensure a smooth and enjoyable journey through the scenic mountains.',
-'We offer the <strong>best tempo traveller on rent from Delhi to Manali</strong> with <strong>professional drivers, open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Manali tempo traveller service</strong> is designed for <strong>maximum comfort and safety</strong> during the long journey.',
+'Manali is a long drive, so the trip is planned by days, not hours. One tempo traveller with a driver who knows the hill roads keeps your group together from your doorstep in Delhi to Solang Valley and Atal Tunnel, and back.',
     ],
     'features' => [
-'12/16/20 Seater Tempo',
-'Professional Hill Drivers',
-'Best Price Guarantee',
+'9, 12, 16, 20 & 25 Seater Tempo',
+'Drivers experienced on hill roads',
+'Doorstep pickup in Delhi NCR',
 'Open 24 Hours',
-'Fully Insured Vehicles',
-'Clean & Sanitized',
-'Flexible Booking',
-'Instant Confirmation',
     ],
     'guide' => [
         ['Distance & time', 'About 540 km by road, usually 12-14 hrs in a tempo traveller depending on traffic and breaks.'],
@@ -53,138 +65,72 @@ $trip = [
         ],
         [
 'Travel tip',
-'Most groups travel overnight to save a day. In snow season, our drivers carry chains, and access to Solang or Rohtang depends on road conditions.',
+'Start from Delhi early in the morning so the hill part after Kiratpur is driven in daylight. In snow season, access to Solang, Atal Tunnel or Rohtang depends on the road and local police advice.',
         ],
     ],
     'highlights' => [],
     'price_rows' => [
+        ['vehicle' => 'Tempo Traveller', 'seats' => '12 Seater', 'rate' => '₹30/km', 'prices' => [['4 Days (1,080 km)', '₹32,400'], ['5 Days (min 1,250 km)', '₹37,500'], ['6 Days (min 1,500 km)', '₹45,000']]],
+        ['vehicle' => 'Tempo Traveller', 'seats' => '16 Seater', 'rate' => '₹35/km', 'prices' => [['4 Days (1,080 km)', '₹37,800'], ['5 Days (min 1,250 km)', '₹43,750'], ['6 Days (min 1,500 km)', '₹52,500']]],
+        ['vehicle' => 'Tempo Traveller', 'seats' => '20 Seater', 'rate' => '₹40/km', 'prices' => [['4 Days (1,080 km)', '₹43,200'], ['5 Days (min 1,250 km)', '₹50,000'], ['6 Days (min 1,500 km)', '₹60,000']]],
+        ['vehicle' => 'Tempo Traveller', 'seats' => '25 Seater', 'rate' => '₹43/km', 'prices' => [['4 Days (1,080 km)', '₹46,440'], ['5 Days (min 1,250 km)', '₹53,750'], ['6 Days (min 1,500 km)', '₹64,500']]],
+        ['vehicle' => 'Maharaja Tempo', 'seats' => '9 / 12 Seater', 'rate' => '₹35/km', 'prices' => [['4 Days (1,080 km)', '₹37,800'], ['5 Days (min 1,250 km)', '₹43,750'], ['6 Days (min 1,500 km)', '₹52,500']]],
+        ['vehicle' => 'Maharaja Tempo', 'seats' => '16 Seater', 'rate' => '₹40/km', 'prices' => [['4 Days (1,080 km)', '₹43,200'], ['5 Days (min 1,250 km)', '₹50,000'], ['6 Days (min 1,500 km)', '₹60,000']]],
+    ],
+    'fare_note' => 'A 4 day trip covers about 1,080 km, so its fare is for 1,080 km. A 5 day trip is billed for at least 1,250 km and a 6 day trip for at least 1,500 km (250 km a day). The rate includes fuel only; toll, Himachal state tax, parking, driver allowance and GST are extra.',
+    'plans' => [
         [
-            'vehicle' => 'Tempo Traveller',
-            'seats' => '12 Seater',
-            'rate' => '₹30/km',
-            'prices' => [
-                ['One Way', '₹30,240'],
-                ['1-Day Round Trip', '₹32,400'],
-                ['2-Day Round Trip', '₹32,400'],
+            'title' => 'Which plan to choose',
+            'items' => [
+                ['4 Days', 'Manali local and Solang Valley only. The drive takes up 2 of the 4 days, so it is tiring.'],
+                ['5 Days', 'The most booked plan: Manali local, Solang Valley and Atal Tunnel / Sissu without rushing.'],
+                ['6 Days', 'Add Kasol and Manikaran, or Naggar.'],
             ],
         ],
         [
-            'vehicle' => 'Tempo Traveller',
-            'seats' => '16 Seater',
-            'rate' => '₹35/km',
-            'prices' => [
-                ['One Way', '₹35,640'],
-                ['1-Day Round Trip', '₹37,800'],
-                ['2-Day Round Trip', '₹37,800'],
+            'title' => '5 day Manali itinerary',
+            'items' => [
+                ['Day 1', 'Leave Delhi early (around 5–6 AM), breakfast near Chandigarh or Kiratpur, lunch at Mandi, reach Manali by evening'],
+                ['Day 2', 'Manali local: Hadimba Temple, Mall Road, Van Vihar and the Old Manali cafes'],
+                ['Day 3', 'Solang Valley: paragliding, ropeway and snow activities'],
+                ['Day 4', 'Atal Tunnel to Sissu on the Lahaul side; on the way back, a Kullu shawl factory or river rafting'],
+                ['Day 5', 'Leave Manali in the morning, drop in Delhi by night'],
             ],
+            'note' => 'Do not plan the drive at night: the hill roads are safest in daylight.',
         ],
         [
-            'vehicle' => 'Tempo Traveller',
-            'seats' => '20 Seater',
-            'rate' => '₹40/km',
-            'prices' => [
-                ['One Way', '₹41,040'],
-                ['1-Day Round Trip', '₹43,200'],
-                ['2-Day Round Trip', '₹43,200'],
-            ],
-        ],
-        [
-            'vehicle' => 'Maharaja Tempo',
-            'seats' => '9-16 Seater',
-            'rate' => '₹35-40/km',
-            'prices' => [
-                ['One Way', '₹35,640–₹41,040'],
-                ['1-Day Round Trip', '₹37,800'],
-                ['2-Day Round Trip', '₹37,800'],
+            'title' => 'Good to know before a Manali trip',
+            'wide' => true,
+            'items' => [
+                ['Rohtang', 'Rohtang Pass needs a permit and is closed in winter. Anyone promising Rohtang in January is not telling the truth.'],
+                ['Atal Tunnel', 'Open through the year, and the easiest way to see snow in winter. It can close for a while after heavy snowfall.'],
+                ['Snow', 'December to February in Manali town; March to June at Solang and the Atal Tunnel side.'],
+                ['AC', 'After Mandi, on the climb, the AC is switched off to reduce the load on the engine.'],
+                ['Motion sickness', 'The hill road has many bends; carry tablets for children and elders.'],
+                ['Luggage', 'Five days of bags take space: in a 12 seater, 10 people travel comfortably.'],
             ],
         ],
     ],
-    'reviews' => [
-        [
-'Excellent <strong>Delhi to Manali tempo traveller service</strong>! The vehicle was comfortable and the driver handled the mountain roads perfectly. Made our trip memorable.',
-'Rahul Sharma',
-'Delhi',
-        ],
-        [
-'Best rates for <strong>tempo on rent from Delhi to Manali</strong>. The 16-seater was perfect for our family trip. Highly recommended!',
-'Priya Kapoor',
-'Gurgaon',
-        ],
-        [
-'Booked a <strong>Maharaja tempo for Manali trip</strong>. Luxury experience at affordable price. On-time pickup and smooth drive through the mountains. Will book again!',
-'Amit Verma',
-'Noida',
-        ],
-        [
-'Great experience with <strong>Delhi to Manali tempo on rent</strong>. Professional driver, clean vehicle, and transparent pricing. 5-star service!',
-'Sneha Reddy',
-'Hyderabad',
-        ],
-        [
-'The <strong>tempo traveller service from Delhi to Manali</strong> was exceptional. Very comfortable journey with family. Driver was knowledgeable about the route and places.',
-'Vikram Singh',
-'Jaipur',
-        ],
-        [
-'Best <strong>Manali tour package with tempo traveller</strong>. They customized the itinerary perfectly including Rohtang Pass. Great value for money.',
-'Anjali Gupta',
-'Delhi',
-        ],
-        [
-'Reliable <strong>Delhi to Manali cab service</strong>. The vehicle was clean, AC was working perfectly, and the driver was very experienced on hill roads. Highly recommend!',
-'Raj Kumar',
-'Mumbai',
-        ],
-        [
-'Excellent <strong>group travel to Manali</strong> experience. The 20 seater tempo was spacious and comfortable for our entire group. Will definitely use this service again.',
-'Meera Patel',
-'Ahmedabad',
-        ],
-    ],
+    'vehicle_short' => 'It is a long drive, so the Maharaja tempo is the most booked for Manali: 12–14 hours on a recliner seat feel very different from a normal pushback seat. On a budget, a 12 or 16 seater works well too.',
     'faqs' => [
-        [
-'What is the cost of tempo traveller from Delhi to Manali?',
-'The cost starts from <strong>₹30 per km</strong> for 12 seater, <strong>₹35/km</strong> for 16 seater, and <strong>₹40/km</strong> for 20 seater. We also offer special <strong>round trip and day trip packages</strong> with discounted rates.',
-        ],
-        [
-'How much time does it take from Delhi to Manali?',
-'The distance is approximately <strong>540 km</strong> and it takes around <strong>12-14 hours</strong> by tempo traveller, depending on traffic conditions and weather. We recommend starting early for a comfortable journey.',
-        ],
-        [
-'What are the best vehicle options for group travel to Manali?',
-'We offer <strong>12 seater, 16 seater, 20 seater tempo travellers</strong>, and luxury <strong>Maharaja tempo travellers</strong> (9-16 seater). All vehicles are <strong>air-conditioned, well-maintained, and equipped with modern amenities</strong> suitable for mountain travel.',
-        ],
-        [
-'How to book a tempo traveller from Delhi to Manali?',
-'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours</strong> and instant confirmation.',
-        ],
-        [
-'What are the must-visit places in Manali?',
-'The must-visit places in Manali include <strong>Rohtang Pass, Solang Valley, Hadimba Devi Temple, Manu Temple, Old Manali, Vashisht Hot Springs, and the Mall Road</strong>. Our drivers can guide you to all these places.',
-        ],
-        [
-'What amenities are available in the tempo traveller?',
-'All our tempo travellers come with <strong>pushback seats, AC, music system, charging points, and ample luggage space</strong>. Maharaja tempo travellers also include <strong>refrigerator, WiFi, and premium interiors</strong> for ultimate comfort.',
-        ],
-        [
-'Are the drivers experienced for hill driving?',
-'Yes! All our drivers are <strong>professionally trained and experienced in hill driving</strong>. They know the Delhi-Manali route well, including the challenging mountain roads, and ensure a <strong>safe and comfortable journey</strong> for all passengers.',
-        ],
-        [
-'What is the best time to visit Manali?',
-'The <strong>best time to visit Manali</strong> is from <strong>October to June</strong>. Winter (December-February) offers snowfall for skiing, summer (March-June) has pleasant weather for sightseeing. <strong>Rohtang Pass</strong> is usually open from June to October.',
-        ],
+        ['What is the Delhi to Manali tempo traveller fare?', 'A 12 seater costs about ₹32,400 for 4 days, ₹37,500 for 5 days and ₹45,000 for 6 days. A 16 seater is ₹37,800, ₹43,750 and ₹52,500. Toll, Himachal state tax, parking, driver allowance and GST are extra.'],
+        ['How many days do we need for Manali?', 'At least 4 days, because the drive takes a full day each way. 5 days is the best fit: Manali local, Solang Valley and Atal Tunnel without rushing. Take 6 days to add Kasol and Manikaran or Naggar.'],
+        ['Can we leave at night and reach Manali in the morning?', 'It is possible, but we suggest an early morning start (around 5–6 AM) instead. The hill part after Kiratpur is safest in daylight, the group sees the views, and a driver night charge of ₹500 applies for driving between 10 PM and 6 AM.'],
+        ['Can we go to Rohtang Pass? Who gets the permit?', 'Rohtang Pass needs a permit for the vehicle, and only a fixed number are given each day. It is closed in winter. Tell us early and we help you apply for the permit for your date, when the pass is open.'],
+        ['When and where will we see snow?', 'From December to February there is often snow in Manali town itself. From March to June snow is found higher up, at Solang Valley and on the Atal Tunnel side. Snowfall depends on the weather each year.'],
+        ['Will the tempo traveller go to Solang Valley and Atal Tunnel?', 'Yes, the tempo traveller goes to Solang Valley and through Atal Tunnel to Sissu when the roads are open. After heavy snow the police may close these roads for a while, so keep the plan flexible.'],
+        ['How much extra are the Himachal state tax and toll?', 'Both are paid at actual cost and are not part of the per km rate. The amount depends on the vehicle and the number of days, and we write it in your quote before you book.'],
     ],
-    'searches' => [
-'Delhi to Manali Tempo on Rent',
-'Tempo Traveller on Rent',
-'Manali Tour Package',
-'Group Travel to Manali',
-'Rohtang Pass Tour',
-'Manali Honeymoon Package',
-'12 Seater Tempo on Rent',
-'Solang Valley Tour',
+    'links' => [
+        'delhi-to-shimla-tempo-on-rent.php' => 'Delhi to Shimla Tempo Traveller',
+        'shimla-manali-mountain-tour-by-tempo-traveller-7-days.php' => 'Shimla Manali 7 Day Tour',
+        'delhi-to-kasol-tempo-on-rent.php' => 'Delhi to Kasol Tempo Traveller',
+        'himachal-tempo-package.php' => 'Himachal Tour Package by Tempo Traveller',
+        '16-seater-tempo-traveller-on-rent-in-delhi.php' => '16 Seater Tempo Traveller',
+        'maharaja-tempo-traveller-on-rent-in-delhi.php' => 'Maharaja Tempo Traveller',
+        'index.php' => 'Tempo Traveller on Rent in Delhi',
     ],
+    'searches' => [],
     'region' => 'hp',
     'calculator' => [
         'mode' => 'route',
@@ -217,7 +163,7 @@ $trip = [
             ],
         ],
         'distance_label' => 'One-way Distance (km)',
-        'days' => 3,
+        'days' => 5,
         'message_title' => 'Delhi to Manali Tempo on Rent',
         'extra_line' => null,
     ],

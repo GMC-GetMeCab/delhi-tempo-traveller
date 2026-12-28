@@ -262,9 +262,10 @@ if ($is_route && !isset($trip['nearby']) && preg_match('/^delhi-to-(.+)-tempo-on
             <?php if (!empty($trip['about'])): ?><a href="#about-place"><?php echo $e($txt('about_tag', 'About ' . $trip['place'])); ?></a><?php endif; ?>
             <a href="#fares">Fares</a>
             <a href="#calculator">Instant Quote</a>
-            <?php if (!empty($trip['vehicle_copy'])): ?><a href="#vehicles">Vehicles</a><?php endif; ?>
+            <?php if (!empty($trip['plans'])): ?><a href="#plan">Itinerary</a><?php endif; ?>
+            <?php if (!empty($trip['vehicle_copy']) || !empty($trip['vehicle_short'])): ?><a href="#vehicles">Vehicles</a><?php endif; ?>
             <?php if ($is_route ? !empty($trip['guide']) : !empty($trip['highlights'])): ?><a href="<?php echo $is_route ? '#guide' : '#highlights'; ?>"><?php echo $is_route ? 'Route Guide' : 'Highlights'; ?></a><?php endif; ?>
-            <?php if (!empty($trip['reviews'])): ?><a href="#reviews">Reviews</a><?php endif; ?>
+            <a href="#reviews">Reviews</a>
             <a href="#faq">FAQs</a>
             <a class="subnav-cta" href="#book">Book Now</a>
         </div>
@@ -319,19 +320,20 @@ if ($is_route && !isset($trip['nearby']) && preg_match('/^delhi-to-(.+)-tempo-on
                     <?php foreach ($trip['price_rows'][0]['prices'] as $p): ?><span role="columnheader"><?php echo $e($p[0]); ?></span><?php endforeach; ?>
                     <span role="columnheader" class="sr-only">Book</span>
                 </div>
-                <?php foreach ($trip['price_rows'] as $r): $is_lux = stripos($r['vehicle'], 'maharaja') !== false; ?>
+                <?php foreach ($trip['price_rows'] as $r): $is_lux = stripos($r['vehicle'], 'maharaja') !== false; $quote_only = $is_lux && empty($trip['show_maharaja_price']); ?>
                     <div class="fare-row" role="row">
                         <span role="cell" class="fare-vehicle"><i class="fas <?php echo $is_lux ? 'fa-crown' : 'fa-van-shuttle'; ?>"></i><span><strong><?php echo $e($r['seats']); ?></strong><small><?php echo $e($r['vehicle']); ?></small></span></span>
-                        <?php if ($is_lux): // Maharaja prices are quoted on WhatsApp only ?>
+                        <?php if ($quote_only): // Maharaja prices are quoted on WhatsApp only (unless the page lists them) ?>
                         <span role="cell" class="fare-quote"><a href="<?php echo $wa('Hi, please share the price of a ' . trim($r['seats'] . ' ' . $r['vehicle']) . ' for ' . $trip_label . '.'); ?>" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Get price on WhatsApp</a></span>
                         <?php else: ?>
                         <?php if ($show_rate): ?><span role="cell" data-label="Rate" class="fare-rate"><?php echo $e($r['rate'] !== '' ? $r['rate'] : '—'); ?></span><?php endif; ?>
                         <?php foreach ($r['prices'] as $p): ?><span role="cell" data-label="<?php echo $e($p[0]); ?>" class="fare-price"><?php echo $e($p[1]); ?></span><?php endforeach; ?>
                         <?php endif; ?>
-                        <span role="cell" class="fare-book"><a class="btn btn-sm btn-wa" href="<?php echo $wa('Hi, I want to book a ' . trim($r['seats'] . ' ' . $r['vehicle']) . ' for ' . $trip_label . '. Please share ' . ($is_lux ? 'availability and price.' : 'availability.')); ?>" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> <?php echo $is_lux ? 'Get Quote' : 'Book'; ?></a></span>
+                        <span role="cell" class="fare-book"><a class="btn btn-sm btn-wa" href="<?php echo $wa('Hi, I want to book a ' . trim($r['seats'] . ' ' . $r['vehicle']) . ' for ' . $trip_label . '. Please share ' . ($quote_only ? 'availability and price.' : 'availability.')); ?>" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> <?php echo $quote_only ? 'Get Quote' : 'Book'; ?></a></span>
                     </div>
                 <?php endforeach; ?>
             </div>
+            <?php if (!empty($trip['fare_note'])): ?><p class="fare-note fare-note-page"><i class="fas fa-calculator"></i> <?php echo $trip['fare_note']; ?></p><?php endif; ?>
             <?php if (!empty($trip['extras_strip'])): ?>
             <div class="extras-strip" role="note">
                 <i class="fas fa-triangle-exclamation"></i>
@@ -392,6 +394,51 @@ if ($is_route && !isset($trip['nearby']) && preg_match('/^delhi-to-(.+)-tempo-on
             <?php endif; ?>
         </div>
     </section>
+
+    <?php if (!empty($trip['plans'])): ?>
+    <!-- ============ TRIP PLANS / ITINERARY (page's own: $trip['plans']) ============ -->
+    <section class="trip-sec" id="plan">
+        <div class="container">
+            <div class="sec-head-left">
+                <span class="eyebrow-tag"><?php echo $e($txt('plans_tag', 'Trip Plan')); ?></span>
+                <h2><?php echo $e($txt('plans_h2', $trip_label . ' Itinerary')); ?></h2>
+            </div>
+            <div class="plan-grid">
+                <?php foreach ($trip['plans'] as $plan): ?>
+                    <article class="plan-card<?php echo !empty($plan['wide']) ? ' wide' : ''; ?>">
+                        <h3><?php echo $e($plan['title']); ?></h3>
+                        <?php if (!empty($plan['intro'])): ?><p><?php echo $plan['intro']; ?></p><?php endif; ?>
+                        <?php if (!empty($plan['items'])): ?>
+                        <ul class="plan-list">
+                            <?php foreach ($plan['items'] as $it): ?><li><?php if ($it[0] !== ''): ?><strong><?php echo $e($it[0]); ?></strong><?php endif; ?><span><?php echo $it[1]; ?></span></li><?php endforeach; ?>
+                        </ul>
+                        <?php endif; ?>
+                        <?php if (!empty($plan['note'])): ?><p class="plan-note"><i class="fas fa-circle-info"></i> <?php echo $plan['note']; ?></p><?php endif; ?>
+                    </article>
+                <?php endforeach; ?>
+            </div>
+        </div>
+    </section>
+    <?php endif; ?>
+
+    <?php if (!empty($trip['vehicle_short'])): ?>
+    <!-- ============ WHICH VEHICLE (short, page's own) ============ -->
+    <section class="trip-sec trip-soft" id="vehicles">
+        <div class="container">
+            <div class="sec-head-left">
+                <span class="eyebrow-tag">Our Vehicles</span>
+                <h2><?php echo $e($txt('vehicles_h2', 'Which Tempo Traveller for ' . $trip['place'] . '?')); ?></h2>
+            </div>
+            <p class="vehicle-short"><?php echo $trip['vehicle_short']; ?></p>
+            <div class="chip-cloud">
+                <a href="12-seater-tempo-traveller-on-rent-in-delhi.php">12 Seater Tempo Traveller</a>
+                <a href="16-seater-tempo-traveller-on-rent-in-delhi.php">16 Seater Tempo Traveller</a>
+                <a href="20-seater-tempo-traveller-on-rent-in-delhi.php">20 Seater Tempo Traveller</a>
+                <a href="maharaja-tempo-traveller-on-rent-in-delhi.php">Maharaja Tempo Traveller</a>
+            </div>
+        </div>
+    </section>
+    <?php endif; ?>
 
     <?php if (!empty($trip['vehicle_copy'])): ?>
     <!-- ============ VEHICLES + ONLINE BOOKING (owner's copy) ============ -->
@@ -458,27 +505,12 @@ if ($is_route && !isset($trip['nearby']) && preg_match('/^delhi-to-(.+)-tempo-on
     </section>
     <?php endif; ?>
 
-    <?php if (!empty($trip['reviews'])): ?>
-    <!-- ============ REVIEWS ============ -->
-    <section class="trip-sec trip-dark" id="reviews">
+    <!-- ============ REVIEWS: only the real ones on Google (28 Dec 2026: the written reviews were not real) ============ -->
+    <section class="trip-sec" id="reviews">
         <div class="container">
-            <div class="sec-head-left light">
-                <span class="eyebrow-tag">Reviews</span>
-                <h2>What Travellers Say About Our <?php echo $e($is_route ? $trip['place'] : $trip['name']); ?> Trips</h2>
-            </div>
-            <div class="review-grid">
-                <?php foreach (array_slice($trip['reviews'], 0, 6) as $rv):
-                    $initials = implode('', array_map(function ($w) { return strtoupper(substr($w, 0, 1)); }, array_slice(explode(' ', $rv[1]), 0, 2))); ?>
-                    <figure class="t-review">
-                        <div class="stars" aria-label="5 out of 5 stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-                        <blockquote><?php echo $rv[0]; ?></blockquote>
-                        <figcaption><span class="avatar"><?php echo $e($initials); ?></span><span><strong><?php echo $e($rv[1]); ?></strong><small><?php echo $e($rv[2]); ?></small></span></figcaption>
-                    </figure>
-                <?php endforeach; ?>
-            </div>
+            <?php include 'google-reviews.php'; ?>
         </div>
     </section>
-    <?php endif; ?>
 
     <!-- ============ FAQ ============ -->
     <section class="trip-sec" id="faq">
@@ -502,6 +534,18 @@ if ($is_route && !isset($trip['nearby']) && preg_match('/^delhi-to-(.+)-tempo-on
             </div>
         </div>
     </section>
+
+    <?php if (!empty($trip['links'])): ?>
+    <!-- ============ PLAN MORE (page's own internal links) ============ -->
+    <section class="trip-sec trip-links">
+        <div class="container">
+            <h2 class="links-h2"><?php echo $e($txt('links_h2', 'Plan more trips')); ?></h2>
+            <div class="chip-cloud">
+                <?php foreach ($trip['links'] as $file => $name): ?><a href="<?php echo $e($file); ?>"><?php echo $e($name); ?></a><?php endforeach; ?>
+            </div>
+        </div>
+    </section>
+    <?php endif; ?>
 
     <!-- ============ RELATED ============ -->
     <section class="trip-sec trip-soft" id="more">

@@ -68,7 +68,7 @@ include 'blog-post-start.php';
   <li><strong>Chandigarh:</strong> near the highway, for a quick exit.</li>
 </ul>
 
-<p>Read our <a href="tempo-traveller-winter-hill-driving-safety-guide.php">winter hill driving safety guide</a>, or the single trips to <a href="delhi-to-shimla-by-tempo-traveller.php">Shimla</a> and <a href="delhi-to-manali-by-tempo-traveller-guide.php">Manali</a>.</p>
+<p>Read our <a href="tempo-traveller-winter-hill-driving-safety-guide.php">winter hill driving safety guide</a>, or the single trips to <a href="delhi-to-shimla-by-tempo-traveller.php">Shimla</a> and <a href="delhi-to-manali-tempo-on-rent.php">Manali</a>.</p>
 
 <div class="callout note"><i class="fas fa-info-circle"></i><p>Ready to plan? Browse <a href="destinations.php">all our tempo traveller destinations</a> with fares, or call / WhatsApp us for a quote for your dates and group size.</p></div>
 <p class="photo-credit"><small>Cover photo: TulikaPriyadarshini, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Solang_valley_in_manali.jpg" target="_blank" rel="noopener nofollow">Wikimedia Commons</a>.</small></p>

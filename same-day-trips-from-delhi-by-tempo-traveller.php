@@ -29,7 +29,7 @@ include 'blog-post-start.php';
 
 <h2 id="1-agra">1. Agra</h2>
 
-<p><strong>6:00 AM to 9:30 PM.</strong> Yamuna Expressway, Taj Mahal by 10, lunch, Agra Fort, then back by 5 PM. The Taj is <strong>closed on Fridays.</strong> <a href="delhi-to-agra-by-tempo-traveller.php">Full Agra guide</a>.</p>
+<p><strong>6:00 AM to 9:30 PM.</strong> Yamuna Expressway, Taj Mahal by 10, lunch, Agra Fort, then back by 5 PM. The Taj is <strong>closed on Fridays.</strong> <a href="delhi-to-agra-tempo-on-rent.php">Full Agra guide</a>.</p>
 
 <h2 id="2-vrindavan-and-mathura">2. Vrindavan and Mathura</h2>
 

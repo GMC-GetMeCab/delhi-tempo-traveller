@@ -293,7 +293,7 @@ function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlenco
         <div class="container hero-grid">
             <div class="hero-copy">
                 <span class="hero-badge"><b>Open 24 Hours</b></span>
-                <h1>Tempo Traveller on Rent from <span>Delhi</span></h1>
+                <h1>Tempo Traveller on Rent in <span>Delhi</span></h1>
                 <p class="hero-lead">Comfortable, safe and affordable group travel across Delhi NCR and North India. Hire a 12, 16, 20 or 25 seater AC tempo traveller or a luxury 9, 12 or 16 seater Maharaja tempo with an experienced driver, starting at just ₹30/km.</p>
                 <ul class="hero-points">
                     <li><i class="fas fa-check"></i>Experienced drivers who know every North India route</li>

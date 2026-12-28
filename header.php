@@ -139,7 +139,7 @@ if (in_array($_SERVER['REQUEST_METHOD'] ?? 'GET', ['GET', 'HEAD'], true) && ($re
                 'name' => 'Delhi Tempo Traveller on Rent',
                 'alternateName' => 'GetMeCab Tempo Traveller',
                 'parentOrganization' => ['@type' => 'Organization', 'name' => 'GetMeCab', 'url' => 'https://www.getmecab.com/'],
-                'description' => 'Tempo traveller on rent in Delhi NCR: 12, 16, 20 and 25 seater AC tempo travellers and 9–16 seater Maharaja tempos with drivers for local and outstation trips.',
+                'description' => 'Tempo traveller on rent in Delhi NCR: 12, 16, 20 and 25 seater AC tempo travellers and 9, 12 and 16 seater Maharaja tempos with drivers for local and outstation trips.',
                 'url' => $site_url . '/',
                 'image' => $site_url . '/images/maintempotraveller.jpg',
                 'logo' => $site_url . '/images/logo.png',
@@ -236,7 +236,7 @@ if (in_array($_SERVER['REQUEST_METHOD'] ?? 'GET', ['GET', 'HEAD'], true) && ($re
     </noscript>
     <!-- Global design system, then page-specific stylesheets -->
     <link rel="stylesheet" href="site.css?v=6">
-<?php if (!empty($page_css)) foreach ($page_css as $css_file) echo '    <link rel="stylesheet" href="' . htmlspecialchars($css_file) . "?v=10\">\n"; ?>
+<?php if (!empty($page_css)) foreach ($page_css as $css_file) echo '    <link rel="stylesheet" href="' . htmlspecialchars($css_file) . "?v=11\">\n"; ?>
 <?php if ($ga4_id !== ''): ?>
     <!-- Google Analytics 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=<?php echo htmlspecialchars($ga4_id); ?>"></script>

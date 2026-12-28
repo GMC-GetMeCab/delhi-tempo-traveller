@@ -252,3 +252,27 @@
 @media (max-width: 560px) {
     .vehicle-card { padding: 20px; }
 }
+
+/* Trip plans / itinerary ($trip['plans']), short vehicle text and page links (28 Dec 2026) */
+.fare-note-page { color: var(--ink); }
+.plan-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.plan-card { background: #fff; border: 1px solid var(--line, #e5e7eb); border-radius: 18px; padding: 24px; }
+.plan-card.wide { grid-column: 1 / -1; }
+.plan-card h3 { margin: 0 0 10px; font-size: 1.12rem; }
+.plan-card > p { margin: 0 0 12px; color: var(--muted); line-height: 1.6; }
+.plan-list { list-style: none; margin: 0; padding: 0; }
+.plan-list li { display: flex; gap: 14px; padding: 10px 0; border-top: 1px dashed var(--line, #e5e7eb); line-height: 1.55; }
+.plan-list li:first-child { border-top: 0; }
+.plan-list strong { flex: 0 0 92px; color: var(--brand); font-weight: 700; }
+.plan-list span { flex: 1; min-width: 0; }
+.plan-note { margin: 12px 0 0; font-size: 0.9rem; color: var(--ink); }
+.plan-note i { color: var(--brand); margin-right: 4px; }
+.vehicle-short { max-width: 860px; margin: 0 0 18px; line-height: 1.7; font-size: 1.02rem; }
+.trip-links { padding: 48px 0; }
+.links-h2 { margin: 0 0 14px; font-size: 1.3rem; }
+@media (max-width: 760px) {
+    .plan-grid { grid-template-columns: minmax(0, 1fr); }
+    .plan-card { padding: 18px; }
+    .plan-list li { flex-direction: column; gap: 2px; }
+    .plan-list strong { flex: none; }
+}
