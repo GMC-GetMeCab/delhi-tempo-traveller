@@ -1,7 +1,7 @@
 <?php
 $post_slug = 'tempo-traveller-on-rent-in-delhi-price-guide';
 $post_faqs = [
-    ['What is the price of a tempo traveller on rent in Delhi per km?', 'A 12 seater tempo traveller on rent in Delhi starts from <strong>₹30/km</strong>, a 16 seater from ₹35/km, a 20 seater from ₹40/km and a 25 seater from ₹43/km. Luxury Maharaja tempo travellers start from ₹35/km (9/12 seater) and ₹40/km (16 seater).'],
+    ['What is the price of a tempo traveller on rent in Delhi per km?', 'A 12 seater tempo traveller on rent in Delhi starts from <strong>₹30/km</strong>, a 16 seater from ₹35/km, a 20 seater from ₹40/km and a 25 seater from ₹43/km. Luxury Maharaja tempo travellers start from ₹35/km for the 9 seater, ₹35/km for the 12 seater and ₹40/km (16 seater).'],
     ['What is the cost of a tempo traveller for one day in Delhi?', 'For a same-day outstation trip such as Delhi to Agra and back, a 12 seater tempo traveller costs around <strong>₹13,800</strong>. Local Delhi NCR usage is usually quoted as a package of fixed hours and kilometres. Share your plan with us for an exact figure.'],
     ['Are toll, parking and state tax included in the tempo traveller fare?', 'No. With us, <strong>the per km rate includes fuel only</strong>. Toll tax, state tax, parking, driver allowance and GST are extra, plus a driver night charge of ₹500 if the driver drives between 10 PM and 6 AM. Some trips, such as airport transfers and tour packages, have a fixed fare instead. Your written quote lists every charge so there are no surprises.'],
     ['Is it cheaper to book a tempo traveller than multiple cabs?', 'Yes, usually. For groups of 9 or more, one tempo traveller normally costs less than two or three sedans or SUVs. You pay one driver and one set of tolls, and the whole group travels together.'],
@@ -21,7 +21,8 @@ include 'blog-post-start.php';
         <tr><td>16 Seater Tempo Traveller</td><td>Medium groups and office teams</td><td><strong>₹35/km</strong></td></tr>
         <tr><td>20 Seater Tempo Traveller</td><td>Large groups and weddings</td><td><strong>₹40/km</strong></td></tr>
         <tr><td>25 Seater Tempo Traveller</td><td>School trips and big groups</td><td><strong>₹43/km</strong></td></tr>
-        <tr><td>9/12 Seater Maharaja Tempo</td><td>Premium family travel and luxury group tours</td><td><strong>₹35/km</strong></td></tr>
+        <tr><td>9 Seater Maharaja Tempo</td><td>Premium family travel and luxury group tours</td><td><strong>₹35/km</strong></td></tr>
+        <tr><td>12 Seater Maharaja Tempo</td><td>Premium family travel and luxury group tours</td><td><strong>₹35/km</strong></td></tr>
         <tr><td>16 Seater Maharaja Tempo</td><td>VIP and corporate groups</td><td><strong>₹40/km</strong></td></tr>
     </tbody>
 </table>

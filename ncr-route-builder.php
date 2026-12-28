@@ -250,7 +250,7 @@ $trip = [
         'For ' . $place . ', the drive from ' . $from . ' is about <strong>' . $km . ' km</strong> (' . $travel_time . '). ' . $vs_delhi . ' Pick a 12, 16 or 20 seater, a bigger tempo for large groups, or a Maharaja tempo for extra comfort – the fare is per km with no hidden charges.',
     ],
     'features' => [
-        '9/12/16/20/25 Seater Tempo',
+        '9, 12, 16, 20 & 25 Seater Tempo',
         'Pickup Anywhere in ' . $from,
         'Experienced Outstation Drivers',
         'Same Per-km Rates as Delhi',
@@ -291,7 +291,8 @@ $trip = [
             [35, '16 Seater - ₹35/km'],
             [40, '20 Seater - ₹40/km'],
             [43, '25 Seater - ₹43/km'],
-            [35, 'Maharaja 9/12 Seater - ₹35/km'],
+            [35, 'Maharaja 9 Seater - ₹35/km'],
+            [35, 'Maharaja 12 Seater - ₹35/km'],
             [40, 'Maharaja 16 Seater - ₹40/km'],
         ],
         'distance_label' => 'One-way Distance (km)',

@@ -606,3 +606,16 @@ body.site .testimonial-card .testimonial-text .kw {
 .google-reviews .gr-text span { font-size: 0.92rem; color: var(--muted); }
 .google-reviews .gr-actions { display: flex; gap: 10px; flex-wrap: wrap; }
 @media (max-width: 560px) { .google-reviews { padding: 20px; } .google-reviews .gr-actions, .google-reviews .gr-actions .btn { width: 100%; justify-content: center; } }
+
+/* ---------- FAQ on inner pages (page-faq.php) ---------- */
+.page-faq { padding: 70px 0; background: var(--bg-soft); }
+.page-faq-head { text-align: center; margin-bottom: 36px; }
+.page-faq-list { max-width: 860px; margin: 0 auto; }
+.page-faq-item { border: 1px solid var(--line); border-radius: var(--radius); background: #fff; margin-bottom: 12px; overflow: hidden; }
+.page-faq-item summary { list-style: none; cursor: pointer; padding: 18px 22px; font-family: var(--font-head); font-weight: 600; color: var(--ink); display: flex; justify-content: space-between; gap: 18px; align-items: center; }
+.page-faq-item summary::-webkit-details-marker { display: none; }
+.page-faq-item summary::after { content: '\f067'; font-family: 'Font Awesome 6 Free'; font-weight: 900; font-size: 0.8rem; color: var(--brand); width: 30px; height: 30px; flex-shrink: 0; border-radius: 50%; background: var(--brand-50); display: grid; place-items: center; transition: transform 0.2s; }
+.page-faq-item[open] summary::after { transform: rotate(45deg); }
+.page-faq-item[open] summary { color: var(--brand-700); }
+.page-faq-item .answer { padding: 0 22px 20px; color: var(--text); line-height: 1.75; }
+@media (max-width: 600px) { .page-faq { padding: 48px 0; } .page-faq-item summary { padding: 16px; } .page-faq-item .answer { padding: 0 16px 16px; } }

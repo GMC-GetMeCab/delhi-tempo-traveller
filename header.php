@@ -173,7 +173,7 @@ if (in_array($_SERVER['REQUEST_METHOD'] ?? 'GET', ['GET', 'HEAD'], true) && ($re
                             'itemOffered' => ['@type' => 'Service', 'name' => $v[0] . ' on rent in Delhi'],
                             'priceSpecification' => ['@type' => 'UnitPriceSpecification', 'price' => $v[1], 'priceCurrency' => 'INR', 'unitText' => 'km'],
                         ];
-                    }, [['12 Seater Tempo Traveller', 30], ['16 Seater Tempo Traveller', 35], ['20 Seater Tempo Traveller', 40], ['25 Seater Tempo Traveller', 43], ['9/12 Seater Maharaja Tempo Traveller', 35], ['16 Seater Maharaja Tempo Traveller', 40]]),
+                    }, [['12 Seater Tempo Traveller', 30], ['16 Seater Tempo Traveller', 35], ['20 Seater Tempo Traveller', 40], ['25 Seater Tempo Traveller', 43], ['9 Seater Maharaja Tempo Traveller', 35], ['12 Seater Maharaja Tempo Traveller', 35], ['16 Seater Maharaja Tempo Traveller', 40]]),
                 ],
                 'sameAs' => [
                     'https://www.facebook.com/GetMeCabFB',
@@ -235,7 +235,7 @@ if (in_array($_SERVER['REQUEST_METHOD'] ?? 'GET', ['GET', 'HEAD'], true) && ($re
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap">
     </noscript>
     <!-- Global design system, then page-specific stylesheets -->
-    <link rel="stylesheet" href="site.css?v=5">
+    <link rel="stylesheet" href="site.css?v=6">
 <?php if (!empty($page_css)) foreach ($page_css as $css_file) echo '    <link rel="stylesheet" href="' . htmlspecialchars($css_file) . "?v=10\">\n"; ?>
 <?php if ($ga4_id !== ''): ?>
     <!-- Google Analytics 4 -->
@@ -287,7 +287,7 @@ function nav_active($condition) { return $condition ? ' class="active" aria-curr
             <div class="topbar-info">
                 <a href="tel:+917290885949"><i class="fas fa-phone-alt"></i>+91 7290885949</a>
                 <a class="topbar-hide-sm" href="mailto:bookingsgetmecab@gmail.com"><i class="fas fa-envelope"></i>bookingsgetmecab@gmail.com</a>
-                <span class="topbar-hide-md"><i class="fas fa-clock"></i>24/7 Booking Support</span>
+                <span class="topbar-hide-md"><i class="fas fa-clock"></i>Open 24 Hours for Booking</span>
             </div>
             <div class="topbar-right topbar-hide-sm">
                 <span class="topbar-area"><i class="fas fa-map-marker-alt"></i>Serving Delhi, Noida, Gurugram, Ghaziabad &amp; Faridabad</span>

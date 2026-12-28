@@ -57,7 +57,7 @@ $page_schema = '    <script type="application/ld+json">' . json_encode(['@contex
 
 include 'header.php';
 $h = function ($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); };
-$vehicle_options = ['12 Seater Tempo Traveller', '16 Seater Tempo Traveller', '20 Seater Tempo Traveller', '25 Seater Tempo Traveller', '9/12 Seater Maharaja Tempo', '16 Seater Maharaja Tempo'];
+$vehicle_options = ['12 Seater Tempo Traveller', '16 Seater Tempo Traveller', '20 Seater Tempo Traveller', '25 Seater Tempo Traveller', '9 Seater Maharaja Tempo', '12 Seater Maharaja Tempo', '16 Seater Maharaja Tempo'];
 ?>
 
 <main class="pg">

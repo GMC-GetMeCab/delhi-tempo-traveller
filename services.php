@@ -848,6 +848,17 @@ include 'header.php';
             </div>
         </div>
     </section>
+<?php
+$page_faq_title = 'Questions about our services';
+$page_faqs = [
+    ['What tempo traveller services do you offer in Delhi?', 'We offer outstation trips and tour packages, local hire in Delhi NCR, airport and railway station transfers, wedding guest and baraat transport, corporate outings, pilgrimage tours and school or college trips. Every service comes with an experienced driver and doorstep pickup.'],
+    ['Do you provide tempo travellers for weddings?', 'Yes. We handle guest pickups from the airport, station and hotels, transfers between the hotel and venue, and baraat travel. For big weddings we arrange several vehicles of different sizes and plan the timings with you, so guests are never left waiting.'],
+    ['Do you offer airport pickup and drop?', 'Yes. We pick up and drop groups at IGI Airport T1 and T3 at any hour. Share the flight number and number of bags, and the driver tracks the arrival time. Airport transfers can be booked at a fixed fare, so you know the price before you travel.'],
+    ['Can you arrange tempo travellers for a corporate offsite or office trip?', 'Yes. We provide 12 to 25 seater tempo travellers for office outings, team offsites and client visits, with clean vehicles and punctual drivers. For larger teams we send multiple vehicles together and can share a single bill for the company.'],
+    ['Can we book more than one vehicle for a big group?', 'Yes. For groups bigger than 25 people we combine vehicles, for example two 20 seaters or a 25 seater with a 12 seater. All vehicles leave together and follow the same plan. Tell us the total headcount and we suggest the most economical mix.'],
+];
+include 'page-faq.php';
+?>
 </main>
 
 <?php include 'seo_keywords.php'; ?>

@@ -685,6 +685,16 @@ include 'header.php';
         </div>
     </section>
 
+<?php
+$page_faq_title = 'Questions about reviews';
+$page_faqs = [
+    ['Where can I read real customer reviews?', 'You can read reviews from our customers on our Google Business Profile. Use the See Google reviews button on this page to open them. We do not post made-up reviews on our website.'],
+    ['How can I share feedback after my trip?', 'Use the Share feedback button on this page to message us on WhatsApp, or leave a review on Google. We read every message, and your feedback helps us improve our drivers, vehicles and service for the next group.'],
+    ['What if there is a problem during the trip?', 'Call or WhatsApp +91 7290885949 at any hour. Our team is available 24 hours to help with route changes, delays, a vehicle issue or any concern with the driver, and we sort it out as quickly as possible.'],
+    ['Can I see the vehicle before booking?', 'Yes. You can visit our point in Begumpur, opposite Rohini Sector-22, to check the vehicle condition, seats and luggage space. Please call before you come so the seater you want to see is there.'],
+];
+include 'page-faq.php';
+?>
 </main>
 
 

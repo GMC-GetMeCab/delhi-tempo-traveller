@@ -174,7 +174,8 @@ $trip = [
             ],
             [
 35,
-'Maharaja 9/12 Seater - ₹35/km',
+'Maharaja 9 Seater - ₹35/km',
+'Maharaja 12 Seater - ₹35/km',
             ],
             [
 40,

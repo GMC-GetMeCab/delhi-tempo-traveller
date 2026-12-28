@@ -112,22 +112,28 @@ foreach ($trip['facts'] as $rc_i => $rc_fact) {
     if ($rc_fact[1] === 'Vehicle Options') $trip['facts'][$rc_i][0] = '9-25 Seats';
 }
 foreach ($trip['features'] as $rc_i => $rc_feature) {
-    if (stripos($rc_feature, 'Seater') !== false) $trip['features'][$rc_i] = '9/12/16/20/25 Seater Tempo';
+    if (stripos($rc_feature, 'Seater') !== false) $trip['features'][$rc_i] = '9, 12, 16, 20 & 25 Seater Tempo';
 }
 
-// Visible FAQs use the full answers, the FAQ schema uses the owner's shorter ones
+// Route FAQs (28 Dec 2026): questions about THIS route (distance, fare, places, AC / private trip, pickup),
+// built from routes-data.php so every route page has its own answers. The same text goes into the FAQ schema.
+$rc_inr = function ($n) { return '₹' . number_format((float) $n, 0, '.', ','); };
+$rc_round_km = max(2 * $rc_km, 250);
+$rc_time = route_travel_time($rc_km, $rc_hill);
+$rc_where = $rc_place . ($rc_state !== '' && $rc_state !== $rc_place ? ', ' . $rc_state . ',' : '');
+$rc_places = $rc_route && !empty($rc_route[4]) ? $rc_route[4] : [];
 $trip['faqs'] = [
-    ['How do you determine the pricing and billing for a group trip?', 'We operate with a completely transparent billing policy that we share with you before the journey begins. The total cost is calculated based on a fixed per-kilometer rate depending on the seating capacity of the vehicle you choose. We also clearly outline the daily driver allowance, state taxes, and expected toll booth charges so you have a precise budget in mind. There are absolutely no hidden costs or surprise demands made at the end of your trip.'],
-    ['Are your drivers comfortable and experienced with driving late at night?', 'Yes, night driving safety is one of our top priorities. We only employ highly experienced commercial drivers who are fully accustomed to highway travel at all hours. They are well-rested before night trips and strictly follow safe driving protocols. You and your group can comfortably recline your seats and sleep peacefully knowing that a seasoned professional is navigating the roads securely.'],
-    ['How does the luggage space work for vehicles with maximum seating capacity?', 'We carefully match the luggage capacity with the seating capacity of every vehicle in our fleet. For smaller groups, the rear boot space is more than sufficient. For larger groups booking the twenty or twenty-five-seater options, the vehicles are equipped with deepened rear storage areas and overhead cabin racks to accommodate heavy suitcases securely without cluttering the passenger seating area or blocking the aisle.'],
-    ['What is the procedure to confirm a reservation and block a vehicle?', 'Confirming your ride with us is a very straightforward process. Once you select your desired vehicle and travel dates, we request a nominal advance token payment. This advance payment instantly blocks the vehicle in our system specifically for you, guaranteeing its availability on your travel day. The remaining balance can be settled easily during the trip itself directly with the driver or via our online payment portals.'],
+    ['How far is ' . $rc_place . ' from Delhi by road?', $rc_where . ' is about <strong>' . $rc_km . ' km</strong> from Delhi by road. By tempo traveller the drive takes around <strong>' . $rc_time . '</strong> with normal tea and meal breaks. ' . ($rc_hours > 8 ? 'Most groups leave early in the morning or travel overnight so they reach fresh.' : 'An early start helps you avoid Delhi traffic and reach in good time.')],
+    ['What is the tempo traveller fare from Delhi to ' . $rc_place . '?', 'A 12 seater costs ₹30/km, a 16 seater ₹35/km and a 20 seater ₹40/km. A round trip of about ' . $rc_round_km . ' km in a 12 seater comes to roughly <strong>' . $rc_inr($rc_round_km * 30) . '</strong>. The per km fare includes fuel only; toll tax, state tax, parking, driver allowance and GST are extra, and outstation trips are billed for at least 250 km a day.'],
+    $rc_places
+        ? ['Which places can we cover on a Delhi to ' . $rc_place . ' trip?', 'Popular stops include ' . implode(', ', array_slice($rc_places, 0, 4)) . '. The driver can take your group to all of them in one tempo traveller, and you decide the order and timing. Tell us your list when you book so we plan the days and kilometres correctly.']
+        : ['Can the driver stop on the way to ' . $rc_place . '?', 'Yes. The whole vehicle is booked only for your group, so the driver stops for meals, temples, sightseeing or rest whenever you ask. Tell us any planned stops when you book so the days and kilometres are planned correctly.'],
+    $rc_hill
+        ? ['Will the AC work on the road to ' . $rc_place . '?', 'The AC runs fully on the plains and the highway. On steep hill climbs near ' . $rc_place . ' the driver may switch the AC off for a while to reduce the load on the engine. This keeps the trip safe, and hill air is usually cool enough by then.']
+        : ['Can we book a tempo traveller only for our own group to ' . $rc_place . '?', 'Yes. The vehicle is booked only for your group, such as family, friends, a wedding party or an office team, and no other passengers are added. Choose a 9, 12, 16, 20 or 25 seater by group size, and we suggest the right one if you are not sure.'],
+    ['Where do you pick up for a Delhi to ' . $rc_place . ' trip, and how do I book?', 'We pick up from your doorstep anywhere in Delhi NCR: home, hotel, office, IGI Airport or a railway station, and also from Noida, Gurgaon, Ghaziabad and Faridabad. Call or WhatsApp +91 7290885949 with your date, pickup point and group size to get a clear quote.'],
 ];
-$trip['faq_schema'] = [
-    [$trip['faqs'][0][0], 'We operate with a completely transparent billing policy based on a fixed per-kilometer rate depending on the seating capacity. We clearly outline the daily driver allowance, state taxes, and toll booth charges with absolutely no hidden costs.'],
-    [$trip['faqs'][1][0], 'Yes, night driving safety is one of our top priorities. We employ highly experienced commercial drivers who are fully accustomed to highway travel at all hours and strictly follow safe driving protocols.'],
-    [$trip['faqs'][2][0], 'We carefully match luggage capacity with seating capacity. For 20 or 25-seater options, vehicles are equipped with deepened rear storage areas and overhead cabin racks to accommodate heavy suitcases securely without blocking the aisle.'],
-    [$trip['faqs'][3][0], 'Once you select your desired vehicle and travel dates, we request a nominal advance token payment. This instantly blocks the vehicle in our system for your travel day. The remaining balance can be settled during the trip.'],
-];
+$trip['faq_schema'] = $trip['faqs'];
 
 // ---------------------------------------------------------------------------
 // Title, meta tags and social cards (rendered by header.php)
