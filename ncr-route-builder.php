@@ -254,7 +254,7 @@ $trip = [
         'Pickup Anywhere in ' . $from,
         'Experienced Outstation Drivers',
         'Same Per-km Rates as Delhi',
-        'Open 24 Hours for Booking & Support',
+        'Open 24 Hours',
         'Fully Insured Vehicles',
         'Clean & Sanitized',
         'Instant Confirmation',

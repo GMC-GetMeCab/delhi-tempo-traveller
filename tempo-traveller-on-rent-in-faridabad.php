@@ -19,7 +19,7 @@ $trip = [
         ['From ₹30/km', 'Starting Fare', 'fas fa-tags'],
         ['12–25 Seats', 'Vehicle Options', 'fas fa-users'],
         ['All Faridabad', 'Pickup Area', 'fas fa-location-dot'],
-        ['24 Hours', 'Open for Booking & Support', 'fas fa-headset'],
+        ['24 Hours', 'Open', 'fas fa-headset'],
     ],
     'intro' => [
         'Looking for a <strong>tempo traveller on rent in Faridabad</strong>? We send clean AC tempo travellers with verified drivers to homes, offices and hotels across Faridabad and Ballabgarh for family trips, pilgrimages, weddings and company outings.',

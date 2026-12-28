@@ -287,7 +287,7 @@ function nav_active($condition) { return $condition ? ' class="active" aria-curr
             <div class="topbar-info">
                 <a href="tel:+917290885949"><i class="fas fa-phone-alt"></i>+91 7290885949</a>
                 <a class="topbar-hide-sm" href="mailto:bookingsgetmecab@gmail.com"><i class="fas fa-envelope"></i>bookingsgetmecab@gmail.com</a>
-                <span class="topbar-hide-md"><i class="fas fa-clock"></i>Open 24 Hours for Booking</span>
+                <span class="topbar-hide-md"><i class="fas fa-clock"></i>Open 24 Hours</span>
             </div>
             <div class="topbar-right topbar-hide-sm">
                 <span class="topbar-area"><i class="fas fa-map-marker-alt"></i>Serving Delhi, Noida, Gurugram, Ghaziabad &amp; Faridabad</span>

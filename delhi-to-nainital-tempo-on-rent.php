@@ -1,7 +1,7 @@
 <?php
 // Delhi to Nainital Tempo Traveller on Rent — content for the shared trip page template (trip-page.php).
 $page_title = 'Delhi to Nainital Tempo Traveller on Rent – ₹30/km | 12–20 Seater';
-$page_description = 'Book Delhi to Nainital tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Nainital. Professional drivers, booking and support open 24 hours, and best price guarantee. Call +91 7290885949.';
+$page_description = 'Book Delhi to Nainital tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Nainital. Professional drivers, open 24 hours, and best price guarantee. Call +91 7290885949.';
 $page_keywords = 'Delhi to Nainital tempo on rent, tempo traveller on rent Delhi to Nainital, Nainital tempo traveller service, Delhi Nainital taxi service, tempo traveller rental Delhi, group travel to Nainital, Nainital tour package, Nainital sightseeing tempo, 12 seater tempo on rent, 16 seater tempo on rent, Maharaja tempo on rent, Delhi to Nainital cab service, best tempo traveller in Delhi, affordable tempo traveller rental, Nainital trip tempo on rent, Nainital lake tour, Nainital hill station, Naini Lake tour, Nainital Mall Road, Nainital ropeway, Snow View Point Nainital';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/delhi-to-nainital-tempo-on-rent.php';
 
@@ -24,13 +24,13 @@ $trip = [
     ],
     'intro' => [
 'Are you planning a <strong>scenic getaway to Nainital</strong>, the beautiful lake city in Uttarakhand? Look no further! <strong>Delhi to Nainital tempo on rent</strong> is the perfect solution for <strong>comfortable, safe, and affordable group travel</strong>. Whether you\'re visiting for <strong>family vacation, honeymoon, or a relaxing getaway</strong>, our <strong>well-maintained tempo travellers</strong> ensure a smooth and memorable journey to this picturesque hill station.',
-'We offer the <strong>best tempo traveller on rent from Delhi to Nainital</strong> with <strong>professional drivers, booking and support open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Nainital tempo traveller service</strong> is designed for <strong>maximum comfort and safety</strong> during the scenic journey through the Kumaon hills.',
+'We offer the <strong>best tempo traveller on rent from Delhi to Nainital</strong> with <strong>professional drivers, open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Nainital tempo traveller service</strong> is designed for <strong>maximum comfort and safety</strong> during the scenic journey through the Kumaon hills.',
     ],
     'features' => [
 '12/16/20 Seater Tempo',
 'Professional Hill Drivers',
 'Best Price Guarantee',
-'Open 24 Hours for Booking & Support',
+'Open 24 Hours',
 'Fully Insured Vehicles',
 'Clean & Sanitized',
 'Flexible Booking',
@@ -153,7 +153,7 @@ $trip = [
         ],
         [
 'How to book a tempo traveller from Delhi to Nainital?',
-'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours for booking and support</strong> and instant confirmation.',
+'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours</strong> and instant confirmation.',
         ],
         [
 'What are the must-visit places in Nainital?',

@@ -1,7 +1,7 @@
 <?php
 // Delhi to Chandigarh Tempo Traveller on Rent — content for the shared trip page template (trip-page.php).
 $page_title = 'Delhi to Chandigarh Tempo Traveller on Rent – ₹30/km | 12–20 Seater';
-$page_description = 'Book Delhi to Chandigarh tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Chandigarh. Professional drivers, booking and support open 24 hours, and best price guarantee. Call +91 7290885949.';
+$page_description = 'Book Delhi to Chandigarh tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Chandigarh. Professional drivers, open 24 hours, and best price guarantee. Call +91 7290885949.';
 $page_keywords = 'Delhi to Chandigarh tempo on rent, tempo traveller on rent Delhi to Chandigarh, Chandigarh tempo traveller service, Delhi Chandigarh taxi service, tempo traveller rental Delhi, group travel to Chandigarh, Chandigarh tour package, Chandigarh sightseeing tempo, 12 seater tempo on rent, 16 seater tempo on rent, Maharaja tempo on rent, Delhi to Chandigarh cab service, best tempo traveller in Delhi, affordable tempo traveller rental, Chandigarh trip tempo on rent, Rock Garden Chandigarh tour, Sukhna Lake tour, Chandigarh Capitol Complex, Rose Garden Chandigarh, Chandigarh city tour, Le Corbusier Chandigarh';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/delhi-to-chandigarh-tempo-on-rent.php';
 
@@ -24,13 +24,13 @@ $trip = [
     ],
     'intro' => [
 'Are you planning a <strong>trip to Chandigarh</strong>, the beautiful City Beautiful of India? Look no further! <strong>Delhi to Chandigarh tempo on rent</strong> is the perfect solution for <strong>comfortable, safe, and affordable group travel</strong>. Whether you\'re visiting for <strong>family vacation, corporate outing, or exploring the city\'s architecture</strong>, our <strong>well-maintained tempo travellers</strong> ensure a smooth and memorable journey to this planned city.',
-'We offer the <strong>best tempo traveller on rent from Delhi to Chandigarh</strong> with <strong>professional drivers, booking and support open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Chandigarh tempo traveller service</strong> is designed for <strong>maximum comfort and city exploration</strong> during your visit to the City Beautiful.',
+'We offer the <strong>best tempo traveller on rent from Delhi to Chandigarh</strong> with <strong>professional drivers, open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Chandigarh tempo traveller service</strong> is designed for <strong>maximum comfort and city exploration</strong> during your visit to the City Beautiful.',
     ],
     'features' => [
 '12/16/20 Seater Tempo',
 'Professional Drivers',
 'Best Price Guarantee',
-'Open 24 Hours for Booking & Support',
+'Open 24 Hours',
 'Fully Insured Vehicles',
 'Clean & Sanitized',
 'Flexible Booking',
@@ -150,7 +150,7 @@ $trip = [
         ],
         [
 'How to book a tempo traveller from Delhi to Chandigarh?',
-'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours for booking and support</strong> and instant confirmation.',
+'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours</strong> and instant confirmation.',
         ],
         [
 'What are the must-visit places in Chandigarh?',

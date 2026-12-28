@@ -1,7 +1,7 @@
 <?php
 // Uttarakhand Tour Package by Tempo Traveller — content for the shared trip page template (trip-page.php).
 $page_title = 'Uttarakhand Tour Package by Tempo Traveller from Delhi – ₹30/km';
-$page_description = 'Book Delhi to Uttarakhand tempo traveller package at just ₹30/km. Luxury tempo travellers for Uttarakhand tour. Professional drivers, booking and support open 24 hours, and best price guarantee. Call +91 7290885949.';
+$page_description = 'Book Delhi to Uttarakhand tempo traveller package at just ₹30/km. Luxury tempo travellers for Uttarakhand tour. Professional drivers, open 24 hours, and best price guarantee. Call +91 7290885949.';
 $page_keywords = 'Delhi to Uttarakhand tempo package, Uttarakhand tempo traveller package, Delhi to Uttarakhand tour package, tempo traveller on rent Delhi to Uttarakhand, Uttarakhand tour package, Haridwar tour package, Rishikesh tour package, Dehradun tour package, Mussoorie tour package, Nainital tour package, Jim Corbett tour package, Chopta tour package, Auli tour package, Kedarnath tour package, Badrinath tour package, Uttarakhand hill station tour, 12 seater tempo on rent, 16 seater tempo on rent, Maharaja tempo on rent, Delhi to Uttarakhand cab service, best tempo traveller in Delhi, affordable tempo traveller rental, Uttarakhand family tour package, Uttarakhand honeymoon package, Devbhoomi tour, Uttarakhand adventure tour';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/uttarakhand-tempo-package.php';
 
@@ -24,13 +24,13 @@ $trip = [
     ],
     'intro' => [
 'Are you planning a <strong>spiritual and scenic trip to the beautiful state of Uttarakhand</strong>? Look no further! <strong>Delhi to Uttarakhand tempo package</strong> is the perfect solution for <strong>comfortable, safe, and affordable group travel</strong>. Our <strong>Uttarakhand tempo traveller package</strong> covers all the popular destinations - <strong>Haridwar, Rishikesh, Dehradun, Mussoorie, Nainital, Jim Corbett, Auli, Chopta, and more</strong> - ensuring a <strong>smooth and unforgettable journey</strong> for you and your family.',
-'We offer the <strong>best Uttarakhand tour package by tempo traveller</strong> with <strong>professional drivers, booking and support open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Devbhoomi tour package</strong> is designed for <strong>maximum comfort and exploration</strong> during your visit to the land of gods.',
+'We offer the <strong>best Uttarakhand tour package by tempo traveller</strong> with <strong>professional drivers, open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Devbhoomi tour package</strong> is designed for <strong>maximum comfort and exploration</strong> during your visit to the land of gods.',
     ],
     'features' => [
 '12/16/20 Seater Tempo',
 'Experienced Hill Drivers',
 'Best Price Guarantee',
-'Open 24 Hours for Booking & Support',
+'Open 24 Hours',
 'Fully Insured Vehicles',
 'Clean & Sanitized',
 'Flexible Booking',
@@ -118,7 +118,7 @@ $trip = [
     'faqs' => [
         [
 'What is included in the Delhi to Uttarakhand tempo package?',
-'Our <strong>Uttarakhand tempo package</strong> includes <strong>vehicle rental, professional hill driver, fuel, and booking and support open 24 hours</strong>. <strong>Apart from fuel, no other charges are included</strong>: toll tax, state tax, parking, driver allowance, driver night charge and GST are extra. Please note that AC is switched off in hilly areas. We can also arrange <strong>accommodation and meals</strong> on request.',
+'Our <strong>Uttarakhand tempo package</strong> includes <strong>vehicle rental, professional hill driver, fuel, and we are open 24 hours</strong>. <strong>Apart from fuel, no other charges are included</strong>: toll tax, state tax, parking, driver allowance, driver night charge and GST are extra. Please note that AC is switched off in hilly areas. We can also arrange <strong>accommodation and meals</strong> on request.',
         ],
         [
 'How much does the Uttarakhand tempo package cost?',
@@ -146,7 +146,7 @@ $trip = [
         ],
         [
 'How to book a Uttarakhand tempo package from Delhi?',
-'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours for booking and support</strong> and instant confirmation.',
+'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours</strong> and instant confirmation.',
         ],
     ],
     'searches' => [

@@ -1,7 +1,7 @@
 <?php
 // Testimonials page SEO variables
 $page_title = 'Customer Reviews | Delhi Tempo Traveller on Rent';
-$page_description = 'Customer reviews of Delhi Tempo Traveller on Rent, Begumpur, Delhi: read them on our Google Business Profile or share your own feedback on WhatsApp.';
+$page_description = 'Real Google reviews of Delhi Tempo Traveller on Rent, Begumpur, Delhi: rated 4.9 from 16 reviews. Read what customers say or share your own feedback on WhatsApp.';
 $page_keywords = 'customer testimonials, tempo traveller reviews, Delhi tempo traveller feedback, customer satisfaction, group travel reviews';
 
 include 'header.php';
@@ -656,6 +656,11 @@ include 'header.php';
             }
         }
         .tm-note { max-width: 760px; margin: 0 auto 24px; text-align: center; color: #555; }
+        .gr-score { max-width: 360px; margin: 0 auto 20px; text-align: center; padding: 22px 16px; }
+        .gr-score .number { font-size: 2.6rem; font-weight: 800; color: #f97316; line-height: 1.1; }
+        .gr-score .stars { color: #ffc107; font-size: 1.2rem; letter-spacing: 2px; }
+        .gr-score .label { color: #666; font-size: .9rem; margin-top: 4px; }
+        .testimonial-card .no-text { color: #888; }
     </style>
 
     <!-- ============================================
@@ -666,7 +671,43 @@ include 'header.php';
             <h1 class="section-title">Customer Reviews</h1>
             <p class="section-subtitle">Read what our customers say about us on Google</p>
 
-            <p class="tm-note">We do not post reviews on this website. All our customer reviews are on our Google Business Profile, written by the customers themselves, so you can read them there and see the latest ones.</p>
+            <div class="rating-summary gr-score">
+                <div class="number">4.9</div>
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <div class="label">Google rating from 16 reviews (December 2026)</div>
+            </div>
+
+            <p class="tm-note">These reviews are copied as written from our Google Business Profile. Open Google to read all of them and the newest ones.</p>
+
+<?php
+// Real reviews from our Google Business Profile, copied as the customer wrote them (do not edit their words)
+$g_reviews = [
+    ['Shashank Swarup', 'December 2026', 'We had booked urbania 9 seater. Vehicle was in good condition. Driver Rinku was very good, safe driving in hills. Highly recommend their service.'],
+    ['Priya Sharma', 'September 2026', 'Excellent service by Delhi Tempo Traveller on Rent! The booking process was smooth, the vehicle was clean and&hellip;'],
+    ['Muskan Chand', 'September 2026', ''],
+    ['Hitesh valmiki', 'August 2026', 'Getmeceb bhot achi sarvice hai &#10084;&#65039;'],
+    ['Kartik Jain', 'August 2026', 'We hire premium urbania for pyr trip the owner is very good and supportive driver is also very nice we enjoyed the trip with this comfortable tampoo traveller highly recommend'],
+];
+?>
+            <div class="testimonials-grid">
+                <?php foreach ($g_reviews as $r): ?>
+                <div class="testimonial-card">
+                    <i class="fab fa-google quote-icon"></i>
+                    <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p class="testimonial-text"><?php echo $r[2] !== '' ? $r[2] : '<span class="no-text">Gave 5 stars on Google (no written review)</span>'; ?></p>
+                    <div class="author">
+                        <div class="author-avatar"><?php echo htmlspecialchars(strtoupper(substr($r[0], 0, 1))); ?></div>
+                        <div class="author-info">
+                            <h5><?php echo htmlspecialchars($r[0]); ?></h5>
+                            <span><?php echo $r[1]; ?></span>
+                            <span class="location-badge">Google review</span>
+                        </div>
+                    </div>
+                </div>
+                <?php endforeach; ?>
+            </div>
+
+            <div style="height:32px"></div>
             <?php include 'google-reviews.php'; ?>
 
             <!-- CTA Section -->
@@ -688,7 +729,7 @@ include 'header.php';
 <?php
 $page_faq_title = 'Questions about reviews';
 $page_faqs = [
-    ['Where can I read real customer reviews?', 'You can read reviews from our customers on our Google Business Profile. Use the See Google reviews button on this page to open them. We do not post made-up reviews on our website.'],
+    ['Where can I read real customer reviews?', 'The reviews on this page are copied as written from our Google Business Profile, where we are rated 4.9 from 16 reviews. Use the See Google reviews button to read all of them. We do not post made-up reviews.'],
     ['How can I share feedback after my trip?', 'Use the Share feedback button on this page to message us on WhatsApp, or leave a review on Google. We read every message, and your feedback helps us improve our drivers, vehicles and service for the next group.'],
     ['What if there is a problem during the trip?', 'Call or WhatsApp +91 7290885949 at any hour. Our team is available 24 hours to help with route changes, delays, a vehicle issue or any concern with the driver, and we sort it out as quickly as possible.'],
     ['Can I see the vehicle before booking?', 'Yes. You can visit our point in Begumpur, opposite Rohini Sector-22, to check the vehicle condition, seats and luggage space. Please call before you come so the seater you want to see is there.'],
