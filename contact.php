@@ -92,8 +92,8 @@ $vehicle_options = ['12 Seater Tempo Traveller', '16 Seater Tempo Traveller', '2
                 <h2>Get in Touch</h2>
                 <p>Reach out to us for any inquiries, bookings, or support.</p>
                 <ul class="info-list">
-                    <li><i class="fas fa-map-marker-alt"></i><div><small>Address</small><a href="<?php echo htmlspecialchars($biz_map_link); ?>" target="_blank" rel="noopener"><?php echo htmlspecialchars($biz_address); ?></a></div></li>
-                    <li><i class="fas fa-building"></i><div><small>Booking office (GetMeYatra)</small><span><?php echo htmlspecialchars($office_address); ?></span></div></li>
+                    <li><i class="fas fa-map-marker-alt"></i><div><small>Registered Office</small><a href="<?php echo htmlspecialchars($biz_map_link); ?>" target="_blank" rel="noopener"><?php echo htmlspecialchars($biz_address); ?></a></div></li>
+                    <li><i class="fas fa-building"></i><div><small>Office Address</small><span><?php echo htmlspecialchars($office_address); ?></span></div></li>
                     <li><i class="fas fa-phone-alt"></i><div><small>Phone</small><a href="tel:+917290885949">+91 7290885949</a></div></li>
                     <li><i class="fab fa-whatsapp"></i><div><small>WhatsApp</small><a href="https://wa.me/917290885949" target="_blank" rel="noopener">+91 7290885949</a></div></li>
                     <li><i class="fas fa-envelope"></i><div><small>Email</small><a href="mailto:bookingsgetmecab@gmail.com">bookingsgetmecab@gmail.com</a></div></li>

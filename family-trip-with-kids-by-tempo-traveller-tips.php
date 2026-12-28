@@ -67,7 +67,7 @@ include 'blog-post-start.php';
 <h2 id="three-easy-family-trips">Three easy family trips</h2>
 
 <ul>
-  <li><strong>2 days, Agra and Vrindavan:</strong> Taj Mahal on Saturday, temples on Sunday. See the <a href="delhi-to-agra-by-tempo-traveller.php">Agra guide</a>.</li>
+  <li><strong>2 days, Agra and Vrindavan:</strong> Taj Mahal on Saturday, temples on Sunday. See the <a href="delhi-to-agra-tempo-on-rent.php">Agra guide</a>.</li>
   <li><strong>3 days, Corbett:</strong> safari and a riverside stay. See the <a href="delhi-to-jim-corbett-by-tempo-traveller.php">Corbett guide</a>.</li>
   <li><strong>4 days, Nainital:</strong> boating, ropeway and zoo. See the <a href="delhi-to-nainital-by-tempo-traveller.php">Nainital guide</a>.</li>
 </ul>

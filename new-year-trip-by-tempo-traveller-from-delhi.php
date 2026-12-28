@@ -23,12 +23,12 @@ include 'blog-post-start.php';
 
 <h2 id="plan">Seven New Year trip ideas</h2>
 <ul class="itinerary">
-    <li><strong>1. Manali and Solang</strong>The surest snow from Delhi; see our <a href="delhi-to-manali-by-tempo-traveller-guide.php">Manali guide</a>.</li>
+    <li><strong>1. Manali and Solang</strong>The surest snow from Delhi; see our <a href="delhi-to-manali-tempo-on-rent.php">Manali guide</a>.</li>
     <li><strong>2. Shimla, Kufri and Narkanda</strong>Close to Delhi with a good chance of snow; see the <a href="delhi-to-shimla-by-tempo-traveller.php">Shimla guide</a>.</li>
     <li><strong>3. Rishikesh camps</strong>Bonfire by the Ganga and the Triveni Ghat aarti; see <a href="delhi-to-haridwar-rishikesh-by-tempo-traveller.php">Haridwar–Rishikesh</a>.</li>
     <li><strong>4. Jaipur</strong>Forts, food and warm sunny days; see the <a href="delhi-to-jaipur-by-tempo-traveller.php">Jaipur guide</a>.</li>
     <li><strong>5. Mussoorie and Dhanaulti</strong>Mall Road nights and snow at Dhanaulti; see the <a href="delhi-to-mussoorie-by-tempo-traveller.php">Mussoorie guide</a>.</li>
-    <li><strong>6. Agra</strong>Start the year at the Taj Mahal; see the <a href="delhi-to-agra-by-tempo-traveller.php">Agra trip</a>.</li>
+    <li><strong>6. Agra</strong>Start the year at the Taj Mahal; see the <a href="delhi-to-agra-tempo-on-rent.php">Agra trip</a>.</li>
     <li><strong>7. Ayodhya or Vrindavan</strong>A peaceful darshan to begin 2027; see <a href="delhi-to-ayodhya-by-tempo-traveller.php">Ayodhya</a>.</li>
 </ul>
 

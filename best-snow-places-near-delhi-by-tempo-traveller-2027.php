@@ -32,7 +32,7 @@ include 'blog-post-start.php';
 <ul>
   <li><strong>3 days:</strong> <a href="delhi-to-dhanaulti-kanatal-by-tempo-traveller.php">Dhanaulti and Kanatal</a>. The shortest drive. Good for a first try.</li>
   <li><strong>4 days:</strong> <a href="delhi-to-kufri-narkanda-by-tempo-traveller.php">Kufri and Narkanda</a>. Narkanda is higher and whiter than Shimla.</li>
-  <li><strong>5 days:</strong> <a href="delhi-to-manali-by-tempo-traveller-guide.php">Manali</a> or <a href="delhi-to-auli-by-tempo-traveller.php">Auli</a>. Best for real snow play and skiing.</li>
+  <li><strong>5 days:</strong> <a href="delhi-to-manali-tempo-on-rent.php">Manali</a> or <a href="delhi-to-auli-by-tempo-traveller.php">Auli</a>. Best for real snow play and skiing.</li>
   <li><strong>5 days, adventurous:</strong> <a href="delhi-to-chopta-tungnath-by-tempo-traveller.php">Chopta</a>. Basic stays, beautiful forest.</li>
   <li><strong>6 days:</strong> <a href="delhi-to-patnitop-by-tempo-traveller.php">Patnitop</a>, joined with Vaishno Devi.</li>
 </ul>
