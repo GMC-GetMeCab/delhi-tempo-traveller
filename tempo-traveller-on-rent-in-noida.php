@@ -19,7 +19,7 @@ $trip = [
         ['From ₹30/km', 'Starting Fare', 'fas fa-tags'],
         ['12–25 Seats', 'Vehicle Options', 'fas fa-users'],
         ['All Sectors', 'Noida & Gr. Noida', 'fas fa-location-dot'],
-        ['24/7', 'Booking Support', 'fas fa-headset'],
+        ['24 Hours', 'Open for Booking & Support', 'fas fa-headset'],
     ],
     'intro' => [
         'Looking for a <strong>tempo traveller on rent in Noida</strong>? We send clean AC tempo travellers with verified drivers to every part of Noida, Greater Noida and Noida Extension, so your group starts the trip from its own doorstep instead of meeting somewhere in Delhi.',

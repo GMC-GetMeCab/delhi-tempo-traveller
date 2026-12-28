@@ -38,21 +38,28 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['quote_submit'])) {
 // Home page SEO variables
 $page_title = 'Tempo Traveller on Rent in Delhi | 12, 16, 20 & 25 Seater with Driver';
 $meta_title = $page_title;
-$page_description = 'Tempo traveller on rent in Delhi with driver: 12, 16, 20 and 25 seater AC tempo travellers and Maharaja tempos from ₹30/km. Begumpur, opp. Rohini Sector-22. Call 24/7: +91 7290885949.';
+$page_description = 'Tempo traveller on rent in Delhi with driver: 12, 16, 20 and 25 seater AC tempo travellers and 9, 12 and 16 seater Maharaja tempos from ₹30/km. Begumpur, opp. Rohini Sector-22. Open 24 hours, call +91 7290885949.';
 $meta_keywords = 'tempo traveller on rent in delhi, tempo traveller hire in delhi, 12 seater tempo traveller delhi, 16 seater tempo traveller delhi, 20 seater tempo traveller delhi, maharaja tempo traveller delhi, tempo traveller rohini';
 $og_title = 'Tempo Traveller on Rent in Delhi | 12, 16, 20 & 25 Seater';
-$og_description = '12, 16, 20 and 25 seater AC tempo travellers and 9 to 16 seater Maharaja tempos with driver, from ₹30/km. Pickup anywhere in Delhi NCR.';
+$og_description = '12, 16, 20 and 25 seater AC tempo travellers and 9, 12 and 16 seater Maharaja tempos with driver, from ₹30/km. Pickup anywhere in Delhi NCR.';
 $twitter_title = 'Tempo Traveller on Rent in Delhi | 12, 16, 20 & 25 Seater';
 $twitter_description = 'Affordable & luxury tempo traveller hire in Delhi NCR for outstation tours, family trips, and corporate events with experienced drivers.';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/';
 $page_css = ['blog.css', 'home.css'];
 
 $home_faqs = [
-    ['Which tempo travellers can I book?', '12, 16, 20 and 25 seater AC tempo travellers, and 9/12 and 16 seater Maharaja tempos with recliner seats. Outstation rates start at ₹30/km for the 12 seater, ₹35/km for the 16 seater, ₹40/km for the 20 seater and ₹43/km for the 25 seater; Maharaja tempos are ₹35/km (9/12 seater) and ₹40/km (16 seater).'],
-    ['What is included in the per km rate?', 'Only fuel. Toll tax, state tax, parking, driver allowance, driver night charge and GST are extra and are told to you before you book. Outstation trips are billed for at least 250 km a day, and the AC is switched off in hilly areas.'],
-    ['Where do you pick up from?', 'From anywhere in Delhi NCR: your home, hotel, office, IGI Airport or a railway station, and from Noida, Gurugram, Ghaziabad and Faridabad. Our office is in Begumpur, opposite Rohini Sector-22, so pickups in Rohini, Pitampura and North Delhi are the quickest.'],
-    ['Can I hire a tempo traveller for local use in Delhi?', 'Yes. Besides outstation trips we do local hire in Delhi NCR for weddings, airport and station transfers, office outings and city sightseeing. Call or WhatsApp us with the date, hours and places for a quote.'],
-    ['How do I book?', 'Call or WhatsApp +91 7290885949 (24/7) or fill in the quote form on this page with your date, pickup, destination and group size. We send a clear quote with the extras listed, and the booking is confirmed once you agree.'],
+    ['What is the tempo traveller on rent rate per km in Delhi?', 'A 12 seater tempo traveller starts at ₹30/km, a 16 seater at ₹35/km, a 20 seater at ₹40/km and a 25 seater at ₹43/km. Maharaja tempos are ₹35/km for the 9 seater, ₹35/km for the 12 seater and ₹40/km for the 16 seater. Outstation trips are billed for at least 250 km a day, and the final fare depends on the route, days and vehicle.'],
+    ['Are toll, parking and driver allowance included in the rate?', 'No. The per km rate includes fuel only. Toll tax, state tax, parking, driver allowance, the ₹500 driver night charge (10 PM to 6 AM) and GST are extra. Before you book we send an itemised quote with every extra charge listed, so there are no hidden charges after the trip.'],
+    ['Can we book a tempo traveller for a personal or private group trip?', 'Yes. The whole vehicle is booked only for your group, whether it is family, friends, a kitty party, a wedding party or an office team. You choose the pickup point, stops and timing, and no other passengers are added. Tell us the group size and we suggest the right seater.'],
+    ['How do I book and how much advance do I pay?', 'Call or WhatsApp +91 7290885949 with your date, route, pickup point and number of people. We send a clear quote, and a small advance confirms the booking; the rest is paid at the start of or during the trip. The confirmation comes on WhatsApp, and the driver\'s name and number are shared before the trip.'],
+    ['Do you give tempo travellers for local use in Delhi?', 'Yes. We do local hire across Delhi NCR in 8 hours / 80 km and 12 hours / 120 km packages. Local hire is ideal for Delhi sightseeing, wedding guest transfers, airport pickup and drop, and family functions. Share the date, hours and places to get a quote.'],
+    ['Which should I choose: 9, 12, 16, 20 or 25 seater?', 'A 9 seater Maharaja suits a small family that wants extra comfort, and a 12 seater suits families and groups of 10 to 12 people. A 16 seater fits big families and office teams, while the 20 and 25 seaters suit weddings, school trips and large groups. Tell us your group size and we suggest the right vehicle, so you never pay for seats you do not need.'],
+    ['How is a Maharaja tempo traveller different from a normal one?', 'A Maharaja tempo has recliner or captain seats, more legroom, a luxury interior, a refrigerator and WiFi. It is more comfortable than a normal pushback tempo for long journeys, trips with senior citizens and premium family tours. It comes as a 9 seater, 12 seater and 16 seater.'],
+    ['Does the tempo traveller come with a driver?', 'Yes. Every tempo traveller comes with an experienced commercial driver; we do not offer self drive. Our drivers know Delhi NCR well and are experienced on hill routes such as Manali, Shimla, Haridwar and the Char Dham.'],
+    ['Will the AC work in hilly areas?', 'The AC runs fully on plains and highways. On steep hill climbs the driver may switch the AC off for a while to reduce the load on the engine. This is needed for safety and vehicle performance, so we tell you about it before you book.'],
+    ['Where is the pickup? Do you offer doorstep pickup?', 'Yes. We pick up from your doorstep anywhere in Delhi NCR: your home, hotel, IGI Airport T1 or T3, New Delhi Railway Station or any one point you choose. For pickups from Noida, Gurgaon, Ghaziabad or Faridabad, tell us in advance so the vehicle reaches on time.'],
+    ['What if I need to cancel or change the date?', 'If you tell us before the trip, we change the date subject to vehicle availability. On cancellation, the advance refund depends on how many days before the trip date you cancel. The exact policy is sent on WhatsApp with your booking confirmation.'],
+    ['Can I see the vehicle before booking?', 'Yes. You can visit our point in Begumpur, opposite Rohini Sector-22, to check the vehicle condition, seat comfort and luggage space. Please call before you come so the seater you want to see is there.'],
 ];
 // Home page structured data, printed in <head> by header.php instead of the shared site schema
 $skip_site_schema = true;
@@ -155,7 +162,15 @@ $page_schema = <<<'SCHEMA'
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "9/12 Seater Maharaja Tempo Traveller",
+              "name": "9 Seater Maharaja Tempo Traveller",
+              "description": "Recliner seats and luxury interiors for small families, from ₹35/km."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "12 Seater Maharaja Tempo Traveller",
               "description": "Recliner seats and luxury interiors, from ₹35/km."
             }
           },
@@ -205,7 +220,8 @@ $vehicles = [
     ['16 Seater Tempo Traveller', 'Office teams & big families', 35, 'Best Value', false, ['Pushback seats', 'Air conditioned', 'Large windows', 'Luggage carrier']],
     ['20 Seater Tempo Traveller', 'Weddings & large groups', 40, 'Large Groups', false, ['Comfort seating', 'Air conditioned', 'Music system', 'Charging points']],
     ['25 Seater Tempo Traveller', 'School trips & big groups', 43, 'Big Groups', false, ['Pushback seats', 'Air conditioned', 'Extra luggage space', 'Charging points']],
-    ['9/12 Seater Maharaja Tempo', 'Premium family & group tours', 35, 'Luxury', true, ['Recliner seats', 'Refrigerator', 'WiFi', 'Luxury interiors']],
+    ['9 Seater Maharaja Tempo', 'Small families, extra comfort', 35, 'Luxury', true, ['Recliner seats', 'Refrigerator', 'WiFi', 'Luxury interiors'], 'tempo10str.webp'],
+    ['12 Seater Maharaja Tempo', 'Premium family & group tours', 35, 'Luxury', true, ['Recliner seats', 'Refrigerator', 'WiFi', 'Luxury interiors']],
     ['16 Seater Maharaja Tempo', 'VIP & corporate groups', 40, 'Luxury', true, ['Recliner seats', 'Refrigerator', 'WiFi', 'Luxury interiors']],
 ];
 $popular_routes = [
@@ -234,10 +250,10 @@ $guide_intro = 'A tempo traveller keeps your whole group in one vehicle, with on
 $guide_sections = [
     ['fa-people-group', 'Which size do you need?', [
         'Count everyone who is travelling, including children, and leave a little room for luggage. A <a href="12-seater-tempo-traveller-on-rent-in-delhi.php">12 seater tempo traveller</a> suits a family or a group of friends of 8 to 11 people. The <a href="16-seater-tempo-traveller-on-rent-in-delhi.php">16 seater</a> is the usual choice for office teams and two families travelling together, and the <a href="20-seater-tempo-traveller-on-rent-in-delhi.php">20 seater</a> and 25 seater are for weddings, school trips and large groups.',
-        'If comfort matters more than seats, the <a href="maharaja-tempo-traveller-on-rent-in-delhi.php">Maharaja tempo traveller</a> (9/12 or 16 seats) has recliner seats and a more spacious cabin. Not sure? Tell us the group size and the route and we will suggest the right vehicle.',
+        'If comfort matters more than seats, the <a href="maharaja-tempo-traveller-on-rent-in-delhi.php">Maharaja tempo traveller</a> (9, 12 or 16 seats) has recliner seats and a more spacious cabin. Not sure? Tell us the group size and the route and we will suggest the right vehicle.',
     ]],
     ['fa-indian-rupee-sign', 'What does it cost?', [
-        'Outstation trips are charged per kilometre: ₹30/km for the 12 seater, ₹35/km for the 16 seater, ₹40/km for the 20 seater and ₹43/km for the 25 seater. Maharaja tempos are ₹35/km (9/12 seater) and ₹40/km (16 seater). A day is billed for at least 250 km.',
+        'Outstation trips are charged per kilometre: ₹30/km for the 12 seater, ₹35/km for the 16 seater, ₹40/km for the 20 seater and ₹43/km for the 25 seater. Maharaja tempos are ₹35/km for the 9 seater, ₹35/km for the 12 seater and ₹40/km for the 16 seater. A day is billed for at least 250 km.',
         'For example, a same-day Delhi – Agra – Delhi trip is about 460 km, so a 12 seater comes to about ₹13,800 plus the extras below. The <a href="#instant-quote">fare calculator</a> above gives you an estimate for any route in a few seconds.',
     ]],
     ['fa-receipt', 'What is included and what is extra', [
@@ -264,7 +280,7 @@ $guide_sections = [
         'For weddings and events in Delhi, one or two tempo travellers often work out cheaper and simpler than a fleet of cars, and everyone arrives together.',
     ]],
     ['fa-circle-check', 'How booking works', [
-        'Call or WhatsApp <a href="tel:+917290885949">+91 7290885949</a> (we answer 24/7) or fill in the quote form at the top of this page. Share your travel date, pickup point, destination and number of people. We send you a clear quote with the vehicle, the rate and the extras, and your booking is confirmed once you agree. Book early for wedding dates, long weekends and the summer holidays, when vehicles get booked fast.',
+        'Call or WhatsApp <a href="tel:+917290885949">+91 7290885949</a> (open 24 hours for booking and support) or fill in the quote form at the top of this page. Share your travel date, pickup point, destination and number of people. We send you a clear quote with the vehicle, the rate and the extras, and your booking is confirmed once you agree. Book early for wedding dates, long weekends and the summer holidays, when vehicles get booked fast.',
     ]],
 ];
 function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlencode($text); }
@@ -276,9 +292,9 @@ function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlenco
     <section class="hero-home" id="home">
         <div class="container hero-grid">
             <div class="hero-copy">
-                <span class="hero-badge"><b>24/7</b> Delhi NCR’s group travel specialists</span>
+                <span class="hero-badge"><b>Open 24 hours</b> for booking &amp; support</span>
                 <h1>Tempo Traveller on Rent from <span>Delhi</span></h1>
-                <p class="hero-lead">Comfortable, safe and affordable group travel across Delhi NCR and North India. Hire a 12, 16, 20 or 25 seater AC tempo traveller or a luxury Maharaja tempo with an experienced driver, starting at just ₹30/km.</p>
+                <p class="hero-lead">Comfortable, safe and affordable group travel across Delhi NCR and North India. Hire a 12, 16, 20 or 25 seater AC tempo traveller or a luxury 9, 12 or 16 seater Maharaja tempo with an experienced driver, starting at just ₹30/km.</p>
                 <ul class="hero-points">
                     <li><i class="fas fa-check"></i>Experienced drivers who know every North India route</li>
                     <li><i class="fas fa-check"></i>Clean, well-maintained AC vehicles from 9 to 25 seats</li>
@@ -404,7 +420,7 @@ function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlenco
                     <article class="vehicle<?php echo $lux ? ' lux' : ''; ?>">
                         <div class="vehicle-img">
                             <span class="vehicle-tag<?php echo $lux ? ' lux' : ''; ?>"><?php echo $v[3]; ?></span>
-                            <img src="images/tempo12.webp" alt="<?php echo htmlspecialchars($v[0]); ?> on rent in Delhi" width="228" height="150" loading="lazy">
+                            <img src="images/<?php echo isset($v[6]) ? $v[6] : 'tempo12.webp'; ?>" alt="<?php echo htmlspecialchars($v[0]); ?> on rent in Delhi" width="228" height="150" loading="lazy">
                         </div>
                         <div class="vehicle-body">
                             <div class="vehicle-top">
@@ -515,7 +531,7 @@ function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlenco
                     <div class="why-item"><i class="fas fa-receipt"></i><div><h3>Transparent pricing</h3><p>Itemised quotes, no hidden charges.</p></div></div>
                     <div class="why-item"><i class="fas fa-spray-can-sparkles"></i><div><h3>Clean vehicles</h3><p>Sanitised and checked before every trip.</p></div></div>
                     <div class="why-item"><i class="fas fa-clock"></i><div><h3>On-time pickups</h3><p>Punctual, because your time matters.</p></div></div>
-                    <div class="why-item"><i class="fas fa-headset"></i><div><h3>24/7 support</h3><p>Call or WhatsApp us any time.</p></div></div>
+                    <div class="why-item"><i class="fas fa-headset"></i><div><h3>Open 24 Hours for Booking &amp; Support</h3><p>Call or WhatsApp us any time.</p></div></div>
                 </div>
                 <a class="btn btn-primary" href="about.php">More About Us <i class="fas fa-arrow-right"></i></a>
             </div>

@@ -27,7 +27,7 @@ include 'header.php';
                 <div class="pg-stat"><i class="fas fa-award"></i><strong>10+</strong><span>Years of experience</span></div>
                 <div class="pg-stat"><i class="fas fa-users"></i><strong>500+</strong><span>Happy clients</span></div>
                 <div class="pg-stat"><i class="fas fa-van-shuttle"></i><strong>20+</strong><span>Vehicles in fleet</span></div>
-                <div class="pg-stat"><i class="fas fa-headset"></i><strong>24/7</strong><span>Booking support</span></div>
+                <div class="pg-stat"><i class="fas fa-headset"></i><strong>24 Hours</strong><span>Open for booking &amp; support</span></div>
             </div>
         </div>
     </section>
@@ -47,7 +47,7 @@ include 'header.php';
                 <p>What sets us apart is our commitment to quality and customer satisfaction. Every vehicle in our fleet is meticulously maintained and equipped with modern amenities to ensure a pleasant journey. Our drivers are not just drivers; they’re experienced professionals who prioritize your safety and comfort.</p>
                 <div class="story-sign">
                     <img src="images/logo-icon.svg" alt="Delhi tempo traveller on rent" width="48" height="48" loading="lazy">
-                    <div><strong>Delhi Tempo Traveller Team</strong><span>Serving Delhi NCR · 24/7</span></div>
+                    <div><strong>Delhi Tempo Traveller Team</strong><span>Serving Delhi NCR · Open 24 hours</span></div>
                 </div>
             </div>
         </div>
@@ -129,7 +129,7 @@ include 'header.php';
             <div class="pg-head">
                 <span class="eyebrow-tag">Our Travel Network</span>
                 <h2 class="section-title">Part of the GetMeCab travel family</h2>
-                <p>Delhi Tempo Traveller on Rent is run by the team behind <a href="https://www.getmecab.com/" target="_blank" rel="noopener"><strong>GetMeCab</strong></a>, which books <a href="https://www.getmecab.com/" target="_blank" rel="noopener">outstation cabs and one-way taxis</a> across India. If a tempo traveller isn't the right fit for your group, our sister services have you covered: a <a href="https://innovacrystarent.com/" target="_blank" rel="noopener">Innova Crysta on rent in Delhi</a> for families of up to 7, a luxury <a href="https://urbaniaonrentdelhi.co.in/" target="_blank" rel="noopener">Force Urbania on rent in Delhi</a> for premium 12–16 seater group travel, and fixed-date <a href="https://www.getmeyatra.com/" target="_blank" rel="noopener">group yatras and pilgrimage tour packages with GetMeYatra</a>. Same team, same 24/7 support on +91 7290885949.</p>
+                <p>Delhi Tempo Traveller on Rent is run by the team behind <a href="https://www.getmecab.com/" target="_blank" rel="noopener"><strong>GetMeCab</strong></a>, which books <a href="https://www.getmecab.com/" target="_blank" rel="noopener">outstation cabs and one-way taxis</a> across India. If a tempo traveller isn't the right fit for your group, our sister services have you covered: a <a href="https://innovacrystarent.com/" target="_blank" rel="noopener">Innova Crysta on rent in Delhi</a> for families of up to 7, a luxury <a href="https://urbaniaonrentdelhi.co.in/" target="_blank" rel="noopener">Force Urbania on rent in Delhi</a> for premium 12–16 seater group travel, and fixed-date <a href="https://www.getmeyatra.com/" target="_blank" rel="noopener">group yatras and pilgrimage tour packages with GetMeYatra</a>. Same team, same 24-hour booking and support on +91 7290885949.</p>
             </div>
         </div>
     </section>
@@ -144,6 +144,16 @@ include 'header.php';
             <?php include 'google-reviews.php'; ?>
         </div>
     </section>
+<?php
+$page_faq_title = 'Questions about us';
+$page_faqs = [
+    ['Where is your office in Delhi?', 'Our vehicles are at B/2A, Khasra No-16/5, near Jai Mata Bakery, opposite Rohini Sector-22, Begumpur, Delhi-110086. Bookings are also handled at the GetMeYatra office, B-26 Rajeev Nagar, opposite Rohini Sector-22. Please call before you visit so the right person and vehicle are there.'],
+    ['Are you open 24 hours for booking?', 'Yes. You can call or WhatsApp +91 7290885949 at any hour of the day or night to book a tempo traveller, ask for a quote or get help during a trip. Early morning pickups and overnight journeys are planned the same way as daytime trips.'],
+    ['Which areas do you serve?', 'We pick up from anywhere in Delhi NCR, including Noida, Gurgaon, Ghaziabad and Faridabad, and drive to destinations across North India such as Rajasthan, Uttarakhand, Himachal Pradesh, Punjab, Uttar Pradesh and Jammu and Kashmir.'],
+    ['Can we book a tempo traveller for our own family or friends group?', 'Yes. Every booking is a private hire: the whole vehicle and driver are only for your group, and no other passengers are added. Families, friends, wedding parties, office teams and religious groups book with us for local and outstation trips.'],
+];
+include 'page-faq.php';
+?>
 </main>
 
 <?php include 'seo_keywords.php'; ?>

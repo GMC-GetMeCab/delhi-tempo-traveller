@@ -41,7 +41,8 @@ include 'blog-post-start.php';
         <tr><td>12 Seater Tempo Traveller</td><td>₹30/km</td><td>From ₹37,500</td></tr>
         <tr><td>16 Seater Tempo Traveller</td><td>₹35/km</td><td>From ₹43,750</td></tr>
         <tr><td>20 Seater Tempo Traveller</td><td>₹40/km</td><td>From ₹50,000</td></tr>
-        <tr><td>9/12 Seater Maharaja Tempo</td><td>₹35/km</td><td>From ₹43,750</td></tr>
+        <tr><td>9 Seater Maharaja Tempo</td><td>₹35/km</td><td>From ₹43,750</td></tr>
+        <tr><td>12 Seater Maharaja Tempo</td><td>₹35/km</td><td>From ₹43,750</td></tr>
     </tbody>
 </table>
 </div>

@@ -26,7 +26,8 @@ include 'blog-post-start.php';
 <table>
     <thead><tr><th>Vehicle</th><th>Starting rate</th><th>Standard tempo equivalent</th></tr></thead>
     <tbody>
-        <tr><td>9/12 Seater Maharaja Tempo</td><td><strong>₹35/km</strong></td><td>12 Seater at ₹30/km</td></tr>
+        <tr><td>9 Seater Maharaja Tempo</td><td><strong>₹35/km</strong></td><td>12 Seater at ₹30/km</td></tr>
+        <tr><td>12 Seater Maharaja Tempo</td><td><strong>₹35/km</strong></td><td>12 Seater at ₹30/km</td></tr>
         <tr><td>16 Seater Maharaja Tempo</td><td><strong>₹40/km</strong></td><td>16 Seater at ₹35/km</td></tr>
     </tbody>
 </table>

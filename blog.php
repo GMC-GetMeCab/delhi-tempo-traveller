@@ -121,5 +121,15 @@ include 'header.php';
     });
 </script>
 
+<?php
+$page_faq_title = 'Questions about our guides';
+$page_faqs = [
+    ['What do these tempo traveller guides cover?', 'Our guides cover routes from Delhi, trip plans for popular destinations, tempo traveller prices, which seater to choose, and tips for weddings, pilgrimages, school trips and family holidays. They are written to help you plan a group trip from Delhi with fewer surprises.'],
+    ['Are the prices in the guides current?', 'The guides use our current rate card, such as ₹30/km for a 12 seater. Fares in the guides are estimates; your final quote depends on the dates, route and vehicle, and lists every extra such as toll, state tax, parking, driver allowance and GST.'],
+    ['Can you plan a trip based on one of these guides?', 'Yes. Send us the guide link on WhatsApp at +91 7290885949 with your dates, pickup point and group size. We turn it into a day-wise plan with the right vehicle and a clear quote.'],
+];
+include 'page-faq.php';
+?>
+
 <?php include 'seo_keywords.php'; ?>
 <?php include 'footer.php'; ?>

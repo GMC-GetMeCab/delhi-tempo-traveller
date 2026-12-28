@@ -764,14 +764,35 @@ include 'header.php';
                     </div>
                 </div>
 
-                <!-- 9/12 Seater Maharaja -->
+                <!-- 9 Seater Maharaja -->
                 <div class="fleet-card">
                     <div class="fleet-image">
-                        <img loading="lazy" src="images/tempo12.webp" alt="9 Seater and 12 Seater Maharaja tempo traveller on rent in Delhi">
+                        <img loading="lazy" src="images/tempo10str.webp" alt="9 Seater Maharaja tempo traveller on rent in Delhi">
                         <span class="badge">⭐ Premium</span>
                     </div>
                     <div class="fleet-details">
-                        <h3>9/12 Seater Maharaja</h3>
+                        <h3>9 Seater Maharaja</h3>
+                        <div class="subtitle">Luxury for small families</div>
+                        <div class="price">₹35 <span>/km</span></div>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> Luxury interiors</li>
+                            <li><i class="fas fa-check-circle"></i> Music system</li>
+                            <li><i class="fas fa-check-circle"></i> Refrigerator</li>
+                            <li><i class="fas fa-check-circle"></i> Premium seating</li>
+                            <li><i class="fas fa-check-circle"></i> WiFi</li>
+                        </ul>
+                        <a href="contact.php" class="btn-book"><i class="fas fa-calendar-check"></i> Book Now</a>
+                    </div>
+                </div>
+
+                <!-- 12 Seater Maharaja -->
+                <div class="fleet-card">
+                    <div class="fleet-image">
+                        <img loading="lazy" src="images/tempo12.webp" alt="12 Seater Maharaja tempo traveller on rent in Delhi">
+                        <span class="badge">⭐ Premium</span>
+                    </div>
+                    <div class="fleet-details">
+                        <h3>12 Seater Maharaja</h3>
                         <div class="subtitle">Premium travel experience</div>
                         <div class="price">₹35 <span>/km</span></div>
                         <ul>
@@ -886,6 +907,18 @@ include 'header.php';
         });
     });
 </script>
+
+<?php
+$page_faq_title = 'Questions about our fleet';
+$page_faqs = [
+    ['Which tempo travellers are available in your fleet?', 'We have 12, 16, 20 and 25 seater AC tempo travellers with pushback seats, and Maharaja tempo travellers in 9 seater, 12 seater and 16 seater with recliner seats. Every vehicle comes with an experienced driver for local and outstation trips.'],
+    ['Which seater should I book for my group?', 'Book a 9 seater Maharaja for a small family that wants extra comfort, a 12 seater for 10 to 12 people, a 16 seater for big families and office teams, and a 20 or 25 seater for weddings, school trips and large groups. Keep a seat or two spare for luggage on long trips.'],
+    ['What is the difference between a normal tempo traveller and a Maharaja tempo?', 'A normal tempo traveller has AC and pushback seats. A Maharaja tempo has recliner or captain seats, more legroom, a luxury interior, a refrigerator and WiFi, which makes long journeys and trips with elders more comfortable. Maharaja rates start at ₹35/km.'],
+    ['Is there enough space for luggage?', 'Yes. Every tempo traveller has a rear luggage space, and larger seaters also carry bags on the roof carrier or in deeper rear boots. Tell us the number of people and bags when you book, and we suggest a vehicle that fits everyone without crowding.'],
+    ['Are all vehicles air conditioned?', 'Yes, every tempo traveller in our fleet is air conditioned. The AC runs fully on plains and highways; on steep hill climbs the driver may switch it off for a while to reduce the load on the engine, which keeps the trip safe.'],
+];
+include 'page-faq.php';
+?>
 
 <?php include 'seo_keywords.php'; ?>
 <?php include 'footer.php'; ?>

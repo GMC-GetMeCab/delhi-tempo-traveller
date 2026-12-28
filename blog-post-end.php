@@ -59,7 +59,7 @@ echo $post_content;
             <aside class="post-sidebar">
                 <div class="side-card quote">
                     <h3><i class="fas fa-bolt"></i> Get an Instant Quote</h3>
-                    <p>Fares from ₹30/km for a 12 seater. Per km fares include fuel only. Toll, state tax, parking, driver allowance, GST &amp; ₹500 driver night charge (10 PM – 6 AM) extra. 24/7 support on call and WhatsApp.</p>
+                    <p>Fares from ₹30/km for a 12 seater. Per km fares include fuel only. Toll, state tax, parking, driver allowance, GST &amp; ₹500 driver night charge (10 PM – 6 AM) extra. Open 24 hours for booking and support on call and WhatsApp.</p>
                     <a class="cta-btn light" href="tel:+917290885949"><i class="fas fa-phone-alt"></i> Call Now</a>
                     <a class="cta-btn wa" href="https://wa.me/917290885949?text=Hi%2C%20I%20need%20a%20tempo%20traveller%20quote" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp</a>
                 </div>

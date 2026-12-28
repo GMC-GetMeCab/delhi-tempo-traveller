@@ -50,7 +50,8 @@ include 'blog-post-start.php';
         <tr><td>12 seater</td><td>₹30/km</td></tr>
         <tr><td>16 seater</td><td>₹35/km</td></tr>
         <tr><td>20 seater</td><td>₹40/km</td></tr>
-        <tr><td>Maharaja (9/12 seater)</td><td>₹35/km</td></tr>
+        <tr><td>Maharaja (9 seater)</td><td>₹35/km</td></tr>
+        <tr><td>Maharaja (12 seater)</td><td>₹35/km</td></tr>
     </tbody>
 </table>
 </div>

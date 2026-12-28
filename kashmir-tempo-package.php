@@ -1,7 +1,7 @@
 <?php
 // Kashmir Tour Package by Tempo Traveller — content for the shared trip page template (trip-page.php).
 $page_title = 'Kashmir Tour Package by Tempo Traveller from Delhi – ₹30/km';
-$page_description = 'Book Delhi to Kashmir tempo traveller package at just ₹30/km. Luxury tempo travellers for Kashmir tour. Professional drivers, 24/7 support, and best price guarantee. Call +91 7290885949.';
+$page_description = 'Book Delhi to Kashmir tempo traveller package at just ₹30/km. Luxury tempo travellers for Kashmir tour. Professional drivers, booking and support open 24 hours, and best price guarantee. Call +91 7290885949.';
 $page_keywords = 'Delhi to Kashmir tempo package, Kashmir tempo traveller package, Delhi to Kashmir tour package, tempo traveller on rent Delhi to Kashmir, Kashmir tour package, Srinagar tour package, Gulmarg tour package, Pahalgam tour package, Sonamarg tour package, Dal Lake tour, Mughal Gardens tour, Kashmir houseboat package, 12 seater tempo on rent, 16 seater tempo on rent, Maharaja tempo on rent, Delhi to Kashmir cab service, best tempo traveller in Delhi, affordable tempo traveller rental, Kashmir family tour package, Kashmir honeymoon package, Kashmir adventure tour, Paradise on Earth tour';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/kashmir-tempo-package.php';
 
@@ -24,13 +24,13 @@ $trip = [
     ],
     'intro' => [
 'Are you planning a <strong>memorable trip to the beautiful Paradise on Earth - Kashmir</strong>? Look no further! <strong>Delhi to Kashmir tempo package</strong> is the perfect solution for <strong>comfortable, safe, and affordable group travel</strong>. Our <strong>Kashmir tempo traveller package</strong> covers all the popular destinations - <strong>Srinagar, Gulmarg, Pahalgam, Sonamarg, and more</strong> - ensuring a <strong>smooth and unforgettable holiday</strong> for you and your family.',
-'We offer the <strong>best Kashmir tour package by tempo traveller</strong> with <strong>professional drivers, 24/7 support, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Kashmir holiday package</strong> is designed for <strong>maximum comfort and exploration</strong> during your visit to the land of breathtaking beauty.',
+'We offer the <strong>best Kashmir tour package by tempo traveller</strong> with <strong>professional drivers, booking and support open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>Kashmir holiday package</strong> is designed for <strong>maximum comfort and exploration</strong> during your visit to the land of breathtaking beauty.',
     ],
     'features' => [
 '12/16/20 Seater Tempo',
 'Experienced Drivers',
 'Best Price Guarantee',
-'24/7 Customer Support',
+'Open 24 Hours for Booking & Support',
 'Fully Insured Vehicles',
 'Clean & Sanitized',
 'Flexible Booking',
@@ -109,7 +109,7 @@ $trip = [
     'faqs' => [
         [
 'What is included in the Delhi to Kashmir tempo package?',
-'Our <strong>Kashmir tempo package</strong> includes <strong>vehicle rental, professional driver, fuel and 24/7 support</strong>. <strong>Apart from fuel, no other charges are included</strong>: toll tax, state tax, parking, driver allowance, driver night charge and GST are extra. Please note that AC is switched off in hilly areas. We can also arrange <strong>houseboat accommodation, hotel booking, and meals</strong> on request.',
+'Our <strong>Kashmir tempo package</strong> includes <strong>vehicle rental, professional driver, fuel, and booking and support open 24 hours</strong>. <strong>Apart from fuel, no other charges are included</strong>: toll tax, state tax, parking, driver allowance, driver night charge and GST are extra. Please note that AC is switched off in hilly areas. We can also arrange <strong>houseboat accommodation, hotel booking, and meals</strong> on request.',
         ],
         [
 'How much does the Kashmir tempo package cost?',
@@ -137,7 +137,7 @@ $trip = [
         ],
         [
 'How to book a Kashmir tempo package from Delhi?',
-'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We offer <strong>24/7 booking support</strong> and instant confirmation.',
+'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours for booking and support</strong> and instant confirmation.',
         ],
     ],
     'searches' => [
@@ -174,7 +174,8 @@ $trip = [
             ],
             [
 35,
-'Maharaja 9/12 Seater - ₹35/km',
+'Maharaja 9 Seater - ₹35/km',
+'Maharaja 12 Seater - ₹35/km',
             ],
             [
 40,

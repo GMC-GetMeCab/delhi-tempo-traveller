@@ -1,7 +1,7 @@
 <?php
 // Leh Ladakh Tour Package by Tempo Traveller — content for the shared trip page template (trip-page.php).
 $page_title = 'Leh-Ladakh Tour Package by Tempo Traveller from Delhi – ₹8,000/day';
-$page_description = 'Book Delhi to Leh-Ladakh tempo traveller package at just ₹8,000/Day. Luxury tempo travellers for Ladakh tour. Professional drivers, 24/7 support, and best price guarantee. Call +91 7290885949.';
+$page_description = 'Book Delhi to Leh-Ladakh tempo traveller package at just ₹8,000/Day. Luxury tempo travellers for Ladakh tour. Professional drivers, booking and support open 24 hours, and best price guarantee. Call +91 7290885949.';
 $page_keywords = 'Delhi to Leh-Ladakh tempo package, Ladakh tempo traveller package, Delhi to Ladakh tour package, tempo traveller on rent Delhi to Ladakh, Leh Ladakh tour package, Leh Ladakh road trip, Khardung La pass tour, Nubra Valley tour, Pangong Lake tour, Hemis Monastery tour, Ladakh adventure tour, 12 seater tempo on rent, 16 seater tempo on rent, Maharaja tempo on rent, Delhi to Leh cab service, best tempo traveller in Delhi, affordable tempo traveller rental, Ladakh family tour package, Ladakh honeymoon package, Ladakh bike trip alternative, high altitude tour, Leh Ladakh package';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/leh-ladakh-tempo-package.php';
 
@@ -24,13 +24,13 @@ $trip = [
     ],
     'intro' => [
 'Are you planning an <strong>adventurous trip to the stunning landscapes of Ladakh</strong>? Look no further! <strong>Delhi to Leh-Ladakh tempo package</strong> is the perfect solution for <strong>comfortable, safe, and affordable group travel</strong>. Our <strong>Leh-Ladakh tempo traveller package</strong> covers all the popular destinations - <strong>Leh, Nubra Valley, Pangong Lake, Khardung La Pass, and more</strong> - ensuring a <strong>smooth and unforgettable adventure</strong> for you and your family.',
-'We offer the <strong>best Ladakh tour package by tempo traveller</strong> with <strong>professional drivers, 24/7 support, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹8,000/Day</strong>. Our <strong>Leh-Ladakh road trip package</strong> is designed for <strong>maximum comfort and exploration</strong> during your visit to the land of high passes.',
+'We offer the <strong>best Ladakh tour package by tempo traveller</strong> with <strong>professional drivers, booking and support open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹8,000/Day</strong>. Our <strong>Leh-Ladakh road trip package</strong> is designed for <strong>maximum comfort and exploration</strong> during your visit to the land of high passes.',
     ],
     'features' => [
 '12/16/20 Seater Tempo',
 'Experienced High Altitude Drivers',
 'Best Price Guarantee',
-'24/7 Customer Support',
+'Open 24 Hours for Booking & Support',
 'Fully Insured Vehicles',
 'Clean & Sanitized',
 'Flexible Booking',
@@ -130,7 +130,7 @@ $trip = [
     'faqs' => [
         [
 'What is included in the Delhi to Leh-Ladakh tempo package?',
-'Our <strong>Leh-Ladakh tempo package</strong> includes <strong>vehicle rental, professional high altitude driver, fuel and 24/7 support</strong>. <strong>Apart from fuel, no other charges are included</strong>: toll tax, state tax, parking, driver allowance, driver night charge and GST are extra. Please note that AC is switched off in hilly areas. We can also arrange <strong>accommodation and meals</strong> on request.',
+'Our <strong>Leh-Ladakh tempo package</strong> includes <strong>vehicle rental, professional high altitude driver, fuel, and booking and support open 24 hours</strong>. <strong>Apart from fuel, no other charges are included</strong>: toll tax, state tax, parking, driver allowance, driver night charge and GST are extra. Please note that AC is switched off in hilly areas. We can also arrange <strong>accommodation and meals</strong> on request.',
         ],
         [
 'How much does the Leh-Ladakh tempo package cost?',
@@ -158,7 +158,7 @@ $trip = [
         ],
         [
 'How to book a Leh-Ladakh tempo package from Delhi?',
-'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We offer <strong>24/7 booking support</strong> and instant confirmation.',
+'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours for booking and support</strong> and instant confirmation.',
         ],
     ],
     'searches' => [
@@ -195,7 +195,8 @@ $trip = [
             ],
             [
 35,
-'Maharaja 9/12 Seater - ₹35/km',
+'Maharaja 9 Seater - ₹35/km',
+'Maharaja 12 Seater - ₹35/km',
             ],
             [
 40,

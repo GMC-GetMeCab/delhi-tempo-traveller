@@ -187,7 +187,7 @@ $e = function ($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); };
             <div class="dest-cta">
                 <img src="images/maintempotraveller.jpg" alt="tempo traveller on rent in Delhi for outstation trips" loading="lazy">
                 <div class="dest-cta-copy">
-                    <span class="pg-tag"><i class="fas fa-headset"></i> 24/7 Booking</span>
+                    <span class="pg-tag"><i class="fas fa-headset"></i> Open 24 Hours for Booking</span>
                     <h2>Planning a group trip from Delhi?</h2>
                     <p>Tell us your destination, dates and group size, and we’ll send the best tempo traveller option and fare on WhatsApp. Only fuel is included; toll, state tax, parking, driver allowance, night charge and GST are extra. AC is switched off in hilly areas.</p>
                     <div class="pg-actions">
@@ -258,5 +258,17 @@ $e = function ($s) { return htmlspecialchars($s, ENT_QUOTES, 'UTF-8'); };
         setTop(); window.addEventListener('resize', setTop);
     })();
 </script>
+
+<?php
+$page_faq_title = 'Questions about destinations';
+$page_faqs = [
+    ['Which destinations can I travel to from Delhi by tempo traveller?', 'We run tempo travellers from Delhi to hundreds of destinations across North India, including Agra, Jaipur, Haridwar, Rishikesh, Manali, Shimla, Nainital, Amritsar, Vaishno Devi and the Char Dham. Each destination has its own page with distance, fare and travel tips.'],
+    ['How is the fare calculated for an outstation trip?', 'Outstation fares are per kilometre: ₹30/km for a 12 seater, ₹35/km for a 16 seater and ₹40/km for a 20 seater, with at least 250 km billed per day. The per km fare includes fuel only; toll, state tax, parking, driver allowance and GST are extra.'],
+    ['Can we cover several cities in one trip?', 'Yes. You can plan a multi-city tour, such as the Golden Triangle or a Himachal circuit, in one tempo traveller with the same driver for all days. Share your list of places and days, and we suggest a practical route and send a clear quote.'],
+    ['Do you offer one way drops from Delhi?', 'Yes, but the vehicle has to come back to Delhi, so a one way drop is usually charged for the return distance too. For long one way trips ask us for a quote, and we tell you the best option before you book.'],
+    ['Are your drivers experienced on hill routes?', 'Yes. Our drivers regularly drive to Manali, Shimla, Mussoorie, Nainital, Haridwar, Rishikesh and the Char Dham. They know the mountain roads, safe stopping points and the best times to start, so hill trips are planned safely.'],
+];
+include 'page-faq.php';
+?>
 
 <?php include 'footer.php'; ?>

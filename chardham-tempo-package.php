@@ -1,7 +1,7 @@
 <?php
 // Char Dham Yatra Package by Tempo Traveller — content for the shared trip page template (trip-page.php).
 $page_title = 'Char Dham Yatra Package by Tempo Traveller from Delhi – ₹8,000/day';
-$page_description = 'Book Delhi to Char Dham tempo traveller package at just ₹8,000/Day. Luxury tempo travellers for Char Dham Yatra. Professional drivers, 24/7 support, and best price guarantee. Call +91 7290885949.';
+$page_description = 'Book Delhi to Char Dham tempo traveller package at just ₹8,000/Day. Luxury tempo travellers for Char Dham Yatra. Professional drivers, booking and support open 24 hours, and best price guarantee. Call +91 7290885949.';
 $page_keywords = 'Delhi to Char Dham tempo package, Char Dham tempo traveller package, Delhi to Char Dham Yatra package, tempo traveller on rent Delhi to Char Dham, Char Dham tour package, Yamunotri package, Gangotri package, Kedarnath package, Badrinath package, Char Dham Yatra by tempo traveller, 12 seater tempo on rent, 16 seater tempo on rent, Maharaja tempo on rent, Delhi to Char Dham cab service, best tempo traveller in Delhi, affordable tempo traveller rental, Char Dham pilgrimage tour, Hindu pilgrimage package, Uttarakhand Char Dham tour';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/chardham-tempo-package.php';
 
@@ -24,13 +24,13 @@ $trip = [
     ],
     'intro' => [
 'Are you planning a <strong>sacred pilgrimage to the Char Dham temples</strong> of Uttarakhand? Look no further! <strong>Delhi to Char Dham tempo package</strong> is the perfect solution for <strong>comfortable, safe, and affordable group travel</strong>. Our <strong>Char Dham Tempo Traveller package</strong> covers all four holy destinations - <strong>Yamunotri, Gangotri, Kedarnath, and Badrinath</strong> - ensuring a <strong>smooth and memorable pilgrimage</strong> for you and your family.',
-'We offer the <strong>best Char Dham Yatra package by tempo traveller</strong> with <strong>professional drivers, 24/7 support, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹8,000/Day</strong>. Our <strong>Char Dham tour package</strong> is designed for <strong>maximum comfort and spiritual exploration</strong> during your visit to the land of gods.',
+'We offer the <strong>best Char Dham Yatra package by tempo traveller</strong> with <strong>professional drivers, booking and support open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹8,000/Day</strong>. Our <strong>Char Dham tour package</strong> is designed for <strong>maximum comfort and spiritual exploration</strong> during your visit to the land of gods.',
     ],
     'features' => [
 '12/16/20 Seater Tempo',
 'Experienced Hill Drivers',
 'Best Price Guarantee',
-'24/7 Customer Support',
+'Open 24 Hours for Booking & Support',
 'Fully Insured Vehicles',
 'Clean & Sanitized',
 'Flexible Booking',
@@ -45,7 +45,7 @@ $trip = [
 'Professional Hill Drivers',
 'Flexible Itinerary',
 'Accommodation Booking',
-'24/7 Support',
+'Open 24 Hours for Booking & Support',
     ],
     'price_rows' => [
         [
@@ -130,7 +130,7 @@ $trip = [
     'faqs' => [
         [
 'What is included in the Delhi to Char Dham tempo package?',
-'Our <strong>Char Dham tempo package</strong> includes <strong>vehicle rental, professional driver, fuel and 24/7 support</strong>. <strong>Apart from fuel, no other charges are included</strong>: toll tax, state tax, parking, driver allowance, driver night charge and GST are extra. Please note that AC is switched off in hilly areas. We can also arrange <strong>accommodation and meals</strong> on request.',
+'Our <strong>Char Dham tempo package</strong> includes <strong>vehicle rental, professional driver, fuel, and booking and support open 24 hours</strong>. <strong>Apart from fuel, no other charges are included</strong>: toll tax, state tax, parking, driver allowance, driver night charge and GST are extra. Please note that AC is switched off in hilly areas. We can also arrange <strong>accommodation and meals</strong> on request.',
         ],
         [
 'How much does the Char Dham tempo package cost?',
@@ -158,7 +158,7 @@ $trip = [
         ],
         [
 'How to book a Char Dham tempo package from Delhi?',
-'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We offer <strong>24/7 booking support</strong> and instant confirmation.',
+'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours for booking and support</strong> and instant confirmation.',
         ],
     ],
     'searches' => [
@@ -195,7 +195,8 @@ $trip = [
             ],
             [
 35,
-'Maharaja 9/12 Seater - ₹35/km',
+'Maharaja 9 Seater - ₹35/km',
+'Maharaja 12 Seater - ₹35/km',
             ],
             [
 40,

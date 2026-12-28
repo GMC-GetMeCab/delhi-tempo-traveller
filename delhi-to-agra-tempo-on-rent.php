@@ -1,7 +1,7 @@
 <?php
 // Delhi to Agra Tempo Traveller on Rent — content for the shared trip page template (trip-page.php).
 $page_title = 'Delhi to Agra Tempo Traveller on Rent – ₹30/km | 12–20 Seater';
-$page_description = 'Book Delhi to Agra tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Taj Mahal. Professional drivers, 24/7 support, and best price guarantee. Call +91 7290885949.';
+$page_description = 'Book Delhi to Agra tempo traveller on rent at just ₹30/km. Luxury tempo travellers for group travel to Taj Mahal. Professional drivers, booking and support open 24 hours, and best price guarantee. Call +91 7290885949.';
 $page_keywords = 'Delhi to Agra tempo on rent, tempo traveller on rent Delhi to Agra, Agra tempo traveller service, Delhi Agra taxi service, tempo traveller rental Delhi, group travel to Agra, Taj Mahal tour package, Agra sightseeing tempo, 12 seater tempo on rent, 16 seater tempo on rent, Maharaja tempo on rent, Delhi to Agra cab service, best tempo traveller in Delhi, affordable tempo traveller rental, Agra trip tempo on rent';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/delhi-to-agra-tempo-on-rent.php';
 
@@ -24,13 +24,13 @@ $trip = [
     ],
     'intro' => [
 'Are you planning a group trip to the magnificent <strong>Taj Mahal in Agra</strong>? Look no further! <strong>Delhi to Agra tempo on rent</strong> is the perfect solution for <strong>comfortable, safe, and affordable group travel</strong>. Whether you\'re traveling with family, friends, or colleagues, our <strong>well-maintained tempo travellers</strong> ensure a smooth journey.',
-'We offer the <strong>best tempo traveller on rent from Delhi to Agra</strong> with <strong>professional drivers, 24/7 support, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>.',
+'We offer the <strong>best tempo traveller on rent from Delhi to Agra</strong> with <strong>professional drivers, booking and support open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>.',
     ],
     'features' => [
 '12/16/20 Seater Tempo',
 'Professional Drivers',
 'Best Price Guarantee',
-'24/7 Customer Support',
+'Open 24 Hours for Booking & Support',
 'Fully Insured Vehicles',
 'Clean & Sanitized',
 'Flexible Booking',
@@ -156,7 +156,7 @@ $trip = [
         ],
         [
 'How to book a tempo traveller from Delhi to Agra?',
-'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We offer <strong>24/7 booking support</strong> and instant confirmation.',
+'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours for booking and support</strong> and instant confirmation.',
         ],
         [
 'Is there any discount for round trips?',
@@ -206,7 +206,8 @@ $trip = [
             ],
             [
 35,
-'Maharaja 9/12 Seater - ₹35/km',
+'Maharaja 9 Seater - ₹35/km',
+'Maharaja 12 Seater - ₹35/km',
             ],
             [
 40,
