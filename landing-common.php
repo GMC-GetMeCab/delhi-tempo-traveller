@@ -61,7 +61,7 @@ $landing_features = [
     '12/16/20/25 Seater Tempo',
     'Verified, Experienced Drivers',
     'Transparent Per-km Pricing',
-    'Open 24 Hours for Booking & Support',
+    'Open 24 Hours',
     'Fully Insured Vehicles',
     'Clean & Sanitized',
     'Doorstep Pickup',

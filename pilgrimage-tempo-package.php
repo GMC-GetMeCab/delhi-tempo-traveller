@@ -1,7 +1,7 @@
 <?php
 // Pilgrimage Tour Package by Tempo Traveller — content for the shared trip page template (trip-page.php).
 $page_title = 'Pilgrimage Tour Package by Tempo Traveller from Delhi – ₹30/km';
-$page_description = 'Book Delhi to pilgrimage tempo traveller package at just ₹30/km. Luxury tempo travellers for spiritual tours. Professional drivers, booking and support open 24 hours, and best price guarantee. Call +91 7290885949.';
+$page_description = 'Book Delhi to pilgrimage tempo traveller package at just ₹30/km. Luxury tempo travellers for spiritual tours. Professional drivers, open 24 hours, and best price guarantee. Call +91 7290885949.';
 $page_keywords = 'Delhi to pilgrimage tempo package, pilgrimage tempo traveller package, Delhi to pilgrimage tour package, tempo traveller on rent Delhi to pilgrimage, Char Dham pilgrimage package, Golden Temple tour, Vaishno Devi tour, Kashi Vishwanath tour, Ajmer Sharif tour, Hemkund Sahib tour, religious tour package, spiritual tour India, 12 seater tempo on rent, 16 seater tempo on rent, Maharaja tempo on rent, Delhi to pilgrimage cab service, best tempo traveller in Delhi, affordable tempo traveller rental, pilgrimage family tour package, spiritual journey package, Indian pilgrimage tour, holy places tour, temple tour package';
 $canonical_url = 'https://www.delhitempotravelleronrent.com/pilgrimage-tempo-package.php';
 
@@ -24,13 +24,13 @@ $trip = [
     ],
     'intro' => [
 'Are you planning a <strong>spiritual journey to the most sacred religious sites of India</strong>? Look no further! <strong>Delhi to pilgrimage tempo package</strong> is the perfect solution for <strong>comfortable, safe, and affordable group travel</strong>. Our <strong>pilgrimage tempo traveller package</strong> covers the most revered holy destinations - <strong>Char Dham, Golden Temple, Vaishno Devi, Kashi Vishwanath, Ajmer Sharif, Hemkund Sahib, and more</strong> - ensuring a <strong>smooth and spiritually fulfilling journey</strong> for you and your family.',
-'We offer the <strong>best pilgrimage tour package by tempo traveller</strong> with <strong>professional drivers, booking and support open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>religious tour package</strong> is designed for <strong>maximum comfort and spiritual exploration</strong> during your visit to the holy places of India.',
+'We offer the <strong>best pilgrimage tour package by tempo traveller</strong> with <strong>professional drivers, open 24 hours, and luxury vehicles</strong> at the <strong>most competitive prices starting from ₹30/km</strong>. Our <strong>religious tour package</strong> is designed for <strong>maximum comfort and spiritual exploration</strong> during your visit to the holy places of India.',
     ],
     'features' => [
 '12/16/20 Seater Tempo',
 'Professional Drivers',
 'Best Price Guarantee',
-'Open 24 Hours for Booking & Support',
+'Open 24 Hours',
 'Fully Insured Vehicles',
 'Clean & Sanitized',
 'Flexible Booking',
@@ -118,7 +118,7 @@ $trip = [
     'faqs' => [
         [
 'What is included in the Delhi to pilgrimage tempo package?',
-'Our <strong>pilgrimage tempo package</strong> includes <strong>vehicle rental, professional driver, fuel, and booking and support open 24 hours</strong>. <strong>Apart from fuel, no other charges are included</strong>: toll tax, state tax, parking, driver allowance, driver night charge and GST are extra. Please note that AC is switched off in hilly areas. We can also arrange <strong>accommodation and meals</strong> on request.',
+'Our <strong>pilgrimage tempo package</strong> includes <strong>vehicle rental, professional driver, fuel, and we are open 24 hours</strong>. <strong>Apart from fuel, no other charges are included</strong>: toll tax, state tax, parking, driver allowance, driver night charge and GST are extra. Please note that AC is switched off in hilly areas. We can also arrange <strong>accommodation and meals</strong> on request.',
         ],
         [
 'How much does the pilgrimage tempo package cost?',
@@ -146,7 +146,7 @@ $trip = [
         ],
         [
 'How to book a pilgrimage tempo package from Delhi?',
-'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours for booking and support</strong> and instant confirmation.',
+'You can book by <strong>calling +91 7290885949</strong>, sending a <strong>WhatsApp message</strong>, or using the <strong>quote calculator</strong> above. We are <strong>open 24 hours</strong> and instant confirmation.',
         ],
     ],
     'searches' => [

@@ -19,7 +19,7 @@ $trip = [
         ['From ₹30/km', 'Starting Fare', 'fas fa-tags'],
         ['12–25 Seats', 'Vehicle Options', 'fas fa-users'],
         ['All of Gurugram', 'Pickup Area', 'fas fa-location-dot'],
-        ['24 Hours', 'Open for Booking & Support', 'fas fa-headset'],
+        ['24 Hours', 'Open', 'fas fa-headset'],
     ],
     'intro' => [
         'Need a <strong>tempo traveller on rent in Gurgaon</strong>? We provide AC tempo travellers with experienced drivers for corporate teams, wedding guests, families and friends travelling from anywhere in Gurugram.',

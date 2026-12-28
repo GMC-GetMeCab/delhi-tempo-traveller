@@ -73,6 +73,6 @@ include 'blog-post-start.php';
 </ol>
 
 <h2 id="why-us">Why book your tempo traveller with us</h2>
-<p>We are a Delhi-based tempo traveller rental company with 12, 16 and 20 seater AC tempos and luxury Maharaja tempo travellers. Every trip comes with an experienced driver who knows the route, clean vehicles with pushback seats and charging points, and open 24 hours for booking and support on call and WhatsApp. Whether you need a <strong>tempo traveller with driver in Delhi</strong> for a single day or a two-week tour, we will send you a clear, itemised quote.</p>
+<p>We are a Delhi-based tempo traveller rental company with 12, 16 and 20 seater AC tempos and luxury Maharaja tempo travellers. Every trip comes with an experienced driver who knows the route, clean vehicles with pushback seats and charging points, and open 24 hours on call and WhatsApp. Whether you need a <strong>tempo traveller with driver in Delhi</strong> for a single day or a two-week tour, we will send you a clear, itemised quote.</p>
 <div class="callout tip"><i class="fas fa-lightbulb"></i><p><strong>Quick tip:</strong> send us your dates, pick-up area, destinations and group size on WhatsApp and we will reply with the best vehicle option and a complete price.</p></div>
 <?php include 'blog-post-end.php'; ?>

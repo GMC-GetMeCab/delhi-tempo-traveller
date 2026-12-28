@@ -3,7 +3,7 @@
     <div class="container">
         <h2>Tempo Traveller on Rent in Delhi NCR</h2>
         <p>
-            Looking to hire a tempo traveller in Delhi? We rent out 12, 16 and 20 seater AC tempo travellers and luxury 9–16 seater Maharaja tempos, each with an experienced, verified driver. Pick-up is available anywhere in Delhi, Noida, Gurgaon, Ghaziabad and Faridabad, and you can book for a local day out, an airport transfer, a wedding, a corporate event or a multi-day outstation trip. Fares start from ₹30/km with transparent pricing, and our team is open 24 hours for booking and support on call and WhatsApp.
+            Looking to hire a tempo traveller in Delhi? We rent out 12, 16 and 20 seater AC tempo travellers and luxury 9–16 seater Maharaja tempos, each with an experienced, verified driver. Pick-up is available anywhere in Delhi, Noida, Gurgaon, Ghaziabad and Faridabad, and you can book for a local day out, an airport transfer, a wedding, a corporate event or a multi-day outstation trip. Fares start from ₹30/km with transparent pricing, and our team is open 24 hours on call and WhatsApp.
         </p>
         <p>
             Popular trips from Delhi:

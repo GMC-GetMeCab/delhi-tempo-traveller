@@ -74,7 +74,7 @@
                     <li><i class="fas fa-phone-alt"></i><div><small>Phone</small><a href="tel:+917290885949">+91 7290885949</a></div></li>
                     <li><i class="fab fa-whatsapp"></i><div><small>WhatsApp</small><a href="https://wa.me/917290885949" target="_blank" rel="noopener">+91 7290885949</a></div></li>
                     <li><i class="fas fa-envelope"></i><div><small>Email</small><a href="mailto:bookingsgetmecab@gmail.com">bookingsgetmecab@gmail.com</a></div></li>
-                    <li><i class="fas fa-clock"></i><div><small>Working Hours</small><span>Open 24 Hours for Booking & Support</span></div></li>
+                    <li><i class="fas fa-clock"></i><div><small>Working Hours</small><span>Open 24 Hours</span></div></li>
                 </ul>
             </div>
         </div>
