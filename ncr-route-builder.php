@@ -2,7 +2,7 @@
 // Builds a "{City} to X" route page for the NCR starting cities (Noida, Gurgaon, Ghaziabad, Faridabad), then renders it with trip-page.php.
 // Each page file only sets $route_origin and $route_slug and includes this file.
 // Distances come from ncr-routes-data.php (worked out per city, not copied from Delhi). Rates follow the fleet.php rate card.
-// Only the popular destinations in $ncr_indexed are open to Google; the rest are noindex,follow and stay out of the sitemap.
+// All NCR route pages are open to Google and in the sitemap (since 29 Dec 2026; before that only the $ncr_indexed ones).
 if (!isset($route_slug, $route_origin)) { header('Location: destinations.php', true, 301); exit; }
 require_once 'routes-data.php';
 require_once 'route-about.php';
@@ -21,8 +21,8 @@ $site_url = 'https://www.delhitempotravelleronrent.com';
 $page_file = $route_origin . '-to-' . $route_slug . '-tempo-on-rent.php';
 $delhi_file = 'delhi-to-' . $route_slug . '-tempo-on-rent.php';
 $canonical_url = $site_url . '/' . $page_file;
-$is_indexed = in_array($route_slug, $ncr_indexed, true);
-if (!$is_indexed) $robots_meta = 'noindex, follow';
+// Popular destinations ($ncr_indexed) still come first in the links between pages
+$is_indexed = true;
 
 $inr = function ($n) {
     $n = (string) (int) round($n);

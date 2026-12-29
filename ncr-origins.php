@@ -115,7 +115,7 @@ $ncr_origins = [
 // Mathura–Agra side of UP: reached on the Yamuna Expressway or NH-19 (Mathura Road)
 $ncr_braj = ['agra', 'mathura', 'vrindavan', 'fatehpur-sikri', 'firozabad', 'govardhan', 'barsana', 'achhnera', 'bichpuri', 'kosi-kalan', 'shikohabad', 'etawah', 'tundla'];
 
-// Popular destinations whose NCR pages are open to Google now. The rest are noindex,follow and are opened a few at a time later.
+// Popular destinations: linked first from the city pages and between route pages (all NCR pages are open to Google since 29 Dec 2026).
 $ncr_indexed = ['agra', 'amritsar', 'chandigarh', 'dehradun', 'dharamshala', 'haridwar', 'jaipur', 'jodhpur', 'lucknow', 'manali', 'mussoorie', 'nainital', 'rishikesh', 'shimla', 'udaipur', 'varanasi',
     'mathura', 'vrindavan', 'kedarnath', 'badrinath', 'kasol', 'dalhousie', 'kasauli', 'jim-corbett', 'ranikhet', 'almora', 'kausani', 'auli', 'chopta', 'lansdowne', 'bhimtal', 'mukteshwar', 'vaishno-devi',
     'khatu-shyam', 'salasar', 'pushkar', 'ajmer', 'jaisalmer', 'mount-abu', 'ranthambore', 'alwar', 'neemrana', 'ayodhya', 'prayagraj', 'kurukshetra', 'kullu', 'spiti-valley', 'gangotri', 'yamunotri', 'kufri'];
