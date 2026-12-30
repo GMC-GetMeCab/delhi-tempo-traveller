@@ -1,4 +1,5 @@
 <?php
+require_once 'image-meta.php';
 // ---------------------------------------------------------------------------
 // Quote form handler: validates the enquiry and forwards it to WhatsApp.
 // Works without JavaScript (plain POST → 302 redirect to wa.me).
@@ -389,7 +390,7 @@ function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlenco
             <div class="bento">
                 <?php foreach ($popular_routes as $i => $r): ?>
                     <a class="route-card reveal<?php echo $i === 0 ? ' big' : ($i === 7 ? ' wide' : ''); ?>" href="delhi-to-<?php echo $r[0]; ?>-tempo-on-rent.php">
-                        <img src="images/<?php echo $r[0]; ?>-hero-bg.webp" alt="Delhi to <?php echo $r[1]; ?> tempo traveller on rent" loading="lazy">
+                        <img src="images/<?php echo $r[0]; ?>-hero-bg.webp" alt="<?php echo htmlspecialchars(dtt_img_alt($r[0] . '-hero-bg', 'Delhi to ' . $r[1] . ' tempo traveller on rent')); ?>" loading="lazy">
                         <span class="route-price">From ₹<?php echo $r[4]; ?>/km</span>
                         <div class="route-info">
                             <h3>Delhi to <?php echo $r[1]; ?></h3>
@@ -517,7 +518,7 @@ function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlenco
     <section class="sec sec-dark" id="about">
         <div class="container about-grid">
             <div class="about-media reveal">
-                <img src="images/abouttempotraveller.webp" alt="tempo traveller for group tour in Delhi" loading="lazy">
+                <img src="images/abouttempotraveller.webp" alt="<?php echo htmlspecialchars(dtt_img_alt('abouttempotraveller', 'tempo traveller for group tours from Delhi')); ?>" loading="lazy">
                 <div class="about-badge"><strong>10+</strong><span>Years of trusted<br>group travel</span></div>
             </div>
             <div class="about-copy reveal">
@@ -558,7 +559,7 @@ function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlenco
     <section class="promo">
         <div class="container">
             <div class="promo-card reveal">
-                <img src="images/chardham-hero-bg.webp" alt="Char Dham Yatra tempo traveller package from Delhi" loading="lazy">
+                <img src="images/chardham-hero-bg.webp" alt="<?php echo htmlspecialchars(dtt_img_alt('chardham-hero-bg', 'Char Dham Yatra tempo traveller package from Delhi')); ?>" loading="lazy">
                 <div class="promo-copy">
                     <span class="eyebrow-tag light">Pilgrimage Special</span>
                     <h2>Char Dham Yatra by Tempo Traveller</h2>
@@ -583,7 +584,7 @@ function wa_link($text) { return 'https://wa.me/917290885949?text=' . rawurlenco
             <div class="pkg-grid">
                 <?php foreach ($packages as $p): ?>
                     <a class="pkg reveal" href="<?php echo $p[0]; ?>">
-                        <img src="images/<?php echo $p[2]; ?>-hero-bg.webp" alt="<?php echo $p[1]; ?> tempo traveller package from Delhi" loading="lazy">
+                        <img src="images/<?php echo $p[2]; ?>-hero-bg.webp" alt="<?php echo htmlspecialchars(dtt_img_alt($p[2] . '-hero-bg', $p[1] . ' tempo traveller package from Delhi')); ?>" loading="lazy">
                         <div>
                             <h3><?php echo $p[1]; ?></h3>
                             <div class="meta"><span><i class="far fa-calendar"></i><?php echo $p[3]; ?></span><span><i class="fas fa-location-dot"></i>Ex Delhi</span></div>

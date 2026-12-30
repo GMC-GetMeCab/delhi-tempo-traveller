@@ -4,6 +4,7 @@
 if (!isset($trip)) { header('Location: index.php', true, 301); exit; }
 
 require_once 'trips-index.php';
+require_once 'image-meta.php';
 $is_route = $trip['kind'] === 'route';
 $is_local = $trip['kind'] === 'local'; // city / vehicle landing pages (e.g. tempo traveller in Noida, 12 seater)
 // Starting city of a route page: Delhi, or Noida / Gurgaon / Ghaziabad / Faridabad for the NCR pages (ncr-route-builder.php)
@@ -97,7 +98,11 @@ $service_schema = [
     'name' => $trip['h1'],
     'serviceType' => $txt('service_type', $trip['kind'] === 'route' ? 'Outstation tempo traveller rental' : 'Tempo traveller tour package'),
     'description' => isset($page_description) ? $page_description : strip_tags($trip['lead']),
-    'image' => 'https://www.delhitempotravelleronrent.com/' . $trip['hero_image'],
+    // what the photos show + which trip (image-meta.php); the second one is our tempo traveller
+    'image' => [
+        dtt_image_object($trip['hero_image'], dtt_img_alt($trip['hero_image'], $trip['hero_alt'])),
+        dtt_image_object('images/tempo10str.webp', 'Tempo traveller for ' . ($trip['kind'] === 'route' ? $route_from . ' to ' . $trip['place'] . ' trips' : $trip['name'])),
+    ],
     'url' => $canonical_url,
     'provider' => ['@id' => 'https://www.delhitempotravelleronrent.com/#business'],
     'areaServed' => [['@type' => 'City', 'name' => $route_from], ['@type' => 'Place', 'name' => $trip['kind'] === 'route' ? $trip['place'] : $trip['name']]],
@@ -167,7 +172,7 @@ if ($is_route && !isset($trip['nearby']) && preg_match('/^delhi-to-(.+)-tempo-on
 
     <!-- ============ HERO ============ -->
     <section class="trip-hero">
-        <img class="trip-hero-bg" src="<?php echo $e($trip['hero_image']); ?>" alt="<?php echo $e($trip['hero_alt']); ?>" fetchpriority="high">
+        <img class="trip-hero-bg" src="<?php echo $e($trip['hero_image']); ?>" alt="<?php echo $e(dtt_img_alt($trip['hero_image'], $trip['hero_alt'])); ?>" fetchpriority="high">
         <div class="container trip-hero-grid">
             <div class="trip-hero-copy">
                 <nav class="trip-crumbs" aria-label="Breadcrumb">
@@ -488,7 +493,7 @@ if ($is_route && !isset($trip['nearby']) && preg_match('/^delhi-to-(.+)-tempo-on
     <section class="trip-sec" id="highlights">
         <div class="container highlights-wrap">
             <div class="highlights-media">
-                <img src="<?php echo $e($trip['hero_image']); ?>" alt="<?php echo $e($txt('highlights_alt', $trip['name'] . ' tour by tempo traveller')); ?>" loading="lazy">
+                <img src="<?php echo $e($trip['hero_image']); ?>" alt="<?php echo $e(dtt_img_alt($trip['hero_image'], $txt('highlights_alt', $trip['name'] . ' tour by tempo traveller'))); ?>" loading="lazy">
             </div>
             <div>
                 <span class="eyebrow-tag"><?php echo $e($txt('highlights_tag', 'Package Highlights')); ?></span>
@@ -557,7 +562,7 @@ if ($is_route && !isset($trip['nearby']) && preg_match('/^delhi-to-(.+)-tempo-on
             <div class="related-grid">
                 <?php foreach ($related as $file => $t): ?>
                     <a class="related-card" href="<?php echo $e($file); ?>">
-                        <img src="<?php echo $e($t['image']); ?>" alt="<?php echo $e($t['name']); ?> tempo traveller" loading="lazy">
+                        <img src="<?php echo $e($t['image']); ?>" alt="<?php echo $e(dtt_img_alt($t['image'], $t['name'] . ' tempo traveller')); ?>" loading="lazy">
                         <span class="related-body">
                             <strong><?php echo $e($t['name']); ?></strong>
                             <small><i class="fas <?php echo $t['kind'] === 'route' ? 'fa-road' : 'fa-calendar'; ?>"></i><?php echo $e($t['fact']); ?> · From <?php echo $e($t['price']); ?></small>
